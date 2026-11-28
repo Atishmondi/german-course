@@ -828,7 +828,8 @@
    "a2-c06-04",
    "a2-c06-05",
    "a2-c06-06",
-   "a2-c06-08"
+   "a2-c06-08",
+   "b1-c10-01"
   ]
  },
  {
@@ -915,7 +916,8 @@
    "a1-c08-07",
    "a2-c03-05",
    "a2-c04-03",
-   "a2-c06-09"
+   "a2-c06-09",
+   "b1-c10-07"
   ]
  },
  {
@@ -992,7 +994,8 @@
    "a1-c04-04",
    "a1-c04-05",
    "a1-c08-08",
-   "a2-c08-01"
+   "a2-c08-01",
+   "b1-c10-07"
   ]
  },
  {
@@ -1403,7 +1406,9 @@
    "a2-c11-06",
    "a2-c12-08",
    "b1-c03-08",
-   "b1-c06-08"
+   "b1-c06-08",
+   "b1-c10-02",
+   "b1-c10-03"
   ]
  },
  {
@@ -1794,7 +1799,9 @@
    "a2-c08-08",
    "a2-c10-01",
    "a2-c10-02",
-   "a2-c10-09"
+   "a2-c10-09",
+   "b1-c10-01",
+   "b1-c10-05"
   ]
  },
  {
@@ -3337,7 +3344,8 @@
    "b1-c02-03",
    "b1-c02-05",
    "b1-c07-05",
-   "b1-c07-06"
+   "b1-c07-06",
+   "b1-c10-08"
   ]
  },
  {
@@ -4576,7 +4584,9 @@
    "b1-c03-09",
    "b1-c03-12",
    "b1-c07-01",
-   "b1-c07-04"
+   "b1-c07-04",
+   "b1-c10-04",
+   "b1-c10-05"
   ]
  },
  {
@@ -5041,6 +5051,11 @@
     "Das Auto wird repariert."
    ],
    [
+    "present, plural",
+    "werden + Partizip II",
+    "Die Tische werden aufgebaut."
+   ],
+   [
     "Präteritum",
     "wurde + Partizip II",
     "Das Auto wurde repariert."
@@ -5059,17 +5074,23 @@
     "modal, past",
     "modal (past) + Partizip II + werden",
     "Das Auto musste repariert werden."
+   ],
+   [
+    "no subject",
+    "(Es) wird + Partizip II",
+    "Hier wird gedolmetscht. / Es wird viel geredet."
    ]
   ],
   "notes": [
    "Passive = 'it is being done'. The person who does it can be left out or added with von + dative: vom Mechaniker.",
    "In the Perfekt passive it is worden, not geworden.",
-   "werden (or the modal) is in position 2; the rest goes to the end."
+   "werden (or the modal) is in position 2; the rest goes to the end.",
+   "Without a subject the verb is always wird (3rd person singular); es fills position 1 only when nothing else is there."
   ],
   "examples": [
    {
-    "de": "Hier wird Deutsch gesprochen.",
-    "en": "German is spoken here."
+    "de": "Die Straße muss abgesperrt werden.",
+    "en": "The street must be closed off."
    },
    {
     "de": "Das Haus wurde 1900 gebaut.",
@@ -5077,9 +5098,275 @@
    }
   ],
   "videos": [
-   "yt:5DcelIoemzA"
+   "yt:5DcelIoemzA",
+   "yt:VNSJInyhKmE"
   ],
-  "chapter": "B1 ch 10"
+  "chapter": "B1 ch 10",
+  "lessons": [
+   "b1-c10-01",
+   "b1-c10-02",
+   "b1-c10-03",
+   "b1-c10-04",
+   "b1-c10-05",
+   "b1-c10-06",
+   "b1-c10-07",
+   "b1-c10-08",
+   "b1-c10-09",
+   "b1-c10-10",
+   "b1-c10-11",
+   "b1-c10-12",
+   "b1-c10-13",
+   "b1-c10-15"
+  ]
+ },
+ {
+  "id": "b1-passive-agent",
+  "level": "b1",
+  "group": "Verbs",
+  "title": "Passive with the doer: von + dative",
+  "why": "Sometimes you want to say who does it. The doer comes in with von + dative.",
+  "headers": [
+   "Active",
+   "Passive with von",
+   "Note"
+  ],
+  "rows": [
+   [
+    "Die Bäckerei spendet das Brot.",
+    "Das Brot wird von der Bäckerei gespendet.",
+    "von der (feminine)"
+   ],
+   [
+    "Der Verein organisiert das Fest.",
+    "Das Fest wird vom Verein organisiert.",
+    "von dem = vom"
+   ],
+   [
+    "Die Helfer sortieren die Kisten.",
+    "Die Kisten werden von den Helfern sortiert.",
+    "plural: von den + -n"
+   ],
+   [
+    "Leon holt die Tische ab.",
+    "Die Tische werden von Leon abgeholt.",
+    "names: von Leon"
+   ],
+   [
+    "Der Praktikant berät den Kunden.",
+    "Der Kunde wird vom Praktikanten beraten.",
+    "n-noun: vom Praktikanten"
+   ]
+  ],
+  "notes": [
+   "The active subject becomes von + dative; the active object becomes the subject.",
+   "Leave the doer out when it is unknown or unimportant: that is the normal passive.",
+   "Pronouns: von mir, dir, ihm, ihr, uns, euch, ihnen."
+  ],
+  "examples": [
+   {
+    "de": "Das Projekt wurde von Frau Weber ins Leben gerufen.",
+    "en": "The project was started by Frau Weber."
+   },
+   {
+    "de": "Die Kisten werden von Leon abgeholt.",
+    "en": "The boxes are picked up by Leon."
+   }
+  ],
+  "videos": [
+   "yt:L_EWNRkvkZY"
+  ],
+  "chapter": "B1 ch 10",
+  "lessons": [
+   "b1-c10-02",
+   "b1-c10-03",
+   "b1-c10-06",
+   "b1-c10-11",
+   "b1-c10-12"
+  ]
+ },
+ {
+  "id": "b1-passive-clause",
+  "level": "b1",
+  "group": "Sentence structure",
+  "title": "Passive in side clauses and questions",
+  "why": "In a side clause the conjugated verb goes to the very end, also in the passive.",
+  "headers": [
+   "Type",
+   "Order",
+   "Example"
+  ],
+  "rows": [
+   [
+    "main clause",
+    "werden in position 2",
+    "Der Antrag wird geprüft."
+   ],
+   [
+    "side clause",
+    "… Partizip II + werden",
+    "Mira weiß, dass der Antrag geprüft wird."
+   ],
+   [
+    "side clause + modal",
+    "… Partizip II + werden + modal",
+    "…, weil die Straße gesperrt werden muss."
+   ],
+   [
+    "yes/no question",
+    "werden in position 1",
+    "Wird der Kuchen gekauft?"
+   ],
+   [
+    "oder-question",
+    "werden … Partizip II oder Partizip II",
+    "Wird der Kuchen gekauft oder gebacken?"
+   ]
+  ],
+  "notes": [
+   "dass, wenn, weil, bevor send the conjugated verb (wird, muss) to the end.",
+   "In an alternative question the voice goes up on the first option and down on the last."
+  ],
+  "examples": [
+   {
+    "de": "Wenn der Antrag genehmigt wird, bekommt Mira Post.",
+    "en": "If the application is approved, Mira gets a letter."
+   },
+   {
+    "de": "Ben fragt, ob die Musik live gespielt wird.",
+    "en": "Ben asks whether the music is played live."
+   }
+  ],
+  "videos": [
+   "yt:T_4KU83q3zg"
+  ],
+  "chapter": "B1 ch 10",
+  "lessons": [
+   "b1-c10-08",
+   "b1-c10-09",
+   "b1-c10-15"
+  ]
+ },
+ {
+  "id": "b1-process-words",
+  "level": "b1",
+  "group": "Sentence structure",
+  "title": "Describing a process: zuerst, dann, danach",
+  "why": "Sequence words make a process easy to follow. In position 1 the verb stays second.",
+  "headers": [
+   "Word",
+   "Meaning",
+   "Example"
+  ],
+  "rows": [
+   [
+    "zuerst",
+    "first",
+    "Zuerst wird der Antrag eingereicht."
+   ],
+   [
+    "dann",
+    "then",
+    "Dann wird er geprüft."
+   ],
+   [
+    "danach / anschließend",
+    "after that",
+    "Danach wird die Straße abgesperrt."
+   ],
+   [
+    "vorher / später",
+    "before / later",
+    "Später werden die Tische aufgebaut."
+   ],
+   [
+    "schließlich / zum Schluss / am Ende",
+    "finally",
+    "Zum Schluss werden die Tische abgebaut."
+   ]
+  ],
+  "notes": [
+   "The sequence word takes position 1; werden or the modal stays in position 2.",
+   "Use a different word each time so that the order is clear."
+  ],
+  "examples": [
+   {
+    "de": "Zuerst wird ein Termin gemacht, dann wird das Formular ausgefüllt.",
+    "en": "First an appointment is made, then the form is filled in."
+   },
+   {
+    "de": "Danach wird die Genehmigung geschickt.",
+    "en": "After that the permit is sent."
+   }
+  ],
+  "videos": [
+   "yt:Rj2_eX1bFcM"
+  ],
+  "chapter": "B1 ch 10",
+  "lessons": [
+   "b1-c10-08",
+   "b1-c10-14"
+  ]
+ },
+ {
+  "id": "b1-presentation",
+  "level": "b1",
+  "group": "Phrases",
+  "title": "Giving a short presentation",
+  "why": "A presentation has fixed parts. Each part has a few set phrases.",
+  "headers": [
+   "Part",
+   "Phrase",
+   "Example"
+  ],
+  "rows": [
+   [
+    "start",
+    "Ich möchte Ihnen heute … vorstellen.",
+    "Ich möchte Ihnen heute unser Projekt vorstellen."
+   ],
+   [
+    "structure",
+    "Zuerst … dann … zum Schluss …",
+    "Zuerst erzähle ich, wie alles angefangen hat."
+   ],
+   [
+    "main point",
+    "Besonders wichtig ist …",
+    "Besonders wichtig ist die Hilfe der Nachbarn."
+   ],
+   [
+    "example",
+    "Ein Beispiel: …",
+    "Ein Beispiel: Jeden Monat werden Geräte repariert."
+   ],
+   [
+    "end",
+    "Vielen Dank für Ihre Aufmerksamkeit.",
+    "Haben Sie noch Fragen?"
+   ]
+  ],
+  "notes": [
+   "Speak to the audience with Sie (or ihr with friends).",
+   "The passive is typical when you report what was done: Viel ist erreicht worden."
+  ],
+  "examples": [
+   {
+    "de": "Zum Schluss möchte ich mich bei allen Helfern bedanken.",
+    "en": "Finally I would like to thank all the helpers."
+   },
+   {
+    "de": "Ich möchte Ihnen heute unseren Verein vorstellen.",
+    "en": "Today I would like to present our association to you."
+   }
+  ],
+  "videos": [
+   "yt:KnzFnqf7T6Y"
+  ],
+  "chapter": "B1 ch 10",
+  "lessons": [
+   "b1-c10-14",
+   "b1-c10-15"
+  ]
  },
  {
   "id": "b1-plusquam",
@@ -5233,7 +5520,10 @@
    "b1-c06-06",
    "b1-c06-12",
    "b1-c08-02",
-   "b1-c08-08"
+   "b1-c08-08",
+   "b1-c10-02",
+   "b1-c10-06",
+   "b1-c10-13"
   ]
  },
  {
@@ -5465,7 +5755,8 @@
    "b1-c06-09",
    "b1-c06-10",
    "b1-c06-11",
-   "b1-c06-12"
+   "b1-c06-12",
+   "b1-c10-01"
   ]
  },
  {
