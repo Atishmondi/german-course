@@ -2156,7 +2156,9 @@
    "a2-c06-01",
    "a2-c10-10",
    "b1-c05-01",
-   "b1-c05-02"
+   "b1-c05-02",
+   "b1-c09-07",
+   "b1-c09-08"
   ]
  },
  {
@@ -2261,7 +2263,9 @@
    "a2-c08-04",
    "a2-c08-05",
    "b1-c05-01",
-   "b1-c05-02"
+   "b1-c05-02",
+   "b1-c09-07",
+   "b1-c09-08"
   ]
  },
  {
@@ -2338,7 +2342,7 @@
   ],
   "notes": [
    "With no article, the adjective takes the ending the article would have had: der → -er, das → -es, dem → -em.",
-   "This is the B1 topic 'adjectives without article'; it's here so you can see all three tables together."
+   "Taught in B1 ch9. Genitive (recognise only): wegen schlechten Wetters, -en."
   ],
   "examples": [
    {
@@ -2351,7 +2355,14 @@
    }
   ],
   "videos": [],
-  "chapter": "A2 ch 5–6; B1 ch 9"
+  "chapter": "A2 ch 5–6; B1 ch 9",
+  "lessons": [
+   "b1-c09-04",
+   "b1-c09-05",
+   "b1-c09-06",
+   "b1-c09-07",
+   "b1-c09-12"
+  ]
  },
  {
   "id": "a2-compare",
@@ -3088,7 +3099,8 @@
   "notes": [
    "Connector = a word that joins two sentences.",
    "These sit in 'position 0': before position 1, so they don't count.",
-   "Comma before aber, denn, sondern; usually no comma before und and oder."
+   "Comma before aber, denn, sondern; usually no comma before und and oder.",
+   "B1 ch9: nicht … sondern corrects one part: Nicht Leon, sondern Anna malt."
   ],
   "examples": [
    {
@@ -3107,7 +3119,8 @@
   "lessons": [
    "a2-c01-07",
    "a2-c09-01",
-   "a2-c09-02"
+   "a2-c09-02",
+   "b1-c09-02"
   ]
  },
  {
@@ -6410,6 +6423,155 @@
   "lessons": [
    "b1-c07-09",
    "b1-c07-12"
+  ]
+ },
+ {
+  "id": "b1-nicht",
+  "level": "b1",
+  "group": "Sentence",
+  "title": "Where nicht goes: the five positions",
+  "why": "nicht negates the whole sentence or just one part; its place shows which.",
+  "headers": [
+   "Position",
+   "Rule",
+   "Example"
+  ],
+  "rows": [
+   [
+    "1 end",
+    "whole sentence, simple verb",
+    "Ich kenne Innsbruck nicht."
+   ],
+   [
+    "2 before 2nd verb part",
+    "participle, infinitive, prefix",
+    "Wir sind nicht gefahren. Wir fahren nicht ab."
+   ],
+   [
+    "3 before adjective/adverb",
+    "also after sein, bleiben",
+    "Das Bild ist nicht teuer. Ich male nicht gern."
+   ],
+   [
+    "4 before preposition phrase",
+    "place, direction, prep. object",
+    "Er wohnt nicht in Innsbruck."
+   ],
+   [
+    "5 before one part",
+    "partial negation + sondern",
+    "Nicht Leon, sondern Anna malt."
+   ]
+  ],
+  "notes": [
+   "Definite time words, pronouns and definite objects stand BEFORE nicht: Ich sehe ihn heute nicht.",
+   "noch nicht = not yet, nicht mehr = no longer, gar/überhaupt nicht = not at all.",
+   "kein replaces ein/no article: Ich habe kein Bild, sondern ein Foto."
+  ],
+  "examples": [
+   {
+    "de": "Ich warte nicht auf den Bus.",
+    "en": "I'm not waiting for the bus."
+   },
+   {
+    "de": "Das ist nicht sein Grab, sondern eine Erinnerung an ihn.",
+    "en": "It is not his grave but a memorial to him."
+   }
+  ],
+  "videos": [],
+  "chapter": "B1 ch 9",
+  "lessons": [
+   "b1-c09-01",
+   "b1-c09-02",
+   "b1-c09-03",
+   "b1-c09-12"
+  ]
+ },
+ {
+  "id": "b1-adj-review",
+  "level": "b1",
+  "group": "Adjectives",
+  "title": "Adjective endings: all three types",
+  "why": "One rule for every adjective before a noun: who shows the signal, the article or the adjective?",
+  "headers": [
+   "Type",
+   "masc. Nom",
+   "neuter Nom/Akk",
+   "masc. Akk",
+   "Dative (all)"
+  ],
+  "rows": [
+   [
+    "der/die/das",
+    {
+     "t": "der alte Stuhl",
+     "g": "m"
+    },
+    {
+     "t": "das alte Bild",
+     "g": "n"
+    },
+    {
+     "t": "den alten Stuhl",
+     "g": "m"
+    },
+    "dem alten Bild: -en"
+   ],
+   [
+    "ein/kein/mein",
+    {
+     "t": "ein alter Stuhl",
+     "g": "m"
+    },
+    {
+     "t": "ein altes Bild",
+     "g": "n"
+    },
+    {
+     "t": "einen alten Stuhl",
+     "g": "m"
+    },
+    "einem alten Bild: -en"
+   ],
+   [
+    "no article",
+    {
+     "t": "alter Stuhl",
+     "g": "m"
+    },
+    {
+     "t": "altes Bild",
+     "g": "n"
+    },
+    {
+     "t": "alten Stuhl",
+     "g": "m"
+    },
+    "altem Holz: -em, alter Farbe: -er"
+   ]
+  ],
+  "notes": [
+   "The article shows the signal → the adjective takes -e or -en.",
+   "No signal (no article, or ein without ending) → the adjective shows it: -er, -es, -em, -e.",
+   "Plural with no article: gute Bilder, mit guten Bildern."
+  ],
+  "examples": [
+   {
+    "de": "Ich suche einen gebrauchten Rahmen.",
+    "en": "I'm looking for a used frame."
+   },
+   {
+    "de": "Wir malen mit frischer Farbe.",
+    "en": "We paint with fresh paint."
+   }
+  ],
+  "videos": [],
+  "chapter": "B1 ch 9",
+  "lessons": [
+   "b1-c09-07",
+   "b1-c09-08",
+   "b1-c09-09",
+   "b1-c09-12"
   ]
  }
 ]

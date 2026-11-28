@@ -139,3 +139,19 @@ daß
 Metal
 Barfußpfad
 Infokasten
+# B1 ch09: Innsbruck names, art/theatre words, Austrian net, der Kulturteil (correct)
+Dachl
+Mander
+Ambras
+Bergisel
+Zaha
+Hadid
+Improtheater
+Improgruppe
+Improszene
+Mozarthaus
+Requisite
+Geschmackssache
+net
+der Kulturteil
+den Kulturteil
