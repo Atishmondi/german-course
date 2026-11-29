@@ -947,7 +947,7 @@
        ]
       }
      },
-     "more": "Ask yourself: is it a thing, or a quality? Money, worries and time are things, so you put mehr or weniger in front of them, with no ending: mehr Geld, weniger Sorgen. Expensive, calm and small are qualities, so you use the comparative: teurer, ruhiger, kleiner. Then the half is easy to build: je plus the comparative, then the subject, then the rest, and the verb at the very end. The same two questions work in the desto-half.",
+     "more": "Ask yourself: is it a thing, or a quality? Money, worries and time are things, so you put mehr or weniger in front of them, with no ending: mehr Geld, weniger Sorgen. Expensive, calm and small are qualities, so you use the comparative: teurer, ruhiger, kleiner. Then the half is easy to build: je plus the comparative, then the subject, then the rest, and the verb at the very end. The same idea works in the desto-half.",
      "table": {
       "headers": [
        "you want to say",
@@ -1046,7 +1046,7 @@
       }
      ],
      "deeper": {
-      "text": "You can also keep the nouns and drop only the verbs: Je später der Abend, desto schöner die Gäste is a well-known saying. And Je eher, desto lieber means the sooner the better from the speaker's view: I would like it as soon as possible. Short forms never need a verb, so there is nothing to place.",
+      "text": "You can also keep the nouns and drop only the verbs: Je später der Abend, desto schöner die Gäste is a well-known saying. And Je eher, desto lieber means the sooner the better, from the speaker's side: I would like it as soon as possible. Short forms never need a verb, so there is nothing to place.",
       "example": {
        "de": "Je später der Abend, desto schöner die Gäste.",
        "en": "The later the evening, the nicer the guests.",
@@ -1440,7 +1440,7 @@
     },
     {
      "type": "choice",
-     "prompt": "Which word starts the second half?  Je mehr Zeit ich habe, ___ mehr lese ich.",
+     "prompt": "Which word starts the second half? Je mehr Zeit ich habe, ___ mehr lese ich.",
      "options": [
       "weil",
       "desto",
@@ -1601,7 +1601,7 @@
      "examples": [
       {
        "de": "Herr Ali ist großzügig: Er gibt den Gästen manchmal einen Kaffee aus.",
-       "en": "Herr Ali is generous: sometimes he gives the guests a coffee."
+       "en": "Herr Ali is generous: sometimes he treats the guests to a coffee."
       },
       {
        "de": "Leon ist großzügig zu seinen Freunden.",
@@ -1622,7 +1622,7 @@
        "en": "Every month Mira puts something aside for the emergency fund."
       }
      ],
-     "forms": "die Notgroschen"
+     "forms": "kein Plural"
     },
     {
      "de": "das Taschengeld",
@@ -2704,7 +2704,7 @@
       }
      ],
      "deeper": {
-      "text": "Je … desto describes a parallel change: both halves grow together. Wenn … only states a condition without a trend. Compare: Je mehr Sie sparen, desto mehr Zinsen bekommen Sie (a trend) and Wenn Sie sparen, bekommen Sie Zinsen (an if).",
+      "text": "Je … desto describes a parallel change: both halves change together. Wenn … only states a condition without a trend. Compare: Je mehr Sie sparen, desto mehr Zinsen bekommen Sie (a trend) and Wenn Sie sparen, bekommen Sie Zinsen (an if).",
       "example": {
        "de": "Wenn Sie sparen, bekommen Sie Zinsen.",
        "en": "If you save, you get interest.",
@@ -3684,7 +3684,7 @@
       },
       {
        "de": "Zwar hat Mira jetzt ein Gehalt, aber sie spart trotzdem.",
-       "en": "Mira has a salary now, but she still saves.",
+       "en": "Admittedly Mira has a salary now, but she still saves.",
        "parts": [
         [
          "Zwar",
@@ -3848,7 +3848,7 @@
       },
       {
        "de": "Dagegen spricht, dass viele Menschen schlecht bezahlt werden.",
-       "en": "Against it speaks that many people are paid badly.",
+       "en": "What speaks against it is that many people are paid badly.",
        "parts": [
         [
          "Dagegen",
@@ -4506,7 +4506,7 @@
       }
      ],
      "deeper": {
-      "text": "You can combine the two patterns in one argument: first admit with zwar, then give the trend after aber. After aber the je-sentence is simply the first block of a normal sentence, so nothing changes in the word order of the pair.",
+      "text": "You can combine the two patterns in one argument: first admit with zwar, then give the trend after aber. After aber you can simply start a normal je … desto sentence, so the word order of the pair does not change.",
       "example": {
        "de": "Zwar ist das T-Shirt billig, aber je billiger es ist, desto schlechter sind oft die Bedingungen.",
        "en": "Admittedly the T-shirt is cheap, but the cheaper it is, the worse the conditions often are.",
@@ -5437,7 +5437,7 @@
       }
      ],
      "deeper": {
-      "text": "A passive participle hides who did the action. If you must say who, German needs a longer phrase (the last card), so in everyday speech people use a relative clause: das Fahrrad, das Ben repariert hat. Here is a useful point for adverts: with no article the ending shows the gender, so short ads often drop the article: Gebrauchtes Handy zu verkaufen.",
+      "text": "A passive participle hides who did the action. If you need to say who did it, use a relative clause: das Fahrrad, das Ben repariert hat. In adverts the article often disappears, and the ending then shows the gender: Gebrauchtes Handy zu verkaufen.",
       "example": {
        "de": "Gebrauchtes Handy zu verkaufen.",
        "en": "Used phone for sale.",
@@ -5553,7 +5553,7 @@
       }
      ],
      "deeper": {
-      "text": "Only two kinds of verbs make this adjective: verbs with an accusative object (card 3) and verbs with sein that describe a change. A verb like schlafen (hat geschlafen) has neither, so there is no das geschlafene Kind. Say das schlafende Kind instead, that is the next lesson. Some sein-participles are common in daily life: verschwunden, gestorben, gekommen.",
+      "text": "Only two kinds of verbs make this adjective: verbs with an accusative object (the last card) and verbs with sein that describe a change. A verb like schlafen (hat geschlafen) has neither, so there is no das geschlafene Kind. Say das schlafende Kind instead, that is the next lesson. Some sein-participles are common in daily life: verschwunden, gestorben, geschmolzen.",
       "example": {
        "de": "Ben sucht den verschwundenen Schlüssel.",
        "en": "Ben is looking for the missing key.",
@@ -6406,7 +6406,7 @@
        "en": "Price negotiable, it says in the ad."
       }
      ],
-     "forms": "die Verhandlungsbasen"
+     "forms": "meist nur Singular"
     },
     {
      "de": "gestohlen",
@@ -6743,7 +6743,7 @@
        ]
       }
      },
-     "more": "English adds -ing: rise, rising; laugh, laughing; boil, boiling. German adds -d to the whole infinitive: steigen becomes steigend, lachen becomes lachend, kochen becomes kochend. Say the infinitive first and put a d at the end. After that it is an ordinary adjective, so the endings you know do the rest: ein lachendes Kind, die steigenden Preise. The recipe has three short steps: infinitive, -d, ending",
+     "more": "English adds -ing: rise, rising; laugh, laughing; boil, boiling. German adds -d to the whole infinitive: steigen becomes steigend, lachen becomes lachend, kochen becomes kochend. Say the infinitive first and put a d at the end. After that it is an ordinary adjective, so the endings you know do the rest: ein lachendes Kind, die steigenden Preise. The recipe has three short steps: infinitive, -d, ending.",
      "table": {
       "headers": [
        "Infinitive",
@@ -6868,7 +6868,7 @@
       }
      ],
      "deeper": {
-      "text": "The Partizip I is the only participle that works with every verb, including verbs with haben that have no object: schlafen gives das schlafende Kind, which the Partizip II cannot do. That is why you meet it so often in notices: Vorsicht, spielende Kinder! The same -d form can also tell you what a thing does: ein einladender Raum is a room that invites.",
+      "text": "The Partizip I works with almost every verb, including verbs with haben that have no object: schlafen gives das schlafende Kind, which the Partizip II cannot do. That is why you meet it so often in notices: Vorsicht, spielende Kinder! The same -d form can also tell you what a thing does: ein einladender Raum is a room that invites.",
       "example": {
        "de": "Leise, hier ist ein schlafendes Kind.",
        "en": "Quiet, there is a sleeping child here.",
@@ -7084,7 +7084,7 @@
       },
       {
        "de": "Herr Ali erzählt lächelnd von seiner Küche.",
-       "en": "Herr Ali tells smiling about his kitchen.",
+       "en": "Smiling, Herr Ali talks about his kitchen.",
        "parts": [
         [
          "Herr",
@@ -7260,7 +7260,7 @@
       }
      ],
      "deeper": {
-      "text": "The same -d form also gives nouns: der Reisende, die Studierenden, die Vorsitzende. You met some of them in the chapter on adjective nouns. They take the adjective ending, so a man is der Reisende and a woman is die Reisende. Verbs such as sein and tun would give seiend and tuend, but these are rare and philosophical. Do not worry about them.",
+      "text": "The same -d form also gives nouns: der Reisende, die Studierenden, die Vorsitzende. Words like der Angestellte or der Jugendliche work the same way. They take the adjective ending, so a man is der Reisende and a woman is die Reisende. Verbs such as sein and tun would give seiend and tuend, but these are rare and philosophical. Do not worry about them.",
       "example": {
        "de": "Die Reisenden warten am Gleis.",
        "en": "The travellers wait on the platform.",
@@ -7609,7 +7609,7 @@
      ],
      "answer": 1,
      "hint": "Look for a noun directly after the participle.",
-     "explanation": "Only the third sentence has no noun after singend.",
+     "explanation": "Only the second sentence has no noun after singend.",
      "grammar": true
     },
     {
@@ -7736,7 +7736,7 @@
        "en": "Inflation is a big topic in the news."
       }
      ],
-     "forms": "die Inflationen (rare)"
+     "forms": "meist ohne Plural"
     },
     {
      "de": "an Wert verlieren",
@@ -7766,7 +7766,7 @@
        "en": "Herr Ali talks about the energy costs in the Löwen."
       }
      ],
-     "forms": "(only plural)"
+     "forms": "nur Plural"
     },
     {
      "de": "entscheidend",
@@ -7902,7 +7902,7 @@
      "answers": [
       "zwar"
      ],
-     "hint": "B1 chapter 12, lesson 2: the first half of a pair with aber.",
+     "hint": "B1 chapter 12, lesson 3: the first half of a pair with aber.",
      "explanation": "Das Essen ist zwar teuer, aber gut.",
      "grammar": true
     }
@@ -8107,7 +8107,7 @@
       }
      ],
      "deeper": {
-      "text": "The word ehrenamtlich is close but not the same. Ehrenamtlich work is done for free for an organisation, and you get nothing back directly. In a Tauschring you get something back, but not money: you get another person's time. Both words describe a way of helping, but only the Tauschring is a swap. If you are unsure about rules for your group, ask the organisers in your group.",
+      "text": "The word ehrenamtlich is close but not the same. Ehrenamtlich work is done for free for an organisation, and you get nothing back directly. In a Tauschring you get something back, but not money: you get another person's time. Both words describe a way of helping, but only the Tauschring is a swap.",
       "example": {
        "de": "Das Zeitkonto zeigt, wie viele Stunden man hat.",
        "en": "The time account shows how many hours you have.",
@@ -8363,7 +8363,7 @@
       }
      ],
      "deeper": {
-      "text": "Many learners say Seit wann bist du dabei? instead of machst du mit. Both are natural. Dabei sein is more general and means to be part of something; mitmachen stresses that you take an active part. Be careful with the tense: German uses the present for something that started in the past and still goes on, not the Perfekt. Wrong: Ich habe seit einem Jahr mitgemacht.",
+      "text": "Many people say Seit wann bist du dabei? instead of machst du mit. Both are natural. Dabei sein is more general and means to be part of something; mitmachen stresses that you take an active part. Be careful with the tense: German uses the present for something that started in the past and still goes on, not the Perfekt. Wrong: Ich habe seit einem Jahr mitgemacht.",
       "example": {
        "de": "Ich mache seit einem Jahr mit.",
        "en": "I have been taking part for a year.",
@@ -8466,7 +8466,7 @@
       }
      ],
      "deeper": {
-      "text": "Dafür and dagegen are da-words, which you learned in B1: da + preposition replaces a thing. Was bekommst du dafür? asks what you receive for the work. If you want to ask about a person, you cannot use dafür. Say Was bekommst du von ihm? instead. A useful answer to Lohnt sich das? is: Ja, vor allem für die Gemeinschaft.",
+      "text": "Dafür is a da-word: da + preposition points back to a thing you just mentioned, so Was bekommst du dafür? asks what you receive for the work. With a person you use the preposition plus a pronoun instead: Ich arbeite für sie, not dafür. A useful answer to Lohnt sich das? is: Ja, vor allem für die Gemeinschaft.",
       "example": {
        "de": "Ja, vor allem für die Gemeinschaft.",
        "en": "Yes, above all for the community.",
@@ -8494,7 +8494,7 @@
        ]
       }
      },
-     "more": "Take the three questions one by one. Wie oft trefft ihr euch? needs the same sich word as the subject: ihr trefft euch, wir treffen uns, sie treffen sich. Was bekommst du dafür? has dafür: it means for that, and it points back to the work you just described. Lohnt sich das? is short for Is it worth the effort? The answer is usually ja, because or nein, because plus a reason.",
+     "more": "Take the three questions one by one. Wie oft trefft ihr euch? needs the same sich word as the subject: ihr trefft euch, wir treffen uns, sie treffen sich. Was bekommst du dafür? has dafür: it means for that, and it points back to the work you just described. Lohnt sich das? is short for Is it worth the effort? Answer ja or nein and add a reason with weil.",
      "steps": [
       "Wie oft trefft ihr euch? → Jeden Donnerstag.",
       "Was bekommst du dafür? → Eine Stunde Gutschrift.",
@@ -8508,7 +8508,7 @@
      "examples": [
       {
        "de": "Die angebotenen Hilfen stehen auf dem Aushang.",
-       "en": "The offered helps are on the notice.",
+       "en": "The offered services are on the notice.",
        "parts": [
         [
          "Die",
@@ -8723,7 +8723,7 @@
       }
      ],
      "deeper": {
-      "text": "In the Sie form the reflexive word changes too: Wie oft treffen Sie sich? The question words stay the same. Notice also how Frau Weber answers in short, concrete sentences with real facts (jeden Donnerstag, eine Stunde, ein Nachbar). When you answer, be concrete in the same way. A vague answer such as viel or oft does not help a newcomer.",
+      "text": "With Sie the reflexive word is sich, as with er and sie: Wie oft treffen Sie sich? With ihr it is euch, with wir it is uns. Notice also how Frau Weber answers in short, concrete sentences with real facts (jeden Donnerstag, eine Stunde). When you answer, be concrete in the same way. A vague answer such as viel or oft does not help a newcomer.",
       "example": {
        "de": "Wir treffen uns jeden Donnerstag.",
        "en": "We meet every Thursday.",
@@ -9077,7 +9077,7 @@
        "en": "I am looking for tutoring in German."
       }
      ],
-     "forms": "(no plural)"
+     "forms": "kein Plural"
     },
     {
      "de": "der Tauschpartner, die Tauschpartnerin",
@@ -9151,7 +9151,7 @@
        "en": "What benefit does that have for me?"
       }
      ],
-     "forms": "(no plural)"
+     "forms": "kein Plural"
     },
     {
      "de": "ausgleichen",
@@ -9663,7 +9663,7 @@
       }
      ],
      "deeper": {
-      "text": "Das Konto überziehen means to take out more than you have, and the bank allows it only up to the Dispo limit. The Zinsen are a fee for this loan, and they are usually high for an overdraft. If you go beyond the agreed limit, the interest is often even higher. Das Wort Zinsen is only plural: die Zinsen.",
+      "text": "Das Konto überziehen means to take out more than you have, and the bank allows it only up to the Dispo limit. The Zinsen are a fee for this loan, and they are usually high for an overdraft. If you go beyond the agreed limit, the interest is often even higher. The word Zinsen is only plural: die Zinsen.",
       "example": {
        "de": "Je länger ich im Minus bin, desto höher sind die Zinsen.",
        "en": "The longer I am in the minus, the higher the interest.",
@@ -10016,8 +10016,8 @@
        ]
       },
       {
-       "de": "Entschuldigung, wenn ich unterbreche, ich möchte etwas sagen.",
-       "en": "Sorry to interrupt, I would like to say something.",
+       "de": "Entschuldigung, wenn ich unterbreche. Ich möchte etwas sagen.",
+       "en": "Sorry if I interrupt. I would like to say something.",
        "parts": [
         [
          "Entschuldigung,",
@@ -10032,11 +10032,11 @@
          "subject"
         ],
         [
-         "unterbreche,",
+         "unterbreche.",
          "verbend"
         ],
         [
-         "ich",
+         "Ich",
          "subject"
         ],
         [
@@ -10141,7 +10141,7 @@
     },
     {
      "title": "The WG talk: use what you know",
-     "body": "In the kitchen the whole WG discusses. You can already hear old patterns: je … desto for connected changes, a participle before a noun for details (das überzogene Konto, die steigenden Zinsen), and a passive sentence for processes. Read the dialogue and spot them.",
+     "body": "In the kitchen the whole WG discusses. You can already hear old patterns: je … desto for connected changes, a participle before a noun for details (das überzogene Konto, die steigenden Zinsen), and clauses with the verb at the end. Read the examples and the dialogue and spot them.",
      "lead": "The new phrases now meet your old grammar. Read the talk like a puzzle: where is the verb at the end, where does a participle describe a noun, and where does someone use a phrase to get a word in?",
      "examples": [
       {
@@ -10291,7 +10291,7 @@
         ],
         [
          "zahlen",
-         "verbend"
+         "verb2"
         ],
         [
          "muss,",
@@ -10348,7 +10348,7 @@
       "Ich bin schon fertig."
      ],
      "answer": 2,
-     "hint": "Look for the phrase with darf and kurz.",
+     "hint": "Which phrase asks for permission in a friendly way?",
      "explanation": "Darf ich kurz etwas dazu sagen? is the polite entry.",
      "grammar": false
     },
@@ -10530,7 +10530,7 @@
      ],
      "answer": 3,
      "hint": "After wegen comes the genitive plural: wegen der … -en.",
-     "explanation": "Wegen der steigenden Zinsen: genitive plural of the adjective ending -en.",
+     "explanation": "Wegen der steigenden Zinsen: genitive plural, the adjective ends in -en.",
      "grammar": true
     },
     {
@@ -10553,7 +10553,7 @@
       "to hope"
      ],
      "answer": 0,
-     "hint": "You say Entschuldigung, wenn ich unterbreche.",
+     "hint": "You do this when you speak while someone else is still talking.",
      "explanation": "Unterbrechen means to interrupt.",
      "grammar": false
     },
@@ -10586,7 +10586,7 @@
        "en": "I do not want to get into debt."
       }
      ],
-     "forms": "plural only"
+     "forms": "nur Plural"
     },
     {
      "de": "der Dispo",
@@ -10616,7 +10616,7 @@
        "en": "We pay the interest every month."
       }
      ],
-     "forms": "plural only"
+     "forms": "nur Plural"
     },
     {
      "de": "zurückzahlen",
@@ -10701,11 +10701,11 @@
        "en": "His behaviour was not fine."
       },
       {
-       "de": "Ich finde sein Verhalten sehr nett.",
-       "en": "I find his behaviour very nice."
+       "de": "Ich finde sein Verhalten sehr fair.",
+       "en": "I find his behaviour very fair."
       }
      ],
-     "forms": "no plural"
+     "forms": "kein Plural"
     },
     {
      "de": "sich verhalten",
@@ -10994,7 +10994,7 @@
     },
     {
      "title": "Culture: the Fuggerei in Augsburg",
-     "body": "The Fuggerei was founded in 1521 by the merchant Jakob Fugger in Augsburg. It is the oldest social housing estate in the world that is still in use. The yearly rent is still 0,88 Euro. The residents are Catholic citizens of Augsburg in need. They pray three prayers a day for the founders. At night the gates are closed.",
+     "body": "The Fuggerei was founded in 1521 by the merchant Jakob Fugger in Augsburg. It is the oldest social housing estate in the world that is still in use. The yearly rent is still 0.88 euros. The residents are Catholic citizens of Augsburg in need. They pray three prayers a day for the founders. At night the gates are closed.",
      "lead": "Before you read a text about a place, you need the facts. Here they are, all in short sentences with words you know, plus a few new ones such as der Kaufmann and die Sozialsiedlung.",
      "examples": [
       {
@@ -11037,7 +11037,7 @@
       },
       {
        "de": "Die Bewohner zahlen nur 0,88 Euro Miete im Jahr.",
-       "en": "The residents pay only 0,88 Euro rent a year.",
+       "en": "The residents pay only 0.88 euros rent a year.",
        "parts": [
         [
          "Die",
@@ -11284,7 +11284,7 @@
       }
      ],
      "deeper": {
-      "text": "Many information texts put the most important facts at the beginning, in the Vorspann. If your time is short, read the title, the Vorspann and the first sentence under each heading, and you already know about 70 per cent of the text. Numbers, years and names often hold the main information, so look at them with extra care.",
+      "text": "Many information texts put the most important facts at the beginning, in the Vorspann. If your time is short, read the title, the Vorspann and the first sentence under each heading, and you already know most of the key facts. Numbers, years and names often hold the main information, so look at them with extra care.",
       "example": {
        "de": "Zahlen und Namen stehen oft am Anfang.",
        "en": "Numbers and names are often at the beginning.",
@@ -11437,7 +11437,7 @@
       },
       {
        "de": "Laut dem Text zahlen die Bewohner nur 0,88 Euro.",
-       "en": "According to the text the residents pay only 0,88 Euro.",
+       "en": "According to the text the residents pay only 0.88 euros.",
        "parts": [
         [
          "Laut",
@@ -11551,7 +11551,7 @@
     },
     {
      "title": "Participles in a text: die dort wohnenden Menschen",
-     "body": "Information texts like long noun groups with participles: die gegründete Siedlung, die dort wohnenden Menschen, die geschlossenen Tore. The participle stands before the noun and has an adjective ending. You do not need to write such groups yet. Learn to recognise them: find the noun and ask what the participle tells you about it.",
+     "body": "Information texts like to use long noun groups with participles: die gegründete Siedlung, die dort wohnenden Menschen, die geschlossenen Tore. The participle stands before the noun and has an adjective ending. You do not need to write such groups yet. Learn to recognise them: find the noun and ask what the participle tells you about it.",
      "lead": "You know Partizip I and II as adjectives. Real texts use them often and in longer groups. This card helps you read them without panic, so you can still understand the text in a quick read.",
      "examples": [
       {
@@ -11722,7 +11722,7 @@
     },
     {
      "title": "Pronunciation: word stress",
-     "body": "German words are mostly stressed on the first syllable: GELD, KONto. In compounds the first part is stressed: HAUShaltsbuch. The prefixes be-, ge-, ver-, er-, zer-, ent- are never stressed: beZAHlen. Separable prefixes are stressed: EINzahlen. Verbs on -ieren are stressed on -ie-: finanZIEren. Many loanwords end stressed: InflatiON.",
+     "body": "German words are mostly stressed on the first syllable: GELD, KONto. In compounds the first part is stressed: HAUShaltsbuch. The prefixes be-, ge-, ver-, er-, zer-, ent- are never stressed: beZAHlen. Separable prefixes are stressed: EINzahlen. Verbs on -ieren are stressed on -ie-: finanZIEren. Many loanwords end stressed: InflaTION.",
      "lead": "Good pronunciation helps people understand you quickly. German has simple stress rules. Learn six of them, and you can say most new words right from the first time you see them.",
      "examples": [
       {
@@ -11865,7 +11865,7 @@
        ],
        [
         "many loanwords at the end",
-        "InflatiON, ProduktiON"
+        "InflaTION, ProdukTION"
        ]
       ]
      }
@@ -12049,7 +12049,7 @@
     },
     {
      "type": "build",
-     "prompt": "Put in order: I read that the residents pray three prayers a day.",
+     "prompt": "Put in order: I read that the residents say three prayers a day.",
      "tokens": [
       "dass",
       "Ich",
@@ -12061,7 +12061,7 @@
       "Gebete",
       "am",
       "Tag",
-      "beten."
+      "sprechen."
      ],
      "answer": [
       "Ich",
@@ -12074,10 +12074,10 @@
       "Gebete",
       "am",
       "Tag",
-      "beten."
+      "sprechen."
      ],
      "hint": "The dass-clause ends with the verb.",
-     "explanation": "Ich habe gelesen, dass die Bewohner drei Gebete am Tag beten.",
+     "explanation": "Ich habe gelesen, dass die Bewohner drei Gebete am Tag sprechen.",
      "grammar": true
     },
     {
@@ -12091,7 +12091,7 @@
      ],
      "answer": 3,
      "hint": "Many loanwords on -ion are stressed at the end.",
-     "explanation": "InflatiON.",
+     "explanation": "InflaTION.",
      "grammar": false
     },
     {
@@ -12143,7 +12143,7 @@
        "en": "Frau Weber visited the Fuggerei."
       }
      ],
-     "forms": "name"
+     "forms": "Eigenname"
     },
     {
      "de": "der Kaufmann",
@@ -12278,7 +12278,7 @@
        "en": "With his wealth he helped others."
       }
      ],
-     "forms": "no plural"
+     "forms": "kein Plural"
     },
     {
      "de": "das Gebet",
@@ -12525,7 +12525,7 @@
     },
     {
      "title": "Looking back: Perfekt, Präteritum, Plusquamperfekt",
-     "body": "For the past you have three tools. Use the Perfekt when you speak about something finished: Ben hat sein Studium beendet. Use the Präteritum for stories and for sein, haben and modal verbs: Wir waren nervös. Use the Plusquamperfekt for what happened before another past event: Nachdem Mira fertig gewesen war, …",
+     "body": "For the past you have three tools. Use the Perfekt when you speak about something finished: Ben hat sein Studium beendet. Use the Präteritum for stories and for sein, haben and modal verbs: Wir waren nervös. Use the Plusquamperfekt for what happened before another past event: Nachdem Mira ihr Studium beendet hatte, …",
      "lead": "The party is a good moment to look back. You choose the tense that fits: speaking, telling a story, or putting two past events in order.",
      "examples": [
       {
@@ -12705,7 +12705,7 @@
        [
         "Plusquamperfekt",
         "before another past event",
-        "Nachdem Mira fertig war, fing sie an."
+        "Nachdem Mira ihr Studium beendet hatte, fing sie an."
        ]
       ]
      }
@@ -13396,8 +13396,8 @@
     },
     {
      "title": "Frau Weber's speech: the whole course in one minute",
-     "body": "Frau Weber gives a short speech. You will find nearly everything from this course in it: past tenses, the passive, wishes, plans and thanks. Read it slowly. How many of the B1 points can you recognise?",
-     "lead": "This is the last card of the course. Read the speech and look for the tools you have learned: the Perfekt, the Plusquamperfekt, je … desto, the passive, werden and the toast. You can understand a real speech now.",
+     "body": "Frau Weber gives a short speech. You will find nearly everything from this course in it: past tenses, je … desto, wishes, plans and thanks. Read it slowly. How many of the B1 points can you recognise?",
+     "lead": "This is the last card of the course. Read the speech and look for the tools you have learned: the Perfekt, the Plusquamperfekt, je … desto, werden and the toast. You can understand a real speech now.",
      "examples": [
       {
        "de": "Heute sprechen sie viel besser, als ich damals gedacht hatte.",
@@ -13975,7 +13975,7 @@
        "en": "The tears run, but everyone laughs."
       }
      ],
-     "forms": "plural only"
+     "forms": "nur Plural"
     },
     {
      "de": "der Neubeginn",
@@ -13990,7 +13990,7 @@
        "en": "For Ben the degree is a new start."
       }
      ],
-     "forms": "no plural"
+     "forms": "kein Plural"
     },
     {
      "de": "Auf euch!",
@@ -14186,7 +14186,7 @@
        "in cash"
       ],
       "answer": 1,
-      "hint": "A word with Auftrag.",
+      "hint": "Look at what he says about the rent.",
       "explanation": "Meine Miete zahle ich per Dauerauftrag.",
       "grammar": false
      },
@@ -14233,7 +14233,7 @@
    },
    "listening": {
     "title": "Beim Bankberater und im Radio",
-    "script": "Kundenberaterin: Guten Tag! Was kann ich für Sie tun?\nMira: Guten Tag. Ich möchte ein Girokonto eröffnen. Ich bekomme jetzt mein erstes Gehalt von Datenhafen.\nKundenberaterin: Sehr gern. Haben Sie Ihren Ausweis und eine Meldebescheinigung dabei?\nMira: Ja, hier bitte.\nKundenberaterin: Danke. Dann füllen wir den Antrag zusammen aus.\nMira: Was kostet das Konto im Monat?\nKundenberaterin: Bei diesem Konto ist es kostenlos, wenn jeden Monat Geld eingeht.\nMira: Gut, mein Gehalt kommt jeden Monat. Gibt es eine Karte dazu?\nKundenberaterin: Ja, Sie bekommen eine Karte. Damit können Sie auch kontaktlos bezahlen.\nMira: Ich möchte die Miete per Dauerauftrag zahlen. Geht das?\nKundenberaterin: Ja, das richten wir ein. Ihre IBAN beginnt mit DE. Bitte lesen Sie auch das Kleingedruckte.\nMira: Und das Online-Banking?\nKundenberaterin: Das ist kein Problem. Aber merken Sie sich: Wir fragen Sie nie per E-Mail oder Telefon nach Ihrer PIN oder TAN.\nMira: Verstanden. Zwar bin ich ein bisschen nervös, aber es geht schnell.\nKundenberaterin: Hier ist Ihr Antrag. Bitte unterschreiben Sie hier.\nModerator: Und jetzt zu unserem Thema: billige Kleidung. Ist ein T-Shirt manchmal zu billig?\nGast: Zwar freuen sich viele Kunden über niedrige Preise, aber die Lieferkette ist oft sehr lang. Je billiger ein T-Shirt ist, desto weniger bekommen oft die Menschen in der Fabrik.\nModerator: Dagegen sagen manche Konzerne, dass sie viele Arbeitsplätze schaffen.\nGast: Das stimmt. Dafür spricht, dass Menschen Arbeit bekommen. Allerdings sind die Arbeitsbedingungen oft schlecht. Ein Siegel für fairen Handel kann helfen.\nModerator: Danke für das Gespräch.",
+    "script": "Kundenberaterin: Guten Tag! Was kann ich für Sie tun?\nMira: Guten Tag. Ich möchte ein Girokonto eröffnen. Ich bekomme jetzt mein erstes Gehalt von Datenhafen.\nKundenberaterin: Sehr gern. Haben Sie Ihren Ausweis und eine Meldebescheinigung dabei?\nMira: Ja, hier bitte.\nKundenberaterin: Danke. Dann füllen wir den Antrag zusammen aus.\nMira: Was kostet das Konto im Monat?\nKundenberaterin: Bei diesem Konto ist es kostenlos, wenn jeden Monat Geld eingeht.\nMira: Gut, mein Gehalt kommt jeden Monat. Gibt es eine Karte dazu?\nKundenberaterin: Ja, Sie bekommen eine Karte. Damit können Sie auch kontaktlos bezahlen.\nMira: Ich möchte die Miete per Dauerauftrag zahlen. Geht das?\nKundenberaterin: Ja, das richten wir ein. Ihre IBAN beginnt mit DE. Bitte lesen Sie auch das Kleingedruckte.\nMira: Und das Online-Banking?\nKundenberaterin: Das ist kein Problem. Aber merken Sie sich: Wir fragen Sie nie per E-Mail oder Telefon nach Ihrer PIN oder TAN.\nMira: Verstanden. Zwar bin ich ein bisschen nervös, aber es geht schnell.\nKundenberaterin: Hier ist Ihr Antrag. Bitte unterschreiben Sie hier.\nModerator: Und jetzt zu unserem Thema: billige Kleidung. Ist ein T-Shirt manchmal zu billig?\nGast: Zwar freuen sich viele Kunden über niedrige Preise, aber die Lieferkette ist oft sehr lang. Je billiger ein T-Shirt ist, desto weniger Geld bekommen oft die Menschen in der Fabrik.\nModerator: Dagegen sagen manche Konzerne, dass sie viele Arbeitsplätze schaffen.\nGast: Das stimmt. Dafür spricht, dass Menschen Arbeit bekommen. Allerdings sind die Arbeitsbedingungen oft schlecht. Ein Siegel für fairen Handel kann helfen.\nModerator: Danke für das Gespräch.",
     "glossary": [
      {
       "de": "unterschreiben",
@@ -14576,7 +14576,7 @@
    "day": 2,
    "reading": {
     "title": "Verkaufe gebrauchtes Fahrrad – und ein Aushang im Viertel",
-    "text": "Verkaufe gebrauchtes Fahrrad – und ein Aushang im Viertel\n\nAnzeige im Internet\n\nVerkaufe mein gebrauchtes Fahrrad. Es ist drei Jahre alt und fast wie neu. Der Rahmen hat nur einen kleinen Kratzer. Der reparierte Hinterreifen hält gut, und das Licht ist funktionstüchtig. Ich versende das Rad nicht, bitte holen Sie es bei mir ab, am besten am Wochenende. Der Preis ist eine Verhandlungsbasis, man kann also verhandeln. Dazu gibt es einen Helm und ein Schloss. Die Käuferin oder der Käufer kann das Rad vorher gern probefahren. Das Schloss ist neu, denn das alte wurde gestohlen. Schreiben Sie mir einfach eine Nachricht. Ben\n\nAushang im Hausflur\n\nDas Viertel hilft – der neue Tauschring\n\nSteigende Preise, wachsende Kosten: Wir helfen uns lieber gegenseitig! Im Tauschring tauscht man Hilfe gegen Hilfe, ganz ohne Euro. Eine Stunde Hilfe ist eine Stunde Gutschrift. Die gutgeschriebenen Stunden stehen auf Ihrem Zeitkonto, und Ihr Guthaben können Sie bei jedem Mitglied nutzen.\n\nAngebotene Hilfen: Nachhilfe in Informatik, Fahrräder reparieren, Blumen gießen, Kuchen backen.\n\nGesuchte Hilfen: Hilfe beim Umzug, Gartenarbeit, Begleitung zum Arzt.\n\nWir treffen uns jeden Donnerstag um 18 Uhr im Gemeinschaftsraum. Die Mitgliedschaft ist unentgeltlich. Am ersten Abend stellen wir alle Angebote und Wünsche vor und erklären das Zeitkonto noch einmal. Wer mitmachen möchte, trägt sich in die Liste ein oder spricht mich an. Frau Weber",
+    "text": "Verkaufe gebrauchtes Fahrrad – und ein Aushang im Viertel\n\nAnzeige im Internet\n\nVerkaufe mein gebrauchtes Fahrrad. Es ist drei Jahre alt und fast wie neu. Der Rahmen hat nur einen kleinen Kratzer. Der reparierte Hinterreifen hält gut, und das Licht ist funktionstüchtig. Ich versende das Rad nicht, bitte holen Sie es bei mir ab, am besten am Wochenende. Der Preis ist eine Verhandlungsbasis, man kann also verhandeln. Dazu gibt es einen Helm und ein Schloss. Die Käuferin oder der Käufer kann das Rad vorher gern probefahren. Das Schloss ist neu, denn das alte wurde gestohlen. Schreiben Sie mir einfach eine Nachricht. Ben\n\nAushang im Hausflur\n\n„Viertel hilft“ – der neue Tauschring\n\nSteigende Preise, wachsende Kosten: Wir helfen uns lieber gegenseitig! Im Tauschring tauscht man Hilfe gegen Hilfe, ganz ohne Euro. Eine Stunde Hilfe ist eine Stunde Gutschrift. Die gutgeschriebenen Stunden stehen auf Ihrem Zeitkonto, und Ihr Guthaben können Sie bei jedem Mitglied nutzen.\n\nAngebotene Hilfen: Nachhilfe in Informatik, Fahrräder reparieren, Blumen gießen, Kuchen backen.\n\nGesuchte Hilfen: Hilfe beim Umzug, Gartenarbeit, Begleitung zum Arzt.\n\nWir treffen uns jeden Donnerstag um 18 Uhr im Gemeinschaftsraum. Die Mitgliedschaft ist unentgeltlich. Am ersten Abend stellen wir alle Angebote und Wünsche vor und erklären das Zeitkonto noch einmal. Wer mitmachen möchte, trägt sich in die Liste ein oder spricht mich an. Frau Weber",
     "glossary": [
      {
       "de": "der Hinterreifen",
