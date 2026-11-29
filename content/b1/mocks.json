@@ -1,0 +1,2187 @@
+[
+ {
+  "id": "b1-mock-1",
+  "level": "b1",
+  "title": "B1-Probeprüfung 1: Reisen, Arbeit und Veränderungen",
+  "sections": [
+   {
+    "skill": "listening",
+    "instructions": "Part 1. You will hear four short conversations. Choose the right answer. You can play the audio as often as you like in practice.",
+    "text": "Erster Dialog.\nBen: Entschuldigung, können Sie mir sagen, wann der nächste Zug nach Leipzig fährt?\nMitarbeiterin: Der Regionalzug um 14.10 Uhr fällt heute leider aus. Der nächste Zug fährt um 14.40 Uhr von Gleis drei.\nBen: Muss ich umsteigen?\nMitarbeiterin: Nein, der Zug fährt direkt. Obwohl er langsamer ist als der ICE, ist er viel günstiger.\nZweiter Dialog.\nLeon: Mira, dein Fahrrad steht ja schon wieder im Flur. Ist es kaputt?\nMira: Ja, die Bremse funktioniert nicht. Ich lasse es morgen im Repair-Café reparieren.\nLeon: Warum machst du das nicht selbst?\nMira: Ich habe es letzte Woche versucht, aber es hat nicht geklappt. Deshalb lasse ich mir lieber helfen.\nDritter Dialog.\nAnna: Herr Ali, Sie lebten doch früher in Zürich. Was vermissen Sie am meisten?\nHerr Ali: Die Berge. Am Wochenende fuhr ich oft in die Alpen und wanderte den ganzen Tag.\nAnna: Und warum sind Sie nach Berlin gekommen?\nHerr Ali: Ich wollte schon immer ein eigenes Restaurant haben. In Berlin habe ich endlich eins gefunden, und hier bin ich glücklich.\nVierter Dialog.\nAnna: Guten Tag, hier ist Anna. Ich rufe wegen der Anzeige an. Ist die Stelle als Kursleiterin noch frei?\nFrau Huber: Ja, die Stelle ist noch frei. Hätten Sie am Donnerstag Zeit für ein Gespräch?\nAnna: Am Donnerstag arbeite ich leider bis sechs. Würde Ihnen auch Freitagvormittag passen?\nFrau Huber: Ja, Freitag um zehn Uhr passt gut. Bringen Sie bitte ein paar Bilder von Ihren Kursen mit.",
+    "questions": [
+     {
+      "type": "choice",
+      "prompt": "Dialog 1: Which train does Ben take?",
+      "options": [
+       "the train at 14.40",
+       "the train at 14.10",
+       "the ICE"
+      ],
+      "answer": 0,
+      "hint": "One train does not run today.",
+      "explanation": "Der Zug um 14.10 Uhr fällt aus. Der nächste fährt um 14.40 Uhr."
+     },
+     {
+      "type": "choice",
+      "prompt": "Dialog 1: What does the employee say about this train?",
+      "options": [
+       "It is faster than the ICE.",
+       "It is much cheaper than the ICE.",
+       "It leaves from platform one."
+      ],
+      "answer": 1,
+      "hint": "Listen for obwohl.",
+      "explanation": "Obwohl er langsamer ist, ist er viel günstiger. Er fährt von Gleis drei."
+     },
+     {
+      "type": "choice",
+      "prompt": "Dialog 2: What will Mira do with her bike?",
+      "options": [
+       "repair it alone again",
+       "buy a new one",
+       "have it repaired at the Repair-Café"
+      ],
+      "answer": 2,
+      "hint": "Listen for lassen.",
+      "explanation": "Mira lässt ihr Fahrrad im Repair-Café reparieren, weil es allein nicht geklappt hat."
+     },
+     {
+      "type": "choice",
+      "prompt": "Dialog 3: What does Herr Ali miss about Zürich?",
+      "options": [
+       "the mountains",
+       "his old colleagues",
+       "the hotel food"
+      ],
+      "answer": 0,
+      "hint": "Listen to his answer after vermissen.",
+      "explanation": "Herr Ali sagt: Die Berge."
+     },
+     {
+      "type": "choice",
+      "prompt": "Dialog 4: When is Anna's interview?",
+      "options": [
+       "on Thursday at six o'clock",
+       "on Friday at ten o'clock",
+       "on Friday afternoon"
+      ],
+      "answer": 1,
+      "hint": "Anna cannot come on the first day.",
+      "explanation": "Am Donnerstag arbeitet Anna bis sechs, deshalb kommt sie am Freitag um zehn."
+     },
+     {
+      "type": "choice",
+      "prompt": "Dialog 4: What should Anna bring?",
+      "options": [
+       "her school certificates",
+       "a letter from her boss",
+       "some pictures from her courses"
+      ],
+      "answer": 2,
+      "hint": "Listen to Frau Huber's last sentence.",
+      "explanation": "Frau Huber sagt: Bringen Sie bitte ein paar Bilder von Ihren Kursen mit."
+     }
+    ]
+   },
+   {
+    "skill": "listening",
+    "instructions": "Part 2. You will hear four announcements. Say whether each sentence is right (Richtig) or wrong (Falsch).",
+    "text": "Erste Durchsage.\nSehr geehrte Fahrgäste, wegen einer Störung hat der ICE nach Hamburg heute etwa dreißig Minuten Verspätung. Fahrgäste nach Kiel steigen bitte in Hamburg in den Regionalzug um. Dieser Zug wartet.\nZweite Durchsage.\nLiebe Kundinnen und Kunden, unser Geschäft schließt heute schon um achtzehn Uhr, da wir neue Kassen bekommen. Ab morgen können Sie bei uns auch mit dem Handy bezahlen.\nDritte Durchsage.\nUnd nun das Wetter. Am Vormittag ist es in ganz Bayern noch sonnig. Am Nachmittag kommen von Westen Wolken, und es kann Gewitter geben. In den Alpen sollten Wanderer deshalb früh losgehen.\nVierte Durchsage.\nHier ist die Mailbox der Praxis Doktor Lange. Die Praxis ist vom dritten bis zum vierzehnten August geschlossen. In dringenden Fällen wenden Sie sich bitte an die Praxis Doktor Brandt in der Goethestraße.",
+    "questions": [
+     {
+      "type": "choice",
+      "prompt": "The ICE to Hamburg is about half an hour late.",
+      "options": [
+       "Richtig",
+       "Falsch"
+      ],
+      "answer": 0,
+      "hint": "Listen for Verspätung.",
+      "explanation": "Der ICE hat etwa dreißig Minuten Verspätung."
+     },
+     {
+      "type": "choice",
+      "prompt": "Passengers to Kiel must take a bus in Hamburg.",
+      "options": [
+       "Richtig",
+       "Falsch"
+      ],
+      "answer": 1,
+      "hint": "Listen for umsteigen.",
+      "explanation": "Sie steigen in Hamburg in den Regionalzug um, nicht in einen Bus."
+     },
+     {
+      "type": "choice",
+      "prompt": "The shop is open longer than usual today.",
+      "options": [
+       "Richtig",
+       "Falsch"
+      ],
+      "answer": 1,
+      "hint": "Listen for schon.",
+      "explanation": "Das Geschäft schließt heute schon um achtzehn Uhr."
+     },
+     {
+      "type": "choice",
+      "prompt": "Hikers in the Alps should start early.",
+      "options": [
+       "Richtig",
+       "Falsch"
+      ],
+      "answer": 0,
+      "hint": "Listen to the last sentence of the weather.",
+      "explanation": "Weil es am Nachmittag Gewitter geben kann, sollten Wanderer früh losgehen."
+     },
+     {
+      "type": "choice",
+      "prompt": "During the holidays, patients can go to another practice.",
+      "options": [
+       "Richtig",
+       "Falsch"
+      ],
+      "answer": 0,
+      "hint": "Listen for dringenden Fällen.",
+      "explanation": "In dringenden Fällen gehen Patienten zur Praxis Doktor Brandt."
+     }
+    ]
+   },
+   {
+    "skill": "listening",
+    "instructions": "Part 3. You will hear a radio programme with Frau Weber. Choose the right answer.",
+    "text": "Radiosendung „Wendepunkte“.\nModerator: Herzlich willkommen bei „Wendepunkte“! Heute ist Frau Weber bei uns. Frau Weber, Sie lebten viele Jahre in Hamburg. Warum sind Sie nach Berlin gezogen?\nFrau Weber: Ehrlich gesagt war es Zufall. Eine Schule in Berlin suchte eine Deutschlehrerin für Erwachsene, und ich wollte schon lange etwas Neues ausprobieren. Obwohl ich Hamburg sehr liebte, habe ich mich beworben.\nModerator: Was war am Anfang schwer?\nFrau Weber: Die Stadt ist so groß! In den ersten Wochen fuhr ich mit der U-Bahn oft in die falsche Richtung. Außerdem vermisste ich den Hafen und meine alten Nachbarn.\nModerator: Und heute?\nFrau Weber: Heute fühle ich mich hier zu Hause. Ich engagiere mich im Nachbarschaftsverein „Viertel hilft“, und meine Katze hat einen neuen Lieblingsplatz am Fenster gefunden.\nModerator: Was raten Sie Menschen, die vor einer großen Veränderung stehen?\nFrau Weber: Man sollte nicht zu lange warten. Wenn man immer nur nachdenkt, verpasst man die Chance.",
+    "questions": [
+     {
+      "type": "choice",
+      "prompt": "Why did Frau Weber move to Berlin?",
+      "options": [
+       "A school there was looking for a teacher.",
+       "Her family lives in Berlin.",
+       "Flats in Berlin were cheaper."
+      ],
+      "answer": 0,
+      "hint": "Listen to her first answer.",
+      "explanation": "Eine Schule in Berlin suchte eine Deutschlehrerin für Erwachsene."
+     },
+     {
+      "type": "choice",
+      "prompt": "What was difficult at the beginning?",
+      "options": [
+       "She could not find any work.",
+       "She often took the U-Bahn in the wrong direction.",
+       "Her flat was too expensive."
+      ],
+      "answer": 1,
+      "hint": "Listen for in den ersten Wochen.",
+      "explanation": "In den ersten Wochen fuhr sie oft in die falsche Richtung."
+     },
+     {
+      "type": "choice",
+      "prompt": "What did she miss?",
+      "options": [
+       "the mountains",
+       "her old students",
+       "the harbour and her old neighbours"
+      ],
+      "answer": 2,
+      "hint": "Listen for vermisste.",
+      "explanation": "Sie vermisste den Hafen und ihre alten Nachbarn."
+     },
+     {
+      "type": "choice",
+      "prompt": "Where is Frau Weber active today?",
+      "options": [
+       "in a neighbourhood club",
+       "in a sports club",
+       "in a choir"
+      ],
+      "answer": 0,
+      "hint": "Listen for engagiere mich.",
+      "explanation": "Sie engagiert sich im Nachbarschaftsverein „Viertel hilft“."
+     },
+     {
+      "type": "choice",
+      "prompt": "What is her advice?",
+      "options": [
+       "People should think about it for a year.",
+       "People should not wait too long.",
+       "People should only move with friends."
+      ],
+      "answer": 1,
+      "hint": "Listen to her last answer.",
+      "explanation": "Man sollte nicht zu lange warten, sonst verpasst man die Chance."
+     }
+    ]
+   },
+   {
+    "skill": "reading",
+    "instructions": "Part 1. Read the text. Say whether each sentence is right (Richtig) or wrong (Falsch).",
+    "text": "Von: Leon\nAn: Ben\nBetreff: Ostsee im Juli?\n\nHallo Ben,\nhast du Lust, im Juli mit Mira und mir an die Ostsee zu fahren? Ich habe ein günstiges Angebot gefunden: eine Woche auf einem Campingplatz in der Nähe von Rostock, direkt am Strand. Da Mira kein Auto hat, würden wir mit der Bahn fahren. Das dauert länger, aber es ist billiger und besser für die Umwelt.\nMira möchte unbedingt im Zelt schlafen. Ich finde es auch toll, abends am Feuer zu sitzen, obwohl ich ehrlich gesagt lieber in einem richtigen Bett schlafe. Für Regentage könnten wir einen kleinen Wohnwagen mieten. Der kostet aber zwanzig Euro mehr pro Nacht.\nWenn du mitkommst, müssten wir bis Freitag buchen, sonst ist das Angebot weg. Anna kann leider nicht mitkommen, weil sie in Wien arbeitet. Sag mir bitte bald Bescheid!\nViele Grüße\nLeon",
+    "questions": [
+     {
+      "type": "choice",
+      "prompt": "Leon, Mira and Ben would travel by car.",
+      "options": [
+       "Richtig",
+       "Falsch"
+      ],
+      "answer": 1,
+      "hint": "Look for Da Mira kein Auto hat.",
+      "explanation": "Sie würden mit der Bahn fahren."
+     },
+     {
+      "type": "choice",
+      "prompt": "Leon would rather sleep in a real bed.",
+      "options": [
+       "Richtig",
+       "Falsch"
+      ],
+      "answer": 0,
+      "hint": "Look for obwohl.",
+      "explanation": "Leon schreibt, dass er lieber in einem richtigen Bett schläft."
+     },
+     {
+      "type": "choice",
+      "prompt": "The caravan costs the same as the tent.",
+      "options": [
+       "Richtig",
+       "Falsch"
+      ],
+      "answer": 1,
+      "hint": "Look for zwanzig Euro.",
+      "explanation": "Der Wohnwagen kostet zwanzig Euro mehr pro Nacht."
+     },
+     {
+      "type": "choice",
+      "prompt": "They have to book by Friday.",
+      "options": [
+       "Richtig",
+       "Falsch"
+      ],
+      "answer": 0,
+      "hint": "Look for sonst.",
+      "explanation": "Sie müssten bis Freitag buchen, sonst ist das Angebot weg."
+     },
+     {
+      "type": "choice",
+      "prompt": "Anna is coming on the trip too.",
+      "options": [
+       "Richtig",
+       "Falsch"
+      ],
+      "answer": 1,
+      "hint": "Look for the reason with weil.",
+      "explanation": "Anna kann nicht mitkommen, weil sie in Wien arbeitet."
+     }
+    ]
+   },
+   {
+    "skill": "reading",
+    "instructions": "Part 2. Read the notices. Choose the right notice or the right answer.",
+    "text": "A: Werkstudentin oder Werkstudent (m/w/d) gesucht\nDie Firma Datenhafen sucht ab sofort Unterstützung für ihr App-Team. Sie studieren Informatik und haben schon erste Erfahrung mit Apps? Dann bewerben Sie sich! 15–20 Stunden pro Woche, flexible Arbeitszeiten, 16 Euro pro Stunde. Bewerbungen bitte per E-Mail an Frau Krause.\n\nB: Repair-Café im Nachbarschaftshaus\nIhr Toaster ist kaputt? Ihre Jacke hat ein Loch? Wegwerfen muss nicht sein! Jeden ersten Samstag im Monat reparieren wir gemeinsam, von 11 bis 16 Uhr. Werkzeug bringen wir mit, Ersatzteile müssen Sie selbst kaufen. Kaffee und Kuchen gibt es gegen eine Spende.\n\nC: Last-Minute-Angebot: Wandern in Tirol\nSieben Nächte im Berghotel mit Frühstück, ab 399 Euro pro Person. Die Anreise mit der Bahn ist im Preis enthalten. Buchbar bis zum 30. Juni im Reisebüro Sonnenweg.\n\nD: Fit für das Vorstellungsgespräch\nIn unserem Workshop üben Sie typische Fragen, bekommen Tipps zu Kleidung und Körpersprache und lernen, wie man eine gute Bewerbung schreibt. Dienstag, 18 bis 21 Uhr, Volkshochschule Mitte. Kosten: 25 Euro.",
+    "questions": [
+     {
+      "type": "choice",
+      "prompt": "Leon wants a cheap hiking holiday and does not want to drive. Which notice fits?",
+      "options": [
+       "Notice A",
+       "Notice B",
+       "Notice C",
+       "Notice D"
+      ],
+      "answer": 2,
+      "hint": "Look for Anreise.",
+      "explanation": "Anzeige C: Wandern in Tirol, die Bahnfahrt ist im Preis enthalten."
+     },
+     {
+      "type": "choice",
+      "prompt": "Ben's coffee machine is broken. He wants to repair it himself with some help. Which notice fits?",
+      "options": [
+       "Notice A",
+       "Notice B",
+       "Notice C",
+       "Notice D"
+      ],
+      "answer": 1,
+      "hint": "Look for reparieren.",
+      "explanation": "Anzeige B: Im Repair-Café reparieren alle gemeinsam."
+     },
+     {
+      "type": "choice",
+      "prompt": "Someone has a job interview next week and feels nervous. Which notice fits?",
+      "options": [
+       "Notice A",
+       "Notice B",
+       "Notice C",
+       "Notice D"
+      ],
+      "answer": 3,
+      "hint": "Look for Vorstellungsgespräch.",
+      "explanation": "Anzeige D: Im Workshop übt man typische Fragen."
+     },
+     {
+      "type": "choice",
+      "prompt": "Who pays for spare parts at the Repair-Café?",
+      "options": [
+       "the Repair-Café",
+       "nobody, they are free",
+       "the visitors themselves"
+      ],
+      "answer": 2,
+      "hint": "Look for Ersatzteile.",
+      "explanation": "Ersatzteile müssen die Besucher selbst kaufen."
+     },
+     {
+      "type": "choice",
+      "prompt": "How many hours a week is the job at Datenhafen?",
+      "options": [
+       "15 to 20 hours",
+       "16 hours",
+       "40 hours"
+      ],
+      "answer": 0,
+      "hint": "16 is a price, not a time.",
+      "explanation": "15–20 Stunden pro Woche; 16 Euro ist der Lohn pro Stunde."
+     }
+    ]
+   },
+   {
+    "skill": "reading",
+    "instructions": "Part 3. Read the magazine text. Choose the right answer.",
+    "text": "Vom Büro in die Backstube\n\nJonas Keller arbeitete zwölf Jahre lang als Bankkaufmann in Frankfurt. Er verdiente gut, aber glücklich war er nicht. „Ich saß den ganzen Tag vor dem Computer und wusste oft nicht, wofür ich das alles mache“, erzählt er. Am Wochenende backte er dagegen sehr gern Brot für seine Familie und seine Nachbarn.\nAls seine Firma vor drei Jahren eine Abteilung schloss, sah Jonas darin eine Chance. Obwohl seine Freunde die Idee seltsam fanden, begann er mit 38 Jahren eine Ausbildung zum Bäcker. „Das erste Jahr war hart. Ich musste um drei Uhr morgens aufstehen und verdiente viel weniger als vorher.“\nHeute hat Jonas eine kleine Bäckerei in Mainz. Seine Brote sind so beliebt, dass er mittags oft kein Brot mehr hat. Er arbeitet mehr als früher, trotzdem ist er zufriedener. „Wenn ich noch einmal entscheiden könnte, würde ich den Schritt früher machen“, sagt er. Anderen Menschen rät er, einen Plan B zu haben und vorher mit Fachleuten zu sprechen.",
+    "questions": [
+     {
+      "type": "choice",
+      "prompt": "Why was Jonas not happy at the bank?",
+      "options": [
+       "He earned too little money.",
+       "He often did not know what his work was for.",
+       "His colleagues were unfriendly."
+      ],
+      "answer": 1,
+      "hint": "Look at what he says about the computer.",
+      "explanation": "Er wusste oft nicht, wofür er das alles macht. Verdient hat er gut."
+     },
+     {
+      "type": "choice",
+      "prompt": "What gave Jonas his chance?",
+      "options": [
+       "He won some money.",
+       "A baker offered him a job.",
+       "His company closed a department."
+      ],
+      "answer": 2,
+      "hint": "Look for vor drei Jahren.",
+      "explanation": "Als seine Firma eine Abteilung schloss, sah er darin eine Chance."
+     },
+     {
+      "type": "choice",
+      "prompt": "How did his friends react?",
+      "options": [
+       "They found the idea strange.",
+       "They helped him in the bakery.",
+       "They also changed their jobs."
+      ],
+      "answer": 0,
+      "hint": "Look for obwohl.",
+      "explanation": "Obwohl seine Freunde die Idee seltsam fanden, begann er die Ausbildung."
+     },
+     {
+      "type": "choice",
+      "prompt": "What was hard in the first year?",
+      "options": [
+       "the exams at the school",
+       "getting up very early and earning less",
+       "finding a flat in Mainz"
+      ],
+      "answer": 1,
+      "hint": "Look for das erste Jahr.",
+      "explanation": "Er musste um drei Uhr aufstehen und verdiente viel weniger."
+     },
+     {
+      "type": "choice",
+      "prompt": "What would Jonas do differently today?",
+      "options": [
+       "He would stay at the bank.",
+       "He would open the bakery in Frankfurt.",
+       "He would make the change earlier."
+      ],
+      "answer": 2,
+      "hint": "Look for the sentence with würde.",
+      "explanation": "Wenn er noch einmal entscheiden könnte, würde er den Schritt früher machen."
+     }
+    ]
+   },
+   {
+    "skill": "writing",
+    "instructions": "Write a forum post and a formal email: complete the sentences, build two sentences. Type your answers.",
+    "questions": [
+     {
+      "type": "type",
+      "prompt": "Forum: Ich bin ___ Meinung, dass ein Jahr im Ausland eine gute Erfahrung ist.",
+      "answers": [
+       "der"
+      ],
+      "hint": "A fixed phrase: Ich bin ... Meinung.",
+      "explanation": "Ich bin der Meinung, dass …"
+     },
+     {
+      "type": "type",
+      "prompt": "Forum: Einerseits lernt man eine neue Sprache, ___ vermisst man oft Familie und Freunde.",
+      "answers": [
+       "andererseits"
+      ],
+      "hint": "The partner word of einerseits.",
+      "explanation": "einerseits … andererseits: zwei Seiten."
+     },
+     {
+      "type": "build",
+      "prompt": "Build: Although it is expensive, I would go to Vienna.",
+      "tokens": [
+       "ist,",
+       "gehen.",
+       "Wien",
+       "ich",
+       "Obwohl",
+       "es",
+       "teuer",
+       "würde",
+       "nach"
+      ],
+      "answer": [
+       "Obwohl",
+       "es",
+       "teuer",
+       "ist,",
+       "würde",
+       "ich",
+       "nach",
+       "Wien",
+       "gehen."
+      ],
+      "hint": "The obwohl clause ends with its verb; then the main verb comes at once.",
+      "explanation": "Obwohl es teuer ist, würde ich nach Wien gehen."
+     },
+     {
+      "type": "build",
+      "prompt": "Build: It is important to plan the trip early.",
+      "tokens": [
+       "wichtig,",
+       "Es",
+       "Reise",
+       "planen.",
+       "die",
+       "ist",
+       "zu",
+       "früh"
+      ],
+      "answer": [
+       "Es",
+       "ist",
+       "wichtig,",
+       "die",
+       "Reise",
+       "früh",
+       "zu",
+       "planen."
+      ],
+      "hint": "After wichtig comes a comma and a zu-infinitive at the end.",
+      "explanation": "Es ist wichtig, die Reise früh zu planen."
+     },
+     {
+      "type": "type",
+      "prompt": "Formal email: Sehr ___ Damen und Herren,",
+      "answers": [
+       "geehrte"
+      ],
+      "hint": "The formal opening for unknown readers.",
+      "explanation": "Sehr geehrte Damen und Herren,"
+     },
+     {
+      "type": "type",
+      "prompt": "Formal email: Ich interessiere mich ___ die Stelle als Werkstudentin.",
+      "answers": [
+       "für"
+      ],
+      "hint": "sich interessieren + preposition.",
+      "explanation": "sich interessieren für + Akkusativ."
+     },
+     {
+      "type": "type",
+      "prompt": "Formal email: Über eine Einladung zu einem Gespräch ___ ich mich sehr freuen. (polite form)",
+      "answers": [
+       "würde"
+      ],
+      "hint": "Konjunktiv II for a polite wish.",
+      "explanation": "Ich würde mich sehr freuen."
+     },
+     {
+      "type": "type",
+      "prompt": "Formal email ending: Mit freundlichen ___",
+      "answers": [
+       "Grüßen",
+       "Grüssen"
+      ],
+      "hint": "The standard formal closing (dative plural).",
+      "explanation": "Mit freundlichen Grüßen, ohne Komma danach."
+     }
+    ]
+   },
+   {
+    "skill": "grammar",
+    "instructions": "Grammar from all of B1 (and the A2 basics it builds on). Choose, type or build.",
+    "questions": [
+     {
+      "type": "choice",
+      "prompt": "Ich habe keine Lust, heute ___.",
+      "options": [
+       "zu kochen",
+       "kochen",
+       "gekocht"
+      ],
+      "answer": 0,
+      "hint": "After Lust haben.",
+      "explanation": "Lust haben + zu + Infinitiv.",
+      "grammar": true
+     },
+     {
+      "type": "type",
+      "prompt": "Wir versuchen, um sechs Uhr ___. (losfahren, with zu)",
+      "answers": [
+       "loszufahren"
+      ],
+      "hint": "Separable verb: zu goes between the prefix and the verb.",
+      "explanation": "los + zu + fahren: loszufahren.",
+      "grammar": true
+     },
+     {
+      "type": "choice",
+      "prompt": "___ der Zug günstiger ist, nehmen wir die Bahn.",
+      "options": [
+       "Obwohl",
+       "Da",
+       "Trotzdem"
+      ],
+      "answer": 1,
+      "hint": "A known reason at the start.",
+      "explanation": "da = weil, oft am Satzanfang.",
+      "grammar": true
+     },
+     {
+      "type": "choice",
+      "prompt": "___ es regnet, gehen wir wandern.",
+      "options": [
+       "Weil",
+       "Deshalb",
+       "Obwohl"
+      ],
+      "answer": 2,
+      "hint": "Rain, but they still go.",
+      "explanation": "obwohl: Gegensatz, Verb am Ende.",
+      "grammar": true
+     },
+     {
+      "type": "type",
+      "prompt": "Herr Ali ___ vor vielen Jahren nach Berlin. (kommen, Präteritum)",
+      "answers": [
+       "kam"
+      ],
+      "hint": "An irregular Präteritum, no ending for er.",
+      "explanation": "kommen – kam – ist gekommen.",
+      "grammar": true
+     },
+     {
+      "type": "type",
+      "prompt": "Damals ___ ich, dass alles einfach ist. (denken, Präteritum)",
+      "answers": [
+       "dachte"
+      ],
+      "hint": "A mixed verb: new stem and -te.",
+      "explanation": "denken – dachte – gedacht.",
+      "grammar": true
+     },
+     {
+      "type": "choice",
+      "prompt": "Ich lasse mein Fahrrad ___.",
+      "options": [
+       "reparieren",
+       "zu reparieren",
+       "repariert"
+      ],
+      "answer": 0,
+      "hint": "lassen works like a modal verb.",
+      "explanation": "lassen + Infinitiv ohne zu.",
+      "grammar": true
+     },
+     {
+      "type": "choice",
+      "prompt": "Das ist das Handy ___ Bruders.",
+      "options": [
+       "meinem",
+       "meines",
+       "meinen"
+      ],
+      "answer": 1,
+      "hint": "Whose? Genitive masculine.",
+      "explanation": "Genitiv maskulin: meines Bruders.",
+      "grammar": true
+     },
+     {
+      "type": "choice",
+      "prompt": "___ des Regens fahren wir mit dem Bus.",
+      "options": [
+       "Trotzdem",
+       "Weil",
+       "Wegen"
+      ],
+      "answer": 2,
+      "hint": "A preposition with the genitive.",
+      "explanation": "wegen + Genitiv: wegen des Regens.",
+      "grammar": true
+     },
+     {
+      "type": "choice",
+      "prompt": "Wenn ich Koch ___, würde ich ein Restaurant eröffnen.",
+      "options": [
+       "wäre",
+       "bin",
+       "war"
+      ],
+      "answer": 0,
+      "hint": "An unreal situation.",
+      "explanation": "Konjunktiv II von sein: wäre.",
+      "grammar": true
+     },
+     {
+      "type": "type",
+      "prompt": "Freust du dich auf Annas Besuch? – Ja, ich freue mich ___, dass sie kommt.",
+      "answers": [
+       "darauf"
+      ],
+      "hint": "A da-word points to the dass clause.",
+      "explanation": "sich freuen auf: darauf, dass …",
+      "grammar": true
+     },
+     {
+      "type": "choice",
+      "prompt": "Ich fahre Rad, ___ die Luft sauberer bleibt.",
+      "options": [
+       "um",
+       "damit",
+       "zu"
+      ],
+      "answer": 1,
+      "hint": "The second part has its own subject.",
+      "explanation": "damit + Nebensatz mit eigenem Subjekt.",
+      "grammar": true
+     },
+     {
+      "type": "choice",
+      "prompt": "Das ist die ___ Idee von allen.",
+      "options": [
+       "besten",
+       "bester",
+       "beste"
+      ],
+      "answer": 2,
+      "hint": "Superlative after die, nominative.",
+      "explanation": "die beste Idee.",
+      "grammar": true
+     },
+     {
+      "type": "choice",
+      "prompt": "Keine Sorge, ich ___ es schaffen!",
+      "options": [
+       "werde",
+       "wurde",
+       "würde"
+      ],
+      "answer": 0,
+      "hint": "The future with werden.",
+      "explanation": "Futur I: ich werde + Infinitiv.",
+      "grammar": true
+     },
+     {
+      "type": "choice",
+      "prompt": "Mira erklärt dem ___ alles.",
+      "options": [
+       "Praktikant",
+       "Praktikanten",
+       "Praktikants"
+      ],
+      "answer": 1,
+      "hint": "An n-declension noun in the dative.",
+      "explanation": "der Praktikant, dem Praktikanten.",
+      "grammar": true
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "b1-mock-2",
+  "level": "b1",
+  "title": "B1-Probeprüfung 2: Umwelt, Zukunft und Zusammenleben",
+  "sections": [
+   {
+    "skill": "listening",
+    "instructions": "Part 1. You will hear four short conversations. Choose the right answer. You can play the audio as often as you like in practice.",
+    "text": "Erster Dialog.\nMira: Ben, du hast ja schon wieder einen Kaffee im Pappbecher!\nBen: Ich weiß, aber ich habe meinen Mehrwegbecher zu Hause vergessen.\nMira: Im Café an der Ecke bekommst du zwanzig Cent Rabatt, wenn du einen eigenen Becher mitbringst.\nBen: Wirklich? Dann habe ich ab morgen immer einen Becher in meiner Tasche.\nZweiter Dialog.\nAnna: Wo ist Leon? Er wollte doch um acht hier sein.\nBen: Er wird wohl im Stau stehen. Heute ist viel Verkehr.\nAnna: Aber Leon fährt doch nie mit dem Auto!\nBen: Stimmt. Dann wird er wohl noch arbeiten. Freitags hat er immer viel zu tun.\nDritter Dialog.\nHerr Ali: Frau Weber, Sie sehen müde aus.\nFrau Weber: Ich schlafe seit Wochen schlecht.\nHerr Ali: Haben Sie schon einmal Yoga ausprobiert? Mir hilft das sehr. Sie brauchen nicht jeden Tag zu üben, zweimal pro Woche reicht.\nFrau Weber: Gute Idee, aber dann gehe ich lieber schwimmen. Das macht mir mehr Spaß.\nVierter Dialog.\nLeon: Mira, wir müssen mal reden. Die Küche sieht schon wieder chaotisch aus.\nMira: Tut mir leid, ich hatte diese Woche so viel Stress bei Datenhafen.\nLeon: Das verstehe ich ja. Aber lass uns doch einen Putzplan machen.\nMira: Einverstanden. Dann übernehme ich das Bad, und du übernimmst die Küche.",
+    "questions": [
+     {
+      "type": "choice",
+      "prompt": "Dialog 1: Why does Ben have a paper cup?",
+      "options": [
+       "The café has no other cups.",
+       "He prefers paper cups.",
+       "He forgot his own cup at home."
+      ],
+      "answer": 2,
+      "hint": "Listen to Ben's first answer.",
+      "explanation": "Ben hat seinen Mehrwegbecher zu Hause vergessen."
+     },
+     {
+      "type": "choice",
+      "prompt": "Dialog 1: What do you get at the café on the corner with your own cup?",
+      "options": [
+       "twenty cents off",
+       "a free coffee",
+       "a piece of cake"
+      ],
+      "answer": 0,
+      "hint": "Listen for Rabatt.",
+      "explanation": "Mit einem eigenen Becher bekommt man zwanzig Cent Rabatt."
+     },
+     {
+      "type": "choice",
+      "prompt": "Dialog 2: What does Ben guess in the end?",
+      "options": [
+       "Leon is stuck in traffic.",
+       "Leon is still working.",
+       "Leon is asleep."
+      ],
+      "answer": 1,
+      "hint": "Ben changes his guess.",
+      "explanation": "Leon fährt nie Auto, deshalb glaubt Ben am Ende, dass er noch arbeitet."
+     },
+     {
+      "type": "choice",
+      "prompt": "Dialog 3: How often should you practise, says Herr Ali?",
+      "options": [
+       "every day",
+       "once a month",
+       "Twice a week is enough."
+      ],
+      "answer": 2,
+      "hint": "Listen for brauchen nicht.",
+      "explanation": "Man braucht nicht jeden Tag zu üben, zweimal pro Woche reicht."
+     },
+     {
+      "type": "choice",
+      "prompt": "Dialog 3: What will Frau Weber do?",
+      "options": [
+       "go swimming",
+       "try yoga",
+       "see a doctor"
+      ],
+      "answer": 0,
+      "hint": "Listen for lieber.",
+      "explanation": "Frau Weber geht lieber schwimmen."
+     },
+     {
+      "type": "choice",
+      "prompt": "Dialog 4: What do Leon and Mira agree on?",
+      "options": [
+       "buying a dishwasher",
+       "making a cleaning plan",
+       "eating out more often"
+      ],
+      "answer": 1,
+      "hint": "Listen for lass uns.",
+      "explanation": "Sie machen einen Putzplan."
+     }
+    ]
+   },
+   {
+    "skill": "listening",
+    "instructions": "Part 2. You will hear four announcements. Say whether each sentence is right (Richtig) or wrong (Falsch).",
+    "text": "Erste Durchsage.\nLiebe Besucherinnen und Besucher, der Flohmarkt im Mauerpark findet wegen des Sturms heute nicht statt. Er wird auf den nächsten Sonntag verschoben.\nZweite Durchsage.\nDas Wetter für morgen. Im Norden bleibt es bewölkt, im Süden scheint die Sonne. In den Alpen weht Föhn, deshalb wird es dort bis zu zwanzig Grad warm.\nDritte Durchsage.\nEine wichtige Information für unsere Patientinnen und Patienten: Ab dem ersten März ist die Praxis auch samstags von neun bis zwölf Uhr geöffnet. Termine können Sie jetzt auch online buchen.\nVierte Durchsage.\nAm Samstag ist der große Aufräumtag im Kiez. Handschuhe und Müllsäcke bekommen alle Helferinnen und Helfer kostenlos am Rathaus. Wir freuen uns auf Sie!",
+    "questions": [
+     {
+      "type": "choice",
+      "prompt": "The flea market takes place indoors today.",
+      "options": [
+       "Richtig",
+       "Falsch"
+      ],
+      "answer": 1,
+      "hint": "Listen for findet nicht statt.",
+      "explanation": "Der Flohmarkt findet heute wegen des Sturms nicht statt."
+     },
+     {
+      "type": "choice",
+      "prompt": "The flea market is moved to next Sunday.",
+      "options": [
+       "Richtig",
+       "Falsch"
+      ],
+      "answer": 0,
+      "hint": "Listen for verschoben.",
+      "explanation": "Er wird auf den nächsten Sonntag verschoben."
+     },
+     {
+      "type": "choice",
+      "prompt": "Tomorrow it will be cloudy in the south.",
+      "options": [
+       "Richtig",
+       "Falsch"
+      ],
+      "answer": 1,
+      "hint": "Compare north and south.",
+      "explanation": "Im Norden bleibt es bewölkt, im Süden scheint die Sonne."
+     },
+     {
+      "type": "choice",
+      "prompt": "Appointments can only be booked by phone.",
+      "options": [
+       "Richtig",
+       "Falsch"
+      ],
+      "answer": 1,
+      "hint": "Listen for online.",
+      "explanation": "Termine kann man jetzt auch online buchen."
+     },
+     {
+      "type": "choice",
+      "prompt": "Helpers get gloves for free.",
+      "options": [
+       "Richtig",
+       "Falsch"
+      ],
+      "answer": 0,
+      "hint": "Listen for kostenlos.",
+      "explanation": "Handschuhe und Müllsäcke bekommen alle Helfer kostenlos."
+     }
+    ]
+   },
+   {
+    "skill": "listening",
+    "instructions": "Part 3. You will hear a radio interview about a flat share for older people. Choose the right answer.",
+    "text": "Radiointerview.\nModeratorin: Frau Lindner, Sie wohnen seit zwei Jahren in einer WG für Menschen über sechzig. Wie kam es dazu?\nFrau Lindner: Nachdem mein Mann gestorben war, war mir die große Wohnung zu leer. Meine Kinder wohnen weit weg, in München und in Köln.\nModeratorin: Und wie haben Sie Ihre Mitbewohner gefunden?\nFrau Lindner: Über eine Anzeige in der Zeitung. Wir sind zu viert: zwei Frauen und zwei Männer. Jeder hat sein eigenes Zimmer, aber Küche und Garten teilen wir.\nModeratorin: Gibt es manchmal Streit?\nFrau Lindner: Natürlich! Am Anfang haben wir oft über das Putzen diskutiert. Jetzt haben wir einen Plan, und einmal im Monat sprechen wir über alle Probleme.\nModeratorin: Würden Sie es wieder machen?\nFrau Lindner: Sofort. Ich bin nicht mehr allein, und trotzdem habe ich meine Ruhe, wenn ich sie brauche.",
+    "questions": [
+     {
+      "type": "choice",
+      "prompt": "Why did Frau Lindner move into a flat share?",
+      "options": [
+       "Her flat was too expensive.",
+       "Her children asked her to.",
+       "Her big flat felt too empty."
+      ],
+      "answer": 2,
+      "hint": "Listen for nachdem.",
+      "explanation": "Nachdem ihr Mann gestorben war, war ihr die große Wohnung zu leer."
+     },
+     {
+      "type": "choice",
+      "prompt": "How did she find her flatmates?",
+      "options": [
+       "through an ad in the newspaper",
+       "on the internet",
+       "through a friend"
+      ],
+      "answer": 0,
+      "hint": "Listen for Anzeige.",
+      "explanation": "Über eine Anzeige in der Zeitung."
+     },
+     {
+      "type": "choice",
+      "prompt": "How many people live in the flat share?",
+      "options": [
+       "three",
+       "four",
+       "six"
+      ],
+      "answer": 1,
+      "hint": "Listen for zu viert.",
+      "explanation": "Wir sind zu viert: zwei Frauen und zwei Männer."
+     },
+     {
+      "type": "choice",
+      "prompt": "What helps them with arguments today?",
+      "options": [
+       "a cleaner who comes every week",
+       "two separate kitchens",
+       "a plan and a talk once a month"
+      ],
+      "answer": 2,
+      "hint": "Listen for jetzt.",
+      "explanation": "Jetzt haben sie einen Plan und sprechen einmal im Monat über alle Probleme."
+     },
+     {
+      "type": "choice",
+      "prompt": "Would Frau Lindner do it again?",
+      "options": [
+       "yes, at once",
+       "maybe, but not now",
+       "no, never"
+      ],
+      "answer": 0,
+      "hint": "Listen for sofort.",
+      "explanation": "Sie sagt: Sofort."
+     }
+    ]
+   },
+   {
+    "skill": "reading",
+    "instructions": "Part 1. Read the text. Say whether each sentence is right (Richtig) or wrong (Falsch).",
+    "text": "Retten statt wegwerfen\n\nIn Deutschland landen jedes Jahr Millionen Tonnen Lebensmittel im Müll. Die Initiative „Volle Teller“ in Berlin-Neukölln möchte das ändern. Jeden Abend holen Freiwillige bei Bäckereien und Supermärkten Lebensmittel ab, die nicht mehr verkauft werden: Brot, Obst und Gemüse. Die Lebensmittel werden dann in einen öffentlichen Kühlschrank im Nachbarschaftshaus gebracht. Dort kann sich jeder kostenlos etwas nehmen.\n„Viele denken, dass die Sachen schlecht sind“, erzählt Ben, der seit einem halben Jahr mitmacht. „Aber das stimmt nicht. Meistens ist nur das Datum fast vorbei, oder ein Apfel sieht nicht perfekt aus.“ Fleisch und Fisch dürfen aus hygienischen Gründen nicht in den Kühlschrank. Wer mitmachen möchte, muss zuerst an einem kurzen Kurs teilnehmen, damit alle die Regeln kennen. Der nächste Kurs findet am 12. April statt.",
+    "questions": [
+     {
+      "type": "choice",
+      "prompt": "Every evening volunteers collect food from bakeries and supermarkets.",
+      "options": [
+       "Richtig",
+       "Falsch"
+      ],
+      "answer": 0,
+      "hint": "Look for jeden Abend.",
+      "explanation": "Jeden Abend holen Freiwillige Lebensmittel ab."
+     },
+     {
+      "type": "choice",
+      "prompt": "People pay a small price for the food in the fridge.",
+      "options": [
+       "Richtig",
+       "Falsch"
+      ],
+      "answer": 1,
+      "hint": "Look for kostenlos.",
+      "explanation": "Jeder kann sich kostenlos etwas nehmen."
+     },
+     {
+      "type": "choice",
+      "prompt": "Ben says the food is usually bad.",
+      "options": [
+       "Richtig",
+       "Falsch"
+      ],
+      "answer": 1,
+      "hint": "Look at Ben's words after Aber.",
+      "explanation": "Ben sagt, dass das nicht stimmt."
+     },
+     {
+      "type": "choice",
+      "prompt": "Meat is not allowed in the fridge.",
+      "options": [
+       "Richtig",
+       "Falsch"
+      ],
+      "answer": 0,
+      "hint": "Look for hygienischen Gründen.",
+      "explanation": "Fleisch und Fisch dürfen nicht in den Kühlschrank."
+     },
+     {
+      "type": "choice",
+      "prompt": "New helpers first take part in a short course.",
+      "options": [
+       "Richtig",
+       "Falsch"
+      ],
+      "answer": 0,
+      "hint": "Look for damit.",
+      "explanation": "Wer mitmachen möchte, macht zuerst einen kurzen Kurs."
+     }
+    ]
+   },
+   {
+    "skill": "reading",
+    "instructions": "Part 2. Read the notices. Choose the right notice or the right answer.",
+    "text": "A: Kleidertauschparty\nDein Schrank ist voll, aber du hast nichts anzuziehen? Bring bis zu fünf saubere Kleidungsstücke mit und nimm dir dafür andere mit nach Hause. Samstag, 14 bis 18 Uhr, Café Nordstern. Eintritt frei.\n\nB: Rückenfit am Morgen\nLeichte Übungen für alle, die viel sitzen. Montag und Mittwoch, 7.30 bis 8.15 Uhr, im Park am See, bei Regen in der Turnhalle. Ein Kurs mit acht Terminen kostet 40 Euro. Die meisten Krankenkassen zahlen einen Teil zurück.\n\nC: Mitbewohnerin gesucht (50 plus)\nWir sind drei Frauen zwischen 58 und 70 Jahren und suchen für unsere Haus-WG in Pankow eine nette Mitbewohnerin. Das Zimmer hat einen eigenen Balkon. Haustiere sind leider nicht erlaubt.\n\nD: Vortrag: Wie leben wir im Jahr 2050?\nWerden wir mit fliegenden Taxis zur Arbeit fahren? Eine Forscherin der Technischen Universität spricht über die Städte der Zukunft. Donnerstag, 19 Uhr, Stadtbibliothek. Eine Anmeldung ist nicht nötig.",
+    "questions": [
+     {
+      "type": "choice",
+      "prompt": "Anna wants some new clothes but does not want to spend money. Which notice fits?",
+      "options": [
+       "Notice A",
+       "Notice B",
+       "Notice C",
+       "Notice D"
+      ],
+      "answer": 0,
+      "hint": "Look for tauschen.",
+      "explanation": "Anzeige A: Bei der Kleidertauschparty tauscht man Kleidung."
+     },
+     {
+      "type": "choice",
+      "prompt": "Herr Ali has back pain and is only free early in the morning. Which notice fits?",
+      "options": [
+       "Notice A",
+       "Notice B",
+       "Notice C",
+       "Notice D"
+      ],
+      "answer": 1,
+      "hint": "Look for Rücken.",
+      "explanation": "Anzeige B: Rückenfit am Morgen, ab 7.30 Uhr."
+     },
+     {
+      "type": "choice",
+      "prompt": "Someone is interested in how cities will look in the future. Which notice fits?",
+      "options": [
+       "Notice A",
+       "Notice B",
+       "Notice C",
+       "Notice D"
+      ],
+      "answer": 3,
+      "hint": "Look for Zukunft.",
+      "explanation": "Anzeige D: ein Vortrag über Städte der Zukunft."
+     },
+     {
+      "type": "choice",
+      "prompt": "A woman with a cat is interested in notice C. What is the problem?",
+      "options": [
+       "She is too old.",
+       "Pets are not allowed.",
+       "The room has no balcony."
+      ],
+      "answer": 1,
+      "hint": "Look at the last sentence of C.",
+      "explanation": "Haustiere sind leider nicht erlaubt."
+     },
+     {
+      "type": "choice",
+      "prompt": "Where is the morning course when it rains?",
+      "options": [
+       "in the library",
+       "in the café",
+       "in the gym"
+      ],
+      "answer": 2,
+      "hint": "Look for bei Regen.",
+      "explanation": "Bei Regen findet der Kurs in der Turnhalle statt."
+     }
+    ]
+   },
+   {
+    "skill": "reading",
+    "instructions": "Part 3. Read the magazine text. Choose the right answer.",
+    "text": "Besser lernen mit allen Sinnen\n\nWarum vergessen wir neue Wörter so schnell? Die Lernforscherin Dr. Petra Sommer erklärt, dass unser Gedächtnis vor allem das behält, was wir oft wiederholen und mit Gefühlen verbinden. „Wer eine Wortliste nur einmal liest, hat am nächsten Tag schon viel vergessen“, sagt sie.\nIhr Tipp: Man sollte neue Wörter nicht nur lesen, sondern auch laut sprechen, aufschreiben und mit Bildern verbinden. Je mehr Sinne beim Lernen aktiv sind, desto besser merkt man sich die Wörter. Auch Bewegung hilft: Viele Menschen lernen leichter, wenn sie beim Wiederholen durch das Zimmer gehen.\nWichtig sind außerdem Pausen. Nach zwanzig bis dreißig Minuten sollte man kurz aufstehen, etwas trinken oder aus dem Fenster schauen. Im Schlaf sortiert das Gehirn, was wir am Tag gelernt haben. Deshalb ist es sinnvoll, abends vor dem Schlafen noch einmal zu wiederholen. Entweder nimmt man dafür Karteikarten, oder man benutzt eine App. „Wichtiger als das Werkzeug ist, dass man jeden Tag ein bisschen lernt“, sagt Dr. Sommer.",
+    "questions": [
+     {
+      "type": "choice",
+      "prompt": "What does our memory keep best, says Dr. Sommer?",
+      "options": [
+       "things we repeat often and connect with feelings",
+       "long lists that we read once",
+       "words that we hear in the news"
+      ],
+      "answer": 0,
+      "hint": "Look at the first paragraph.",
+      "explanation": "Das Gedächtnis behält, was wir oft wiederholen und mit Gefühlen verbinden."
+     },
+     {
+      "type": "choice",
+      "prompt": "What happens when more senses are active while learning?",
+      "options": [
+       "We get tired faster.",
+       "We remember the words better.",
+       "We need more breaks."
+      ],
+      "answer": 1,
+      "hint": "Look for je … desto.",
+      "explanation": "Je mehr Sinne aktiv sind, desto besser merkt man sich die Wörter."
+     },
+     {
+      "type": "choice",
+      "prompt": "What should you do after twenty to thirty minutes?",
+      "options": [
+       "start a new list",
+       "go to bed",
+       "take a short break"
+      ],
+      "answer": 2,
+      "hint": "Look for Pausen.",
+      "explanation": "Man sollte kurz aufstehen, etwas trinken oder aus dem Fenster schauen."
+     },
+     {
+      "type": "choice",
+      "prompt": "Why is it useful to repeat in the evening?",
+      "options": [
+       "The brain sorts what we learned while we sleep.",
+       "It is quieter in the evening.",
+       "People have more time in the evening."
+      ],
+      "answer": 0,
+      "hint": "Look for im Schlaf.",
+      "explanation": "Im Schlaf sortiert das Gehirn, was wir gelernt haben."
+     },
+     {
+      "type": "choice",
+      "prompt": "What does Dr. Sommer say about cards and apps?",
+      "options": [
+       "Apps are better than cards.",
+       "Learning every day is more important than the tool.",
+       "Cards are better than apps."
+      ],
+      "answer": 1,
+      "hint": "Look at the last sentence.",
+      "explanation": "Wichtiger als das Werkzeug ist, dass man jeden Tag ein bisschen lernt."
+     }
+    ]
+   },
+   {
+    "skill": "writing",
+    "instructions": "Write a forum post on cars in the city, then plan a clean-up day with a friend: complete the sentences, build two sentences. Type your answers.",
+    "questions": [
+     {
+      "type": "type",
+      "prompt": "Forum: Ich finde, dass man in der Stadt ___ das Auto verzichten sollte.",
+      "answers": [
+       "auf"
+      ],
+      "hint": "verzichten + preposition.",
+      "explanation": "verzichten auf + Akkusativ."
+     },
+     {
+      "type": "type",
+      "prompt": "Forum: ___ mehr Leute Rad fahren, desto sauberer wird die Luft.",
+      "answers": [
+       "Je"
+      ],
+      "hint": "The partner of desto.",
+      "explanation": "je … desto + Komparativ."
+     },
+     {
+      "type": "build",
+      "prompt": "Build: We need neither a car nor a parking space.",
+      "tokens": [
+       "Auto",
+       "noch",
+       "Wir",
+       "ein",
+       "weder",
+       "einen",
+       "Parkplatz.",
+       "brauchen"
+      ],
+      "answer": [
+       "Wir",
+       "brauchen",
+       "weder",
+       "ein",
+       "Auto",
+       "noch",
+       "einen",
+       "Parkplatz."
+      ],
+      "hint": "Two no's: weder … noch.",
+      "explanation": "Wir brauchen weder ein Auto noch einen Parkplatz."
+     },
+     {
+      "type": "build",
+      "prompt": "Build: Not only buses but also trains should be cheaper.",
+      "tokens": [
+       "nur",
+       "sondern",
+       "sollten",
+       "Nicht",
+       "auch",
+       "sein.",
+       "billiger",
+       "Züge",
+       "Busse,"
+      ],
+      "answer": [
+       "Nicht",
+       "nur",
+       "Busse,",
+       "sondern",
+       "auch",
+       "Züge",
+       "sollten",
+       "billiger",
+       "sein."
+      ],
+      "hint": "nicht nur … sondern auch.",
+      "explanation": "Nicht nur Busse, sondern auch Züge sollten billiger sein."
+     },
+     {
+      "type": "type",
+      "prompt": "Planning: Wie ___ es, wenn wir am Samstag zusammen Müll sammeln?",
+      "answers": [
+       "wäre"
+      ],
+      "hint": "A polite suggestion with Konjunktiv II.",
+      "explanation": "Wie wäre es, wenn …?"
+     },
+     {
+      "type": "type",
+      "prompt": "Planning: Ich schlage ___, dass wir uns um zehn am Rathaus treffen.",
+      "answers": [
+       "vor"
+      ],
+      "hint": "vorschlagen is separable.",
+      "explanation": "Ich schlage vor, dass …"
+     },
+     {
+      "type": "type",
+      "prompt": "Planning: Einverstanden. Ich kümmere mich ___ die Müllsäcke.",
+      "answers": [
+       "um"
+      ],
+      "hint": "sich kümmern + preposition.",
+      "explanation": "sich kümmern um + Akkusativ."
+     },
+     {
+      "type": "type",
+      "prompt": "Message to a friend, ending: Liebe ___",
+      "answers": [
+       "Grüße",
+       "Grüsse"
+      ],
+      "hint": "A friendly closing.",
+      "explanation": "Liebe Grüße, ohne Komma danach."
+     }
+    ]
+   },
+   {
+    "skill": "grammar",
+    "instructions": "Grammar from all of B1 (and the A2 basics it builds on). Choose, type or build.",
+    "questions": [
+     {
+      "type": "choice",
+      "prompt": "Wir kaufen einen ___ Becher.",
+      "options": [
+       "billiger",
+       "billigere",
+       "billigeren"
+      ],
+      "answer": 2,
+      "hint": "Comparative before a masculine noun in the accusative.",
+      "explanation": "einen billigeren Becher: Komparativ + Endung.",
+      "grammar": true
+     },
+     {
+      "type": "choice",
+      "prompt": "Ich fahre mit dem Rad, ___ Geld zu sparen.",
+      "options": [
+       "um",
+       "damit",
+       "dass"
+      ],
+      "answer": 0,
+      "hint": "The sentence ends with zu + infinitive.",
+      "explanation": "um … zu: gleiches Subjekt.",
+      "grammar": true
+     },
+     {
+      "type": "type",
+      "prompt": "Leon ist noch nicht da. Er ___ wohl im Stau stehen.",
+      "answers": [
+       "wird"
+      ],
+      "hint": "A guess about now with werden.",
+      "explanation": "Vermutung: Er wird wohl im Stau stehen.",
+      "grammar": true
+     },
+     {
+      "type": "choice",
+      "prompt": "Ich spreche mit dem ___.",
+      "options": [
+       "Nachbar",
+       "Nachbarn",
+       "Nachbars"
+      ],
+      "answer": 1,
+      "hint": "An n-declension noun in the dative.",
+      "explanation": "der Nachbar, mit dem Nachbarn.",
+      "grammar": true
+     },
+     {
+      "type": "choice",
+      "prompt": "Das ist die Freundin, ___ ich vertraue.",
+      "options": [
+       "die",
+       "denen",
+       "der"
+      ],
+      "answer": 2,
+      "hint": "vertrauen takes the dative.",
+      "explanation": "vertrauen + Dativ: der Freundin, der ich vertraue.",
+      "grammar": true
+     },
+     {
+      "type": "choice",
+      "prompt": "Das ist die Wohnung, in ___ ich bald wohnen werde.",
+      "options": [
+       "der",
+       "die",
+       "das"
+      ],
+      "answer": 0,
+      "hint": "wo? in + dative.",
+      "explanation": "in der Wohnung wohnen: in der.",
+      "grammar": true
+     },
+     {
+      "type": "type",
+      "prompt": "Als ich ins Kino kam, ___ der Film schon begonnen. (Plusquamperfekt)",
+      "answers": [
+       "hatte"
+      ],
+      "hint": "The earlier past: haben in the past + participle.",
+      "explanation": "Der Film hatte schon begonnen.",
+      "grammar": true
+     },
+     {
+      "type": "choice",
+      "prompt": "Nachdem wir gegessen ___, gingen wir spazieren.",
+      "options": [
+       "haben",
+       "hatten",
+       "hätten"
+      ],
+      "answer": 1,
+      "hint": "nachdem + the earlier past.",
+      "explanation": "nachdem + Plusquamperfekt, dann Präteritum.",
+      "grammar": true
+     },
+     {
+      "type": "choice",
+      "prompt": "___ Anna nach Wien fährt, packt sie ihre Koffer.",
+      "options": [
+       "Nachdem",
+       "Seitdem",
+       "Bevor"
+      ],
+      "answer": 2,
+      "hint": "First the packing, then the trip.",
+      "explanation": "bevor: Das Packen kommt zuerst.",
+      "grammar": true
+     },
+     {
+      "type": "choice",
+      "prompt": "Ich putze ___ die Zähne.",
+      "options": [
+       "mir",
+       "mich",
+       "sich"
+      ],
+      "answer": 0,
+      "hint": "There is already an accusative object.",
+      "explanation": "sich die Zähne putzen: mir (Dativ).",
+      "grammar": true
+     },
+     {
+      "type": "type",
+      "prompt": "Ihr braucht nicht jeden Tag ___ kommen.",
+      "answers": [
+       "zu"
+      ],
+      "hint": "nicht brauchen + …",
+      "explanation": "nicht brauchen + zu + Infinitiv.",
+      "grammar": true
+     },
+     {
+      "type": "choice",
+      "prompt": "Wir fahren entweder mit dem Zug ___ mit dem Bus.",
+      "options": [
+       "noch",
+       "oder",
+       "als auch"
+      ],
+      "answer": 1,
+      "hint": "One of the two.",
+      "explanation": "entweder … oder.",
+      "grammar": true
+     },
+     {
+      "type": "choice",
+      "prompt": "Ich habe ___ Zeit noch Geld.",
+      "options": [
+       "entweder",
+       "sowohl",
+       "weder"
+      ],
+      "answer": 2,
+      "hint": "Two no's.",
+      "explanation": "weder … noch.",
+      "grammar": true
+     },
+     {
+      "type": "choice",
+      "prompt": "Sie spricht sowohl Deutsch ___ Englisch.",
+      "options": [
+       "als auch",
+       "oder",
+       "noch"
+      ],
+      "answer": 0,
+      "hint": "Both.",
+      "explanation": "sowohl … als auch.",
+      "grammar": true
+     },
+     {
+      "type": "choice",
+      "prompt": "Ich hatte den Film schon ___, bevor du ihn empfohlen hast.",
+      "options": [
+       "sehen",
+       "gesehen",
+       "sah"
+      ],
+      "answer": 1,
+      "hint": "Plusquamperfekt: hatte + participle.",
+      "explanation": "hatte gesehen.",
+      "grammar": true
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "b1-mock-3",
+  "level": "b1",
+  "title": "B1-Probeprüfung 3: Kunst, Stadt und Geld",
+  "sections": [
+   {
+    "skill": "listening",
+    "instructions": "Part 1. You will hear four short conversations. Choose the right answer. You can play the audio as often as you like in practice.",
+    "text": "Erster Dialog.\nMira: Leon, warst du schon in der neuen Ausstellung im Museum?\nLeon: Nein, die habe ich noch nicht gesehen. Ist sie gut?\nMira: Sehr! Besonders gefällt mir ein Bild von einer Frau mit lockigen Haaren. Sie sitzt allein in einem Café und lacht. Und am Mittwoch ist der Eintritt frei.\nZweiter Dialog.\nMann: Guten Tag, ich möchte meinen neuen Wohnort anmelden.\nMitarbeiterin: Haben Sie einen Termin? Ohne Termin wird hier leider niemand bedient.\nMann: Oh, das wusste ich nicht.\nMitarbeiterin: Termine werden online vergeben. Morgen früh gibt es oft noch freie Termine.\nDritter Dialog.\nMira: Ben, kannst du mir bis Freitag zwanzig Euro leihen? Ich bin gerade knapp bei Kasse.\nBen: Klar. Aber bekommst du nicht Gehalt von Datenhafen?\nMira: Doch, aber erst am Monatsende. Und je öfter ich in der Stadt einkaufe, desto schneller ist das Geld weg.\nVierter Dialog.\nLeon: Sollen wir im Mai nach Leipzig oder nach Zürich fahren?\nBen: Zürich ist zwar schön, aber sehr teuer.\nLeon: Stimmt. In Leipzig gibt es außerdem viele Konzerte, und mit dem ICE dauert die Fahrt nur gut eine Stunde.\nBen: Dann fahren wir nach Leipzig.",
+    "questions": [
+     {
+      "type": "choice",
+      "prompt": "Dialog 1: Which picture does Mira like most?",
+      "options": [
+       "a city at night",
+       "a boat on the sea",
+       "a woman with curly hair"
+      ],
+      "answer": 2,
+      "hint": "Listen for besonders.",
+      "explanation": "Besonders gefällt Mira ein Bild von einer Frau mit lockigen Haaren."
+     },
+     {
+      "type": "choice",
+      "prompt": "Dialog 1: When is entry free?",
+      "options": [
+       "on Wednesday",
+       "on Sunday",
+       "every day"
+      ],
+      "answer": 0,
+      "hint": "Listen to Mira's last sentence.",
+      "explanation": "Am Mittwoch ist der Eintritt frei."
+     },
+     {
+      "type": "choice",
+      "prompt": "Dialog 2: Why can the man not be served today?",
+      "options": [
+       "He has the wrong documents.",
+       "He has no appointment.",
+       "The office is closed."
+      ],
+      "answer": 1,
+      "hint": "Listen for ohne Termin.",
+      "explanation": "Ohne Termin wird niemand bedient."
+     },
+     {
+      "type": "choice",
+      "prompt": "Dialog 2: How do you get an appointment?",
+      "options": [
+       "by phone",
+       "by coming at eight without one",
+       "online"
+      ],
+      "answer": 2,
+      "hint": "Listen for vergeben.",
+      "explanation": "Termine werden online vergeben."
+     },
+     {
+      "type": "choice",
+      "prompt": "Dialog 3: When does Mira get her salary?",
+      "options": [
+       "at the end of the month",
+       "on Friday",
+       "tomorrow"
+      ],
+      "answer": 0,
+      "hint": "Listen for erst.",
+      "explanation": "Das Gehalt kommt erst am Monatsende."
+     },
+     {
+      "type": "choice",
+      "prompt": "Dialog 4: Why do they choose Leipzig?",
+      "options": [
+       "It has mountains nearby.",
+       "It is cheaper and the train ride is short.",
+       "Their friends live there."
+      ],
+      "answer": 1,
+      "hint": "Listen for zwar … aber.",
+      "explanation": "Zürich ist sehr teuer, und nach Leipzig fährt man nur gut eine Stunde."
+     }
+    ]
+   },
+   {
+    "skill": "listening",
+    "instructions": "Part 2. You will hear four announcements. Say whether each sentence is right (Richtig) or wrong (Falsch).",
+    "text": "Erste Durchsage.\nLiebe Gäste, in zehn Minuten beginnt im großen Saal die Führung durch die Ausstellung „Farben der Stadt“. Die Führung ist im Eintrittspreis enthalten und dauert etwa eine Stunde.\nZweite Durchsage.\nHier ist die Stadtbibliothek. Wegen Bauarbeiten bleibt der Eingang in der Hauptstraße geschlossen. Bitte benutzen Sie den Eingang im Hof. Bücher können Sie rund um die Uhr am Rückgabeautomaten zurückgeben.\nDritte Durchsage.\nEine Information Ihrer Bank: Am Montag ist unsere Filiale am Marktplatz wegen Umbauarbeiten geschlossen. Geld können Sie aber weiterhin am Automaten abheben.\nVierte Durchsage.\nUnd zum Schluss ein Tipp für das Wochenende: Am Samstag findet auf dem Domplatz das große Chorfest statt. Alle, die gern singen, können um sechzehn Uhr mitmachen. Liederhefte werden verteilt.",
+    "questions": [
+     {
+      "type": "choice",
+      "prompt": "The guided tour costs extra.",
+      "options": [
+       "Richtig",
+       "Falsch"
+      ],
+      "answer": 1,
+      "hint": "Listen for enthalten.",
+      "explanation": "Die Führung ist im Eintrittspreis enthalten."
+     },
+     {
+      "type": "choice",
+      "prompt": "Visitors should use the entrance in the courtyard.",
+      "options": [
+       "Richtig",
+       "Falsch"
+      ],
+      "answer": 0,
+      "hint": "Listen for Hof.",
+      "explanation": "Bitte benutzen Sie den Eingang im Hof."
+     },
+     {
+      "type": "choice",
+      "prompt": "Books can be returned at any time of day.",
+      "options": [
+       "Richtig",
+       "Falsch"
+      ],
+      "answer": 0,
+      "hint": "Listen for rund um die Uhr.",
+      "explanation": "Am Automaten kann man Bücher rund um die Uhr zurückgeben."
+     },
+     {
+      "type": "choice",
+      "prompt": "On Monday you cannot get any money.",
+      "options": [
+       "Richtig",
+       "Falsch"
+      ],
+      "answer": 1,
+      "hint": "Listen for Automaten.",
+      "explanation": "Geld kann man weiterhin am Automaten abheben."
+     },
+     {
+      "type": "choice",
+      "prompt": "Anyone who likes singing can join the choir festival.",
+      "options": [
+       "Richtig",
+       "Falsch"
+      ],
+      "answer": 0,
+      "hint": "Listen for Alle, die gern singen.",
+      "explanation": "Alle, die gern singen, können mitmachen."
+     }
+    ]
+   },
+   {
+    "skill": "listening",
+    "instructions": "Part 3. You will hear a radio interview with Herr Ali about a Tauschring. Choose the right answer.",
+    "text": "Radiointerview.\nModerator: Herr Ali, Sie sind seit einem Jahr im Tauschring „Kiez tauscht“. Wie funktioniert das?\nHerr Ali: Ganz einfach. Man bietet etwas an, was man gut kann. Für eine Stunde Arbeit bekommt man eine Stunde auf seinem Konto. Geld spielt keine Rolle.\nModerator: Und was bieten Sie an?\nHerr Ali: Ich gebe Kochkurse für Anfänger. Dafür hat mir letzten Monat ein Nachbar mein Fahrrad repariert, und eine Studentin hilft mir bei der Steuererklärung.\nModerator: Ist eine Stunde Kochen genauso viel wert wie eine Stunde Steuererklärung?\nHerr Ali: Ja, das ist das Besondere. Jede Stunde ist gleich viel wert, egal, was man macht.\nModerator: Gibt es auch Probleme?\nHerr Ali: Manchmal findet man nicht sofort jemanden, der die gewünschte Hilfe anbietet. Aber je mehr Leute mitmachen, desto leichter wird es.",
+    "questions": [
+     {
+      "type": "choice",
+      "prompt": "What do you get for one hour of work in the Tauschring?",
+      "options": [
+       "ten euros",
+       "a free meal",
+       "one hour on your time account"
+      ],
+      "answer": 2,
+      "hint": "Listen for Konto.",
+      "explanation": "Für eine Stunde Arbeit bekommt man eine Stunde auf seinem Konto."
+     },
+     {
+      "type": "choice",
+      "prompt": "What does Herr Ali offer?",
+      "options": [
+       "cooking courses",
+       "bike repairs",
+       "help with taxes"
+      ],
+      "answer": 0,
+      "hint": "Listen for anbieten.",
+      "explanation": "Herr Ali gibt Kochkurse für Anfänger."
+     },
+     {
+      "type": "choice",
+      "prompt": "Who repaired Herr Ali's bike?",
+      "options": [
+       "a student",
+       "a neighbour",
+       "Leon"
+      ],
+      "answer": 1,
+      "hint": "Listen for letzten Monat.",
+      "explanation": "Ein Nachbar hat ihm das Fahrrad repariert."
+     },
+     {
+      "type": "choice",
+      "prompt": "What is special about the Tauschring?",
+      "options": [
+       "It is only for students.",
+       "Cooking is worth more than other work.",
+       "Every hour is worth the same."
+      ],
+      "answer": 2,
+      "hint": "Listen for das Besondere.",
+      "explanation": "Jede Stunde ist gleich viel wert, egal, was man macht."
+     },
+     {
+      "type": "choice",
+      "prompt": "What problem does Herr Ali mention?",
+      "options": [
+       "You do not always find the right person at once.",
+       "It costs too much money.",
+       "There are too many members."
+      ],
+      "answer": 0,
+      "hint": "Listen for manchmal.",
+      "explanation": "Manchmal findet man nicht sofort jemanden, der die Hilfe anbietet."
+     }
+    ]
+   },
+   {
+    "skill": "reading",
+    "instructions": "Part 1. Read the text. Say whether each sentence is right (Richtig) or wrong (Falsch).",
+    "text": "Liebe Mira, lieber Ben, lieber Leon,\njetzt bin ich schon drei Monate in Wien, und es ist Zeit für einen langen Brief! Das Atelier, in dem ich arbeite, liegt im siebten Bezirk, nur zehn Minuten von meiner Wohnung entfernt. Ich gebe dort jede Woche vier Malkurse: zwei für Kinder und zwei für Erwachsene. Die Kinder sind mir am liebsten, weil sie keine Angst vor Farben haben.\nMeine Wohnung ist klein, aber hell, und das Beste ist, dass ich alles, was ich brauche, zu Fuß erreichen kann. Was mir fehlt, seid ihr! Und unser Abendessen am Sonntag. Hier esse ich oft allein, obwohl die Kolleginnen sehr nett sind.\nIm Juni wird im Atelier eine Ausstellung mit Bildern meiner Schülerinnen und Schüler gezeigt. Habt ihr Lust, mich zu besuchen? Die Fahrt mit dem Nachtzug ist gar nicht so teuer, wenn man früh bucht. Ihr könntet bei mir schlafen, ich habe ein großes Sofa und eine Luftmatratze.\nSchreibt mir bald!\nEure Anna",
+    "questions": [
+     {
+      "type": "choice",
+      "prompt": "The studio is far from Anna's flat.",
+      "options": [
+       "Richtig",
+       "Falsch"
+      ],
+      "answer": 1,
+      "hint": "Look for zehn Minuten.",
+      "explanation": "Das Atelier ist nur zehn Minuten von ihrer Wohnung entfernt."
+     },
+     {
+      "type": "choice",
+      "prompt": "Anna likes teaching the children most.",
+      "options": [
+       "Richtig",
+       "Falsch"
+      ],
+      "answer": 0,
+      "hint": "Look for am liebsten.",
+      "explanation": "Die Kinder sind ihr am liebsten."
+     },
+     {
+      "type": "choice",
+      "prompt": "Anna never eats alone in Wien.",
+      "options": [
+       "Richtig",
+       "Falsch"
+      ],
+      "answer": 1,
+      "hint": "Look for obwohl.",
+      "explanation": "Sie isst oft allein, obwohl die Kolleginnen nett sind."
+     },
+     {
+      "type": "choice",
+      "prompt": "In June the studio shows pictures by Anna's students.",
+      "options": [
+       "Richtig",
+       "Falsch"
+      ],
+      "answer": 0,
+      "hint": "Look for Juni.",
+      "explanation": "Im Juni wird eine Ausstellung mit Bildern ihrer Schüler gezeigt."
+     },
+     {
+      "type": "choice",
+      "prompt": "The night train is always expensive.",
+      "options": [
+       "Richtig",
+       "Falsch"
+      ],
+      "answer": 1,
+      "hint": "Look for wenn man früh bucht.",
+      "explanation": "Die Fahrt ist nicht so teuer, wenn man früh bucht."
+     }
+    ]
+   },
+   {
+    "skill": "reading",
+    "instructions": "Part 2. Read the notices. Choose the right notice or the right answer.",
+    "text": "A: Bürgeramt Mitte – wichtige Information\nAb dem 1. Mai werden alle Anliegen nur noch mit Termin bearbeitet. Termine können online oder telefonisch vereinbart werden. Bitte bringen Sie Ihren Ausweis und alle nötigen Unterlagen mit.\n\nB: Das kostenlose Studentenkonto\nSie studieren und sind unter 30? Dann eröffnen Sie bei der Stadtbank ein Girokonto ohne monatliche Gebühren. Mit der Karte können Sie weltweit bezahlen. Sie brauchen nur Ihren Ausweis und Ihre Immatrikulationsbescheinigung.\n\nC: Gebrauchte Bücher für einen guten Zweck\nAm Samstag verkaufen wir im Gemeindehaus gebrauchte Bücher, Spiele und Schallplatten. Das Geld spenden wir einer Schule in Ghana. Wer Sachen abgeben möchte, kann sie bis Freitag vorbeibringen.\n\nD: Leipzig entdecken\nUnsere Stadtführung zeigt Ihnen in drei Stunden die schönsten Orte der Innenstadt: die Nikolaikirche, die alten Passagen und das Bach-Denkmal an der Thomaskirche. Treffpunkt: Hauptbahnhof, jeden Sonntag um 11 Uhr.",
+    "questions": [
+     {
+      "type": "choice",
+      "prompt": "Leon has old records and wants to give them away for a good cause. Which notice fits?",
+      "options": [
+       "Notice A",
+       "Notice B",
+       "Notice C",
+       "Notice D"
+      ],
+      "answer": 2,
+      "hint": "Look for Schallplatten.",
+      "explanation": "Anzeige C: Der Verkauf hilft einer Schule."
+     },
+     {
+      "type": "choice",
+      "prompt": "Mira is a student and needs a bank account without fees. Which notice fits?",
+      "options": [
+       "Notice A",
+       "Notice B",
+       "Notice C",
+       "Notice D"
+      ],
+      "answer": 1,
+      "hint": "Look for Gebühren.",
+      "explanation": "Anzeige B: das kostenlose Studentenkonto."
+     },
+     {
+      "type": "choice",
+      "prompt": "Someone is visiting Leipzig on a Sunday and wants to see the old town. Which notice fits?",
+      "options": [
+       "Notice A",
+       "Notice B",
+       "Notice C",
+       "Notice D"
+      ],
+      "answer": 3,
+      "hint": "Look for Sonntag.",
+      "explanation": "Anzeige D: jeden Sonntag eine Stadtführung."
+     },
+     {
+      "type": "choice",
+      "prompt": "What do you need to open the student account?",
+      "options": [
+       "a letter from your parents",
+       "your ID and a certificate from your university",
+       "a job contract"
+      ],
+      "answer": 1,
+      "hint": "Look at the last sentence of B.",
+      "explanation": "Man braucht den Ausweis und die Immatrikulationsbescheinigung."
+     },
+     {
+      "type": "choice",
+      "prompt": "Where does the money from the book sale go?",
+      "options": [
+       "to the city library",
+       "to the Gemeindehaus",
+       "to a school in Ghana"
+      ],
+      "answer": 2,
+      "hint": "Look for spenden.",
+      "explanation": "Das Geld spenden sie einer Schule in Ghana."
+     }
+    ]
+   },
+   {
+    "skill": "reading",
+    "instructions": "Part 3. Read the information text. Choose the right answer.",
+    "text": "Die Fuggerei: die älteste Sozialsiedlung der Welt\n\nIn Augsburg gibt es einen besonderen Ort: die Fuggerei. Sie wurde 1521 von dem reichen Kaufmann Jakob Fugger gegründet und ist die älteste Sozialsiedlung der Welt, in der heute noch Menschen wohnen. Fugger wollte damals Familien helfen, die ohne eigene Schuld arm geworden waren.\nBis heute gelten dort besondere Regeln. Die Jahresmiete für eine Wohnung beträgt nur 0,88 Euro. Dafür sollen die Bewohnerinnen und Bewohner täglich drei Gebete sprechen. Wer hier wohnen möchte, muss in Augsburg leben, katholisch sein und wenig Geld haben. Abends um zehn Uhr werden die Tore geschlossen. Wer später kommt, muss eine kleine Gebühr bezahlen.\nDie Siedlung hat 67 Häuser mit 142 Wohnungen und kann besichtigt werden. Jedes Jahr kommen viele Touristen, um zu sehen, wie man hier lebt. Auch das Geld aus den Eintrittskarten hilft, die Häuser zu erhalten.",
+    "questions": [
+     {
+      "type": "choice",
+      "prompt": "Who founded the Fuggerei?",
+      "options": [
+       "a rich merchant",
+       "the city of Augsburg",
+       "a group of poor families"
+      ],
+      "answer": 0,
+      "hint": "Look for gegründet.",
+      "explanation": "Sie wurde von dem reichen Kaufmann Jakob Fugger gegründet."
+     },
+     {
+      "type": "choice",
+      "prompt": "Whom did Fugger want to help?",
+      "options": [
+       "tourists who visited Augsburg",
+       "families who had become poor through no fault of their own",
+       "the workers of his own company"
+      ],
+      "answer": 1,
+      "hint": "Look for ohne eigene Schuld.",
+      "explanation": "Er wollte Familien helfen, die ohne eigene Schuld arm geworden waren."
+     },
+     {
+      "type": "choice",
+      "prompt": "What should the people who live there do every day?",
+      "options": [
+       "clean the streets",
+       "show tourists around",
+       "say three prayers"
+      ],
+      "answer": 2,
+      "hint": "Look for täglich.",
+      "explanation": "Sie sollen täglich drei Gebete sprechen."
+     },
+     {
+      "type": "choice",
+      "prompt": "What happens at ten o'clock in the evening?",
+      "options": [
+       "The gates are closed.",
+       "The tours begin.",
+       "The rent is paid."
+      ],
+      "answer": 0,
+      "hint": "Look for Abends.",
+      "explanation": "Abends um zehn Uhr werden die Tore geschlossen."
+     },
+     {
+      "type": "choice",
+      "prompt": "How many flats are there in the Fuggerei?",
+      "options": [
+       "67",
+       "142",
+       "88"
+      ],
+      "answer": 1,
+      "hint": "Be careful: there are two numbers.",
+      "explanation": "67 Häuser mit 142 Wohnungen."
+     }
+    ]
+   },
+   {
+    "skill": "writing",
+    "instructions": "Prepare a short presentation, write a forum post and a formal request: complete the sentences, build two sentences. Type your answers.",
+    "questions": [
+     {
+      "type": "type",
+      "prompt": "Presentation: In meiner Präsentation geht es ___ das Thema Geld.",
+      "answers": [
+       "um"
+      ],
+      "hint": "es geht + preposition.",
+      "explanation": "Es geht um + Akkusativ."
+     },
+     {
+      "type": "type",
+      "prompt": "Presentation: Zuerst erzähle ich von meinen Erfahrungen, ___ spreche ich über die Situation in meinem Heimatland.",
+      "answers": [
+       "dann",
+       "danach",
+       "anschließend"
+      ],
+      "hint": "A word for the next step; the verb follows it.",
+      "explanation": "Zuerst … dann/danach …"
+     },
+     {
+      "type": "type",
+      "prompt": "Presentation: ___ Schluss möchte ich mich für Ihre Aufmerksamkeit bedanken.",
+      "answers": [
+       "Zum"
+      ],
+      "hint": "zu + dem, for the end.",
+      "explanation": "Zum Schluss …"
+     },
+     {
+      "type": "build",
+      "prompt": "Build: The longer I wait, the more expensive it gets.",
+      "tokens": [
+       "Je",
+       "warte,",
+       "ich",
+       "desto",
+       "länger",
+       "wird",
+       "teurer",
+       "es."
+      ],
+      "answer": [
+       "Je",
+       "länger",
+       "ich",
+       "warte,",
+       "desto",
+       "teurer",
+       "wird",
+       "es."
+      ],
+      "hint": "je part: verb last; desto part: verb right after the comparative.",
+      "explanation": "Je länger ich warte, desto teurer wird es."
+     },
+     {
+      "type": "build",
+      "prompt": "Build: Everything that I need is in this city.",
+      "tokens": [
+       "ist",
+       "dieser",
+       "Stadt.",
+       "in",
+       "Alles,",
+       "was",
+       "brauche,",
+       "ich"
+      ],
+      "answer": [
+       "Alles,",
+       "was",
+       "ich",
+       "brauche,",
+       "ist",
+       "in",
+       "dieser",
+       "Stadt."
+      ],
+      "hint": "After alles the relative word is was.",
+      "explanation": "Alles, was ich brauche, ist in dieser Stadt."
+     },
+     {
+      "type": "type",
+      "prompt": "Forum: Ich finde den Tauschring gut, ___ man ohne Geld Hilfe bekommt.",
+      "answers": [
+       "weil",
+       "da"
+      ],
+      "hint": "A reason; the verb goes to the end.",
+      "explanation": "weil/da + Verb am Ende."
+     },
+     {
+      "type": "type",
+      "prompt": "Forum: Der Tauschring kostet zwar nichts, ___ man braucht viel Zeit.",
+      "answers": [
+       "aber"
+      ],
+      "hint": "The partner of zwar.",
+      "explanation": "zwar … aber."
+     },
+     {
+      "type": "type",
+      "prompt": "Formal request: Ich bitte Sie, mir einen neuen Termin ___ schicken.",
+      "answers": [
+       "zu"
+      ],
+      "hint": "bitten + zu-infinitive.",
+      "explanation": "Ich bitte Sie, … zu schicken."
+     }
+    ]
+   },
+   {
+    "skill": "grammar",
+    "instructions": "Grammar from all of B1 (and the A2 basics it builds on). Choose, type or build.",
+    "questions": [
+     {
+      "type": "build",
+      "prompt": "Build: I have not seen the film yet.",
+      "tokens": [
+       "noch",
+       "Ich",
+       "Film",
+       "den",
+       "gesehen.",
+       "nicht",
+       "habe"
+      ],
+      "answer": [
+       "Ich",
+       "habe",
+       "den",
+       "Film",
+       "noch",
+       "nicht",
+       "gesehen."
+      ],
+      "hint": "noch nicht goes before the participle.",
+      "explanation": "Ich habe den Film noch nicht gesehen.",
+      "grammar": true
+     },
+     {
+      "type": "choice",
+      "prompt": "Der Ring ist nicht aus Gold, ___ aus Kupfer.",
+      "options": [
+       "aber",
+       "oder",
+       "sondern"
+      ],
+      "answer": 2,
+      "hint": "A correction after nicht.",
+      "explanation": "nicht … sondern.",
+      "grammar": true
+     },
+     {
+      "type": "choice",
+      "prompt": "Verkaufe ___ Fahrrad, fast neu.",
+      "options": [
+       "gebrauchtes",
+       "gebrauchte",
+       "gebrauchten"
+      ],
+      "answer": 0,
+      "hint": "No article, neuter accusative.",
+      "explanation": "ohne Artikel: gebrauchtes Fahrrad (wie das).",
+      "grammar": true
+     },
+     {
+      "type": "choice",
+      "prompt": "Konzert bei ___ Eintritt!",
+      "options": [
+       "freien",
+       "freiem",
+       "freier"
+      ],
+      "answer": 1,
+      "hint": "No article, masculine dative.",
+      "explanation": "bei freiem Eintritt: wie dem.",
+      "grammar": true
+     },
+     {
+      "type": "choice",
+      "prompt": "Die Frau mit den ___ Haaren ist meine Lehrerin.",
+      "options": [
+       "lockige",
+       "lockiger",
+       "lockigen"
+      ],
+      "answer": 2,
+      "hint": "Dative plural after den.",
+      "explanation": "mit den lockigen Haaren: -en.",
+      "grammar": true
+     },
+     {
+      "type": "choice",
+      "prompt": "Das Fest ___ gerade vorbereitet.",
+      "options": [
+       "wird",
+       "ist",
+       "hat"
+      ],
+      "answer": 0,
+      "hint": "The passive: something is being done now.",
+      "explanation": "Passiv Präsens: werden + Partizip II.",
+      "grammar": true
+     },
+     {
+      "type": "type",
+      "prompt": "Der Verein ___ 1990 gegründet. (Passiv Präteritum)",
+      "answers": [
+       "wurde"
+      ],
+      "hint": "The past of werden.",
+      "explanation": "Passiv Präteritum: wurde + Partizip II.",
+      "grammar": true
+     },
+     {
+      "type": "choice",
+      "prompt": "Das Haus ist schon renoviert ___.",
+      "options": [
+       "geworden",
+       "worden",
+       "wurde"
+      ],
+      "answer": 1,
+      "hint": "Passive Perfekt.",
+      "explanation": "Passiv Perfekt: ist … worden.",
+      "grammar": true
+     },
+     {
+      "type": "type",
+      "prompt": "Die Arbeit muss heute noch gemacht ___.",
+      "answers": [
+       "werden"
+      ],
+      "hint": "Passive with a modal verb.",
+      "explanation": "Modalverb + Partizip II + werden.",
+      "grammar": true
+     },
+     {
+      "type": "choice",
+      "prompt": "Ist das dein Schlüssel? – Nein, das ist nicht ___.",
+      "options": [
+       "meinen",
+       "mein",
+       "meiner"
+      ],
+      "answer": 2,
+      "hint": "A pronoun for der Schlüssel, nominative.",
+      "explanation": "meiner = mein Schlüssel.",
+      "grammar": true
+     },
+     {
+      "type": "choice",
+      "prompt": "Ich suche ___ Buch über Leipzig, egal welches.",
+      "options": [
+       "irgendein",
+       "irgendwo",
+       "irgendwelche"
+      ],
+      "answer": 0,
+      "hint": "Any one book.",
+      "explanation": "irgendein + Nomen im Singular.",
+      "grammar": true
+     },
+     {
+      "type": "choice",
+      "prompt": "Ein ___ hat mir im Bürgeramt geholfen.",
+      "options": [
+       "Angestellte",
+       "Angestellter",
+       "Angestellten"
+      ],
+      "answer": 1,
+      "hint": "An adjective as a noun after ein, masculine.",
+      "explanation": "ein Angestellter, der Angestellte.",
+      "grammar": true
+     },
+     {
+      "type": "choice",
+      "prompt": "Zum Geburtstag wünsche ich dir alles ___.",
+      "options": [
+       "Guten",
+       "Guter",
+       "Gute"
+      ],
+      "answer": 2,
+      "hint": "After alles.",
+      "explanation": "alles Gute.",
+      "grammar": true
+     },
+     {
+      "type": "choice",
+      "prompt": "Das ist die Stadt, ___ ich geboren bin.",
+      "options": [
+       "wo",
+       "was",
+       "wer"
+      ],
+      "answer": 0,
+      "hint": "A relative word for a place.",
+      "explanation": "Ort: wo.",
+      "grammar": true
+     },
+     {
+      "type": "choice",
+      "prompt": "Wegen der ___ Preise sparen viele Leute.",
+      "options": [
+       "steigende",
+       "steigenden",
+       "gestiegen"
+      ],
+      "answer": 1,
+      "hint": "Partizip I as an adjective, genitive plural.",
+      "explanation": "die Preise steigen: die steigenden Preise.",
+      "grammar": true
+     },
+     {
+      "type": "type",
+      "prompt": "Das ___ Geld lege ich auf mein Konto. (sparen, as an adjective)",
+      "answers": [
+       "gesparte"
+      ],
+      "hint": "Partizip II + ending after das.",
+      "explanation": "sparen – gespart – das gesparte Geld.",
+      "grammar": true
+     }
+    ]
+   }
+  ]
+ }
+]
