@@ -307,7 +307,7 @@
       }
      ],
      "deeper": {
-      "text": "Look at du wärst and ihr wärt: there is no e before the ending, just like in the Präteritum du warst and ihr wart. After t or d the e stays: du hättest, du würdest, du könntest. You may meet wärest and wäret in old or very formal writing, but nobody says them today. So wärst and wärt are the only odd-looking ones, and they are short.",
+      "text": "Look at du wärst and ihr wärt: there is no e before the ending, just like in the Präteritum du warst and ihr wart. After t or d the e stays: du hättest, du würdest, du könntest. You may meet wärest and wäret in old or very formal writing, but hardly anyone says them today. So wärst and wärt are the only odd-looking ones, and they are short.",
       "example": {
        "de": "Ihr wärt ein tolles Team.",
        "en": "You would be a great team.",
@@ -766,7 +766,7 @@
       }
      ],
      "deeper": {
-      "text": "The recipe also shows why würde exists. The Präteritum of regular verbs has no vowel with dots to offer, so ich kochte is both the past and the dream form: you could not hear the difference. German solved this by using würde + infinitive for these verbs. Only a few very common verbs kept their own short dream form: sein, haben and the modals.",
+      "text": "The recipe also shows why würde exists. The Präteritum of regular verbs keeps its stem vowel, so ich kochte is both the past and the dream form: you could not hear the difference. German solved this by using würde + infinitive for these verbs. Only a few very common verbs kept their own short dream form: sein, haben and the modals.",
       "example": {
        "de": "Wir würden gern mehr arbeiten.",
        "en": "We would like to work more.",
@@ -794,7 +794,7 @@
        ]
       }
      },
-     "more": "Think of baking with a recipe. Ingredient one is the Präteritum. Ingredient two is a pinch of two dots. Ingredient three is the ending. If a vowel has no dots to give, as in sollte, you leave out the pinch. You do not need six different tables, only the recipe. Try it silently on one verb: konnte becomes könnte, and for du you add -st: könntest. That is all. You have just built a form yourself.",
+     "more": "Think of baking with a recipe. Ingredient one is the Präteritum. Ingredient two is a pinch of two dots. Ingredient three is the ending. If the verb has no dots to give, as with sollte and wollte, you leave out the pinch. You do not need six different tables, only the recipe. Try it silently on one verb: konnte becomes könnte, and for du you add -st: könntest. That is all. You have just built a form yourself.",
      "steps": [
       "Step 1: Take the Präteritum: war, hatte, wurde, konnte, musste, durfte.",
       "Step 2: Put two dots on a, o or u: war → wär-, hatte → hätte, wurde → würde, konnte → könnte, musste → müsste, durfte → dürfte. (sollte and wollte stay as they are.)",
@@ -1146,7 +1146,7 @@
       "Lehrerin"
      ],
      "answer": 1,
-     "hint": "Someone who works next to the studies.",
+     "hint": "Someone who works alongside their studies.",
      "explanation": "Eine Werkstudentin arbeitet neben dem Studium.",
      "grammar": false
     },
@@ -1155,7 +1155,7 @@
      "prompt": "Mira hat eine große ___ für Informatik.",
      "options": [
       "Softwarefirma",
-      "Entscheidung",
+      "Mittagspause",
       "Leidenschaft"
      ],
      "answer": 2,
@@ -2385,7 +2385,7 @@
       }
      ],
      "deeper": {
-      "text": "Trau dich! is the imperative of the reflexive verb sich trauen: Trau dich! to one friend, Traut euch! to several, Trauen Sie sich! with Sie. Das wäre eine gute Gelegenheit shows a fifth use of the dream form: judging an idea. Das wäre schön, Das wäre super and Das wäre perfekt all react to a suggestion, and you will hear them very often.",
+      "text": "Trau dich! is the imperative of the reflexive verb sich trauen: Trau dich! to one friend, Traut euch! to several, Trauen Sie sich! with Sie. Das wäre eine gute Gelegenheit is not one of the four jobs: it judges an idea. Das wäre schön, das wäre super and das wäre perfekt all react to a suggestion, and you will hear them very often.",
       "example": {
        "de": "Das wäre eine gute Idee.",
        "en": "That would be a good idea.",
@@ -2457,12 +2457,10 @@
      "type": "type",
      "prompt": "Du ___ dich bewerben. (advice: you should)",
      "answers": [
-      "solltest",
-      "müsstest",
-      "könntest"
+      "solltest"
      ],
      "hint": "du-form with -st.",
-     "explanation": "Du solltest dich bewerben. müsstest and könntest also work as advice.",
+     "explanation": "Du solltest dich bewerben. müsstest and könntest would also sound like advice, but 'should' points to solltest.",
      "grammar": true
     },
     {
@@ -3383,7 +3381,7 @@
        ]
       }
      },
-     "more": "In many countries a student job is just a student job. In Germany there is a special word for the student who works in a company, because it is such a common arrangement: the Werkstudent works in a firm next to the studies, usually at most 20 hours a week during the semester. The ad says 15–20 Stunden, which fits exactly. And the code (m/w/d) is a promise: we do not look at gender, we look at skills.",
+     "more": "In many countries a student job is just a student job. In Germany there is a special word for the student who works in a company, because it is such a common arrangement: the Werkstudent works in a firm next to the studies, usually at most 20 hours a week during the semester. The ad says 15–20 Stunden, which fits inside that limit. And the code (m/w/d) is a promise: we do not look at gender, we look at skills.",
      "table": {
       "headers": [
        "Word",
@@ -3700,7 +3698,7 @@
       }
      ],
      "deeper": {
-      "text": "The little word pro means per and never changes: pro Stunde, pro Woche, pro Monat, pro Person. The noun after it has no article. Ads love pro because it makes numbers easy to compare: 13 Euro pro Stunde at Herr Ali's, 15–20 Stunden pro Woche at Datenhafen. If you want to know what you would earn in a week, you can multiply the two numbers.",
+      "text": "The little word pro means per and never changes: pro Stunde, pro Woche, pro Monat, pro Person. The noun after it has no article. Ads love pro because it makes numbers easy to compare: 13 Euro pro Stunde at Herr Ali's, 15–20 Stunden pro Woche at Datenhafen. If you know the hourly pay, multiply it by the hours to see what you would earn in a week. The Datenhafen ad gives no pay, so only Herr Ali's job can be worked out.",
       "example": {
        "de": "Bei Herrn Ali bekommt man 13 Euro pro Stunde.",
        "en": "At Herr Ali's you get 13 euros per hour.",
@@ -3762,7 +3760,7 @@
     {
      "title": "Mira and Leon read two ads",
      "body": "Mira and Leon sit at the WG table with two ads: the software job and Herr Ali's note. Read the dialogue. Notice how the dream forms judge, advise and soften, and how weil sends the verb to the end.",
-     "lead": "Now everything together in one dialogue. Mira and Leon compare both ads, say which job fits them and give reasons. Listen for wäre, würde, solltest and müsste in the eight lines.",
+     "lead": "Now everything together in one dialogue. Mira and Leon compare both ads, say which job fits them and give reasons. Spot wäre, würde, solltest and müsste in the eight lines.",
      "examples": [
       {
        "de": "Die Stelle bei Herrn Ali wäre ideal für mich, weil ich dann mehr kochen würde.",
@@ -4128,7 +4126,7 @@
     },
     {
      "type": "choice",
-     "prompt": "In an ad, Wir bieten … introduces …",
+     "prompt": "In an ad, what does Wir bieten … tell you?",
      "options": [
       "what you must bring",
       "the deadline",
@@ -4642,7 +4640,7 @@
       }
      ],
      "deeper": {
-      "text": "A real wenn can also mean every time: Wenn Mira Zeit hat, geht sie laufen means that she goes running whenever she has time. You know this from A2. The unreal wenn never means whenever. It always describes something that is not true now. So if you hear hätte or wäre after wenn, think imagination, not habit.",
+      "text": "A real wenn can also mean every time: Wenn Mira Zeit hat, geht sie immer laufen means that she goes running whenever she has time. You know this from A2. The unreal wenn never means whenever. It always describes something that is not true now. So if you hear hätte or wäre after wenn, think imagination, not habit.",
       "example": {
        "de": "Wenn Mira Zeit hat, geht sie immer laufen.",
        "en": "Whenever Mira has time, she goes running.",
@@ -5074,7 +5072,7 @@
     },
     {
      "title": "dann: a helpful signpost, never so",
-     "body": "After a wenn-part you may add dann (then) at the start of the main clause: Wenn ich Koch wäre, dann würde ich jeden Tag kochen. With dann the verb still comes next: dann würde ich. Without dann the verb comes straight after the comma. Never use so instead of dann.",
+     "body": "After a wenn-part you may add dann (then) at the start of the main clause: Wenn ich Koch wäre, dann würde ich jeden Tag kochen. With dann the verb still comes next: dann würde ich. Without dann the verb comes straight after the comma. In everyday speech use dann, not so.",
      "lead": "You have seen both orders. Here is one small helper word from everyday speech: dann. It does not change the meaning, but it shows clearly where the result part starts.",
      "examples": [
       {
@@ -5233,7 +5231,7 @@
        ]
       }
      },
-     "more": "Dann is like a signpost in a long hallway. The wenn-part is the first room, the main clause is the second room, and dann points at the door between them. You can walk through without the sign, but with it your listener knows exactly where the result begins. In writing and in exams, dann often makes a long sentence easier to read. Just remember: only dann, never so, and the verb right after it.",
+     "more": "Dann is like a signpost in a long hallway. The wenn-part is the first room, the main clause is the second room, and dann points at the door between them. You can walk through without the sign, but with it your listener knows exactly where the result begins. In writing and in exams, dann often makes a long sentence easier to read. Just remember: dann is the everyday signpost, and the verb comes right after it.",
      "table": {
       "headers": [
        "Without dann",
@@ -6325,7 +6323,7 @@
       }
      ],
      "deeper": {
-      "text": "In Germany a firm answers with its name first, then a greeting: Datenhafen, guten Tag. At home people often just say their family name. So if you call and hear only a name, you are probably right. Stay polite and use Sie, even if the voice sounds young. Hallo alone is for private calls, not for a firm.",
+      "text": "In Germany a firm answers with its name first, then a greeting: Datenhafen, guten Tag. At home people often just say their family name. So if you hear only a family name, you have probably reached a private home, not a firm. Stay polite and use Sie, even if the voice sounds young. Hallo alone is for private calls, not for a firm.",
       "example": {
        "de": "Datenhafen, guten Tag!",
        "en": "Datenhafen, hello!",
@@ -6518,7 +6516,7 @@
     },
     {
      "title": "When it goes wrong: repeat, slower, connect, message",
-     "body": "Do not hang up, ask. Könnten Sie das bitte wiederholen? Würden Sie bitte etwas langsamer sprechen? If you need someone else: Könnten Sie mich bitte mit dem Teamleiter verbinden? If nobody can talk: Kann ich eine Nachricht hinterlassen? Always add bitte.",
+     "body": "Do not hang up, ask. Könnten Sie das bitte wiederholen? Würden Sie bitte etwas langsamer sprechen? If you need someone else: Könnten Sie mich bitte mit dem Teamleiter verbinden? If nobody can talk: Kann ich eine Nachricht hinterlassen? Add bitte whenever you can.",
      "lead": "Real calls are never perfect: people speak fast, or the wrong person answers. This card gives you four sentences to rescue the call instead of hanging up.",
      "examples": [
       {
@@ -6633,7 +6631,7 @@
        ]
       }
      },
-     "more": "Imagine the line crackles and you hear only half of the sentence. In your own language you would say Sorry, what? In German, sorry, was? sounds rude. Instead you can say a whole polite sentence, and the other person has a second to think while you say it. That is the hidden gift of Konjunktiv II requests: they give both of you time and make the call friendly. Learn them as ready-made chunks and use them without thinking.",
+     "more": "Imagine the line crackles and you hear only half of the sentence. In your own language you would say Sorry, what? In German, a bare Was? sounds rude. Instead you can say a whole polite sentence, and the other person has a second to think while you say it. That is the hidden gift of Konjunktiv II requests: they give both of you time and make the call friendly. Learn them as ready-made chunks and use them without thinking.",
      "table": {
       "headers": [
        "Problem",
@@ -6661,7 +6659,7 @@
     },
     {
      "title": "Pronunciation: friendly or unfriendly?",
-     "body": "The same words can sound kind or cold. A friendly voice goes up and down and ends a little up (↗). It likes warm words like gern, bitte, Moment. An unfriendly voice is flat, short and falls hard at the end (↘): Ja? Was? Practise one sentence in both melodies.",
+     "body": "The same words can sound kind or cold. A friendly voice goes up and down and ends a little up (↗). It likes warm words like gern, bitte, Moment. An unfriendly voice is flat, short and falls hard at the end (↘): Ja. Was. Practise one sentence in both melodies.",
      "lead": "Now to the part that no grammar book can show: the sound. This card trains your ear and your voice, so the same polite words also sound polite.",
      "examples": [
       {
@@ -6753,7 +6751,7 @@
        [
         "Typical words",
         "gern, bitte, Moment, gleich",
-        "Ja? Was? Wer?"
+        "Ja. Was. Moment."
        ],
        [
         "Example",
@@ -7229,7 +7227,7 @@
       "like a smile"
      ],
      "answer": 0,
-     "hint": "Think of Ja? and Was?",
+     "hint": "Think of a short Ja and Was.",
      "explanation": "Unfriendly = flat, short and a hard fall at the end.",
      "grammar": false
     },
@@ -7709,7 +7707,7 @@
       }
      ],
      "deeper": {
-      "text": "In Germany a photo is no longer required. In Austria and Switzerland a photo is still more common. If you apply in Wien like Mira, you will see photos in many CVs. If you decide to include one, choose a clear, friendly and simple picture, not a holiday photo. When unsure, ask the firm or look at what is usual in your field.",
+      "text": "In Germany a photo is no longer required. In Austria and Switzerland a photo is still more common. If you apply in Wien, you will see photos in many CVs. If you decide to include one, choose a clear, friendly and simple picture, not a holiday photo. When unsure, ask the firm or look at what is usual in your field.",
       "example": {
        "de": "In Österreich schicken viele ein Foto mit.",
        "en": "In Austria many people send a photo too.",
@@ -7860,22 +7858,22 @@
       }
      ],
      "deeper": {
-      "text": "Besides Ich würde an deiner Stelle … you can say Ich an deiner Stelle würde … with the same meaning, and Wenn ich du wäre, würde ich … means it too. All three are friendly ways to advise without pressure. Spoken German often just says An deiner Stelle würde ich …, without ich at the start. Choose the shortest one that sounds natural to you.",
+      "text": "Besides Ich würde an deiner Stelle … you can say An deiner Stelle würde ich … with the same meaning, and Wenn ich du wäre, würde ich … means it too. All three are friendly ways to advise without pressure. Spoken German often starts with An deiner Stelle würde ich …, so the sentence does not begin with ich. Choose the shortest one that sounds natural to you.",
       "example": {
-       "de": "Ich an deiner Stelle würde den ersten Satz ändern.",
+       "de": "An deiner Stelle würde ich den ersten Satz ändern.",
        "en": "In your place I would change the first sentence.",
        "parts": [
         [
-         "Ich",
-         "subject"
-        ],
-        [
-         "an deiner Stelle",
+         "An deiner Stelle",
          "other"
         ],
         [
          "würde",
          "konj2"
+        ],
+        [
+         "ich",
+         "subject"
         ],
         [
          "den ersten Satz",
@@ -7981,7 +7979,7 @@
       },
       {
        "de": "Über eine Einladung zu einem Vorstellungsgespräch freue ich mich sehr.",
-       "en": "I would be very happy about an invitation to a job interview.",
+       "en": "I am very happy about an invitation to a job interview.",
        "parts": [
         [
          "Über",
@@ -8015,7 +8013,7 @@
       }
      ],
      "deeper": {
-      "text": "In modern letters you often do not write the word Betreff: any more. The subject line is simply written in bold above the salutation and says in a few words what the letter is about. Recruiters read it first, so be exact: name the job and add (m/w/d). Some ads also ask for a Gehaltsvorstellung, the salary you hope for. Then you name a number or a range.",
+      "text": "In modern letters you often do not write the word Betreff any more. The subject line is simply written in bold above the salutation and says in a few words what the letter is about. Recruiters read it first, so be exact: name the job and add (m/w/d). Some ads also ask for a Gehaltsvorstellung, the salary you hope for. Then you name a number or a range.",
       "example": {
        "de": "Bewerbung als Werkstudentin (m/w/d) Softwareentwicklung",
        "en": "Application as a working student (m/w/d) software development",
@@ -8571,7 +8569,7 @@
       "Frau Weber: Das ist schon gut, aber ich würde den ersten Satz ändern.",
       "Mira: Warum?",
       "Frau Weber: Du schreibst nur, dass du dich bewerben möchtest. Es wäre gut, wenn du gleich sagst, warum du diese Stelle willst.",
-      "Mira: Stimmt. Ich schreibe, dass ich mich für Daten interessiere.",
+      "Mira: Stimmt. Ich schreibe, dass ich mich für Softwareentwicklung interessiere.",
       "Frau Weber: Sehr gut! Und vergiss nicht, die Zeugnisse zu schicken!"
      ]
     }
@@ -9125,7 +9123,7 @@
    "speaking": {
     "prompts": [
      "Say what you are waiting for and who you are waiting for. Use a da-word once and a pronoun once.",
-     "Ask a friend two questions: one about a thing with wo-, one about a person with mit wem?.",
+     "Ask a friend two questions: one about a thing with wo-, one about a person with mit wem?",
      "Say what you often think about and whom you often think of."
     ],
     "examples": [
@@ -9799,7 +9797,7 @@
     },
     {
      "title": "People: auf wen? mit wem? – auf sie, mit ihm",
-     "body": "For people German keeps the preposition and the person apart. You ask with preposition + wen or wem and answer with preposition + pronoun. The preposition decides the case: auf and über take wen (accusative), mit and von take wem (dative).",
+     "body": "For people German keeps the preposition and the person apart. You ask with preposition + wen or wem and answer with preposition + pronoun. For the verbs in this lesson, auf and über take wen (accusative), mit and von take wem (dative).",
      "lead": "Things melt into da- and wo-. People never melt. This card shows the other route: preposition, question word wen or wem, and a pronoun, so you can talk about Mira, Ben or the Teamleiterin.",
      "examples": [
       {
@@ -10350,7 +10348,7 @@
       },
       {
        "de": "Mit wem sprichst du dort?",
-       "en": "Who will you talk to there?",
+       "en": "Who are you talking to there?",
        "parts": [
         [
          "Mit",
@@ -10398,7 +10396,7 @@
       }
      ],
      "deeper": {
-      "text": "Notice Ben's question Bist du aufgeregt? Nervosity before an interview is normal, and the answer Ein bisschen is honest and fine. Notice also Leon's chunk Ich helfe dir dabei: dabei points back at the whole job of preparing. The da-word saves him from repeating anything.",
+      "text": "Notice Ben's question Bist du aufgeregt? Nervousness before an interview is normal, and the answer Ein bisschen is honest and fine. Notice also Leon's chunk Ich helfe dir dabei: dabei points back at the whole job of preparing. The da-word saves him from repeating anything.",
       "example": {
        "de": "Ich helfe dir dabei.",
        "en": "I will help you with that.",
@@ -11348,7 +11346,7 @@
       }
      ],
      "deeper": {
-      "text": "With a separable verb, zu stands inside the verb: anfangen becomes anzufangen. So you write darauf, bald anzufangen, with one word at the end. With a normal verb zu stands in front of the infinitive: darum, pünktlich zu sein. The infinitive always closes the zu-part, just like the finite verb closes a dass-clause.",
+      "text": "With a separable verb, zu stands inside the verb: anfangen becomes anzufangen. So you write darauf, bald anzufangen, with the zu inside one word at the end. With a normal verb zu stands in front of the infinitive: daran, pünktlich zu sein. The infinitive always closes the zu-part, just like the finite verb closes a dass-clause.",
       "example": {
        "de": "Ich freue mich darauf, bald anzufangen.",
        "en": "I am looking forward to starting soon.",
@@ -11975,7 +11973,7 @@
     {
      "title": "Mini dialogue: Denk daran, pünktlich zu sein!",
      "body": "It is the evening before the interview. Leon, Ben and Mira sit in the WG kitchen. Read the eight lines and underline every da-word. Then decide each time: is it followed by zu or by dass, and why?",
-     "lead": "Time to see everything together. In the last lesson the three flatmates talked about the invitation. Now they remind her of the important things, and every reminder uses a da-word with a clause.",
+     "lead": "Time to see everything together. In the last lesson the three flatmates talked about the invitation. Now they remind her of the important things, and most reminders use a da-word with a clause or a zu-part.",
      "examples": [
       {
        "de": "Ich achte darauf, dass ich zehn Minuten früher da bin.",
@@ -12864,10 +12862,10 @@
       }
      ],
      "deeper": {
-      "text": "Sometimes the question about money comes: Haben Sie eine Gehaltsvorstellung? This is your salary idea. The job ad may already say what to expect, or the question may come later in the talk. Prepare a number or a range, say it calmly and give a reason. Do not apologise for it. It is a normal question.",
+      "text": "Sometimes the question about money comes: Haben Sie eine Gehaltsvorstellung? This is your salary expectation. The job ad may already say what to expect, or the question may come later in the talk. Prepare a number or a range, say it calmly and give a reason. Do not apologise for it. It is a normal question.",
       "example": {
        "de": "Haben Sie eine Gehaltsvorstellung?",
-       "en": "Do you have a salary idea?",
+       "en": "Do you have a salary expectation?",
        "parts": [
         [
          "Haben",
@@ -13377,7 +13375,7 @@
       }
      ],
      "deeper": {
-      "text": "For extra politeness hide your question inside an indirect question, which you know from chapter 1 of this level. Könnten Sie mir sagen, wie groß das Team ist? The question word sends the verb to the end. It sounds softer than a direct question and fits an interview very well.",
+      "text": "For extra politeness hide your question inside an indirect question, which you know from A2. Könnten Sie mir sagen, wie groß das Team ist? The question word sends the verb to the end. It sounds softer than a direct question and fits an interview very well.",
       "example": {
        "de": "Könnten Sie mir sagen, wie groß das Team ist?",
        "en": "Could you tell me how big the team is?",
@@ -13699,7 +13697,7 @@
       "Mira: Ich bin teamfähig und zuverlässig. Im Studium haben wir zusammen ein Projekt gemacht.",
       "Personalchefin: Haben Sie noch Fragen?",
       "Mira: Ja. Wie würde ein normaler Arbeitstag aussehen? Und könnte ich im Homeoffice arbeiten?",
-      "Teamleiter: Zwei Tage pro Woche sind möglich. Bei uns im Team duzen wir uns übrigens.",
+      "Teamleiter: Zwei Tage pro Woche sind möglich. Wollen wir uns übrigens duzen?",
       "Mira: Gern! Wann würde ich von Ihnen hören?",
       "Personalchefin: Sie hören diese Woche von uns. Auf Wiedersehen!"
      ]
@@ -13918,7 +13916,7 @@
      "type": "choice",
      "prompt": "The firm asks: Haben Sie eine Gehaltsvorstellung? What do they want to know?",
      "options": [
-      "your salary idea",
+      "your salary expectation",
       "your holiday plan",
       "your address"
      ],
@@ -14121,7 +14119,7 @@
     },
     {
      "title": "The news: two offers",
-     "body": "Two messages arrive. Mira gets the Zusage from Datenhafen: three months Probezeit and 14 Euro pro Stunde. Leon gets a Jobangebot from Herr Ali: as Aushilfe in the kitchen on Friday and Saturday. Both messages say what, how much and when. Read for these three things first.",
+     "body": "Two messages arrive. Mira gets the Zusage from Datenhafen: three months Probezeit and 14 Euro pro Stunde. Leon gets a Jobangebot from Herr Ali: as Aushilfe in the kitchen on Friday and Saturday. Both messages say what and when, and Mira's also says how much. Read for these three things first.",
      "lead": "Before anyone decides, we need the facts. This card shows what such a message looks like, so you can pick out money, time and the deadline quickly.",
      "examples": [
       {
@@ -14254,7 +14252,7 @@
       "Guten Tag Mira, Sie haben uns im Gespräch gut gefallen.",
       "Wir möchten Ihnen die Stelle gern geben.",
       "Die Probezeit dauert drei Monate. Der Stundenlohn ist 14 Euro.",
-      "Bitte antworten Sie bis Freitag. Viele Grüße, Datenhafen"
+      "Bitte antworten Sie bis Freitag. Viele Grüße Datenhafen"
      ]
     },
     {
@@ -14619,7 +14617,7 @@
     },
     {
      "title": "Reacting: happy, surprised, sad",
-     "body": "There are three kinds of reaction. Happy: Das freut mich für dich! (für + person) or Herzlichen Glückwunsch! Surprised: Damit habe ich nicht gerechnet! (rechnen mit, so damit) or a short Wirklich? Sad: Schade! or Das tut mir leid. The small word ja in Das ist ja toll! adds surprise.",
+     "body": "There are three kinds of reaction. Happy: Das freut mich für dich! (für + person) or Herzlichen Glückwunsch! Surprised: Damit habe ich nicht gerechnet! (rechnen mit → damit) or a short Wirklich? Sad: Schade! or Das tut mir leid. The small word ja in Das ist ja toll! adds surprise.",
      "lead": "Somebody tells you their news, and silence feels strange. Here are short answers for good, surprising and sad news, with the voice doing half of the work.",
      "examples": [
       {
@@ -16549,7 +16547,7 @@
       }
      ],
      "deeper": {
-      "text": "Kollege and Mitarbeiter are not the same. Your Kollegen are the people you work with, at your level or in your team. The Mitarbeiter are everybody who works for a firm, from the cleaner to the boss's team. So you say meine Kollegen, but die Mitarbeiter von Datenhafen. The plural of both ends in -er or -en as you know it.",
+      "text": "Kollege and Mitarbeiter are not the same. Your Kollegen are the people you work with, at your level or in your team. The Mitarbeiter are everybody who works for a firm, from the cleaner to the boss's team. So you say meine Kollegen, but die Mitarbeiter von Datenhafen. The plural of Kollege is die Kollegen, while Mitarbeiter stays the same in the plural.",
       "example": {
        "de": "Bei Datenhafen arbeiten etwa vierzig Mitarbeiter.",
        "en": "About forty employees work at Datenhafen.",
@@ -16587,7 +16585,7 @@
       "Leon: Bei uns gibt es keine Meetings. Vor dem Abend sagt Herr Ali kurz, was zu tun ist.",
       "Mira: Das ist auch ein Meeting, nur kürzer!",
       "Leon: Stimmt! Und wie ist das Essen in der Kantine?",
-      "Mira: Gut, aber das Essen im „Löwen“ ist besser!"
+      "Mira: Gut, aber das Essen bei Herrn Ali ist besser!"
      ]
     }
    ],
@@ -17772,7 +17770,7 @@
        ]
       }
      },
-     "more": "Think of the e-mail as a postcard with three sections: a hello on the left, the story in the middle, a goodbye on the right. Mira's hello says why she writes. The story gives three small facts about the week, each in its own Absatz-like block. The goodbye sums up, shares a wish and says bye. If you can see these three sections when you read the text, you have understood the skeleton.",
+     "more": "Think of the e-mail as a postcard with three sections: a hello on the left, the story in the middle, a goodbye on the right. Mira's hello says why she writes. The story gives several small facts about the week, one idea at a time. The goodbye sums up, shares a wish and says bye. If you can see these three sections when you read the text, you have understood the skeleton.",
      "table": {
       "headers": [
        "part",
@@ -17789,7 +17787,7 @@
        ],
        [
         "Schluss",
-        "Alles in allem war es eine sehr gute Woche. Ich freue mich darauf, dass du mich bald besuchst. Wenn du Zeit hättest, würde ich mich über einen Besuch freuen. Liebe Grüße, Mira"
+        "Alles in allem war es eine sehr gute Woche. Ich freue mich darauf, dass du mich bald besuchst. Wenn du Zeit hättest, würde ich mich über einen Besuch freuen. Liebe Grüße Mira"
        ]
       ]
      }
@@ -18865,7 +18863,7 @@
        ]
       }
      },
-     "more": "Picture Anna's suitcase on the bed, still empty. Before she packs anything, she needs the facts: who is asking, what is the job, how long, and where? Wen? Was? Wie lange? Wo? Those four questions are the labels on the suitcase. Only when these four are clear does it make sense to dream. And here is a small tip from Mira: always write the facts down, then talk about feelings. Your head is calmer that way.",
+     "more": "Picture Anna's suitcase on the bed, still empty. Before she packs anything, she needs the facts: who is asking, what is the job, how long, and where? Wer? Was? Wie lange? Wo? Those four questions are the labels on the suitcase. Only when these four are clear does it make sense to dream. And here is a small tip from Mira: always write the facts down, then talk about feelings. Your head is calmer that way.",
      "table": {
       "headers": [
        "Question",
@@ -18885,8 +18883,8 @@
         "ein Jahr"
        ],
        [
-        "Wer hilft?",
-        "Mira, sie kommt aus Wien"
+        "Wo?",
+        "in Wien, im Atelier"
        ]
       ]
      }
@@ -19701,14 +19699,14 @@
      "type": "build",
      "prompt": "Put in order: If Anna lived in Wien, she would have new colleagues.",
      "tokens": [
-      "Wenn",
-      "Anna",
-      "in Wien",
-      "wohnen",
-      "würde,",
+      "neue Kollegen.",
       "hätte",
-      "sie",
-      "neue Kollegen."
+      "würde,",
+      "Anna",
+      "wohnen",
+      "Wenn",
+      "in Wien",
+      "sie"
      ],
      "answer": [
       "Wenn",
@@ -19792,7 +19790,7 @@
      "answers": [
       "müssten"
      ],
-     "hint": "Take musste and add the umlaut.",
+     "hint": "Take musste, add the umlaut and the ending -en.",
      "explanation": "Wir müssten uns das gut überlegen.",
      "grammar": true
     },
@@ -22634,13 +22632,13 @@
      "type": "build",
      "prompt": "Put in order: I am looking forward to seeing you.",
      "tokens": [
-      "Ich",
-      "freue",
-      "mich",
-      "darauf,",
       "dich",
+      "Ich",
       "zu",
-      "sehen."
+      "darauf,",
+      "sehen.",
+      "freue",
+      "mich"
      ],
      "answer": [
       "Ich",
@@ -23537,7 +23535,7 @@
      "A friend has found a job ad but is afraid to apply. Give three pieces of advice."
     ],
     "examples": [
-     "Mein Traumjob wäre Köchin. Ich würde in einem kleinen Restaurant arbeiten. Ich würde jeden Tag frisch kochen. Das wäre perfekt für mich.",
+     "Mein Traumjob wäre Köchin. Ich würde in einem kleinen Restaurant arbeiten. Ich würde jeden Tag frisch kochen. Das macht mir viel Freude.",
      "Guten Tag! Ich habe Ihre Anzeige gelesen. Könnten Sie mir sagen, wie viele Stunden pro Woche die Stelle hat? Wäre auch Homeoffice möglich? Und ab wann könnte ich anfangen?",
      "An deiner Stelle würde ich es einfach versuchen. Du solltest den Lebenslauf heute noch schreiben. Und du müsstest mal ein bisschen mutiger sein, dann klappt es."
     ]
@@ -24219,7 +24217,7 @@
    },
    "listening": {
     "title": "Das Vorstellungsgespräch",
-    "script": "Personalchefin: Guten Morgen, Mira! Schön, dass Sie da sind. Bitte nehmen Sie Platz.\nMira: Guten Morgen! Vielen Dank für die Einladung.\nTeamleiter: Bei Datenhafen arbeiten etwa vierzig Leute. Sie haben sich für die Stelle als Werkstudentin beworben. Warum möchten Sie bei uns arbeiten?\nMira: Ich interessiere mich dafür, mit Daten zu arbeiten. Ich programmiere seit drei Jahren mit Python.\nPersonalchefin: Wie viele Stunden pro Woche möchten Sie arbeiten?\nMira: Bis zu zwanzig Stunden. Mehr geht neben dem Studium nicht.\nTeamleiter: Das passt gut. Was sind Ihre Stärken?\nMira: Ich bin zuverlässig und neugierig. Ich habe in meiner Freizeit Python gelernt.\nPersonalchefin: Haben Sie noch Fragen?\nMira: Ja, zwei. Wie würde ein normaler Arbeitstag aussehen?\nTeamleiter: Am Anfang zeigt Ihnen eine Mitarbeiterin alles. Das ist die Einarbeitung, sie dauert zwei Wochen.\nMira: Und könnte ich auch im Homeoffice arbeiten?\nTeamleiter: Ja, zwei Tage pro Woche sind möglich. Bei uns im Team duzen wir uns übrigens.\nMira: Gern! Wann würde ich von Ihnen hören?\nPersonalchefin: Diese Woche, spätestens am Freitag. Auf Wiedersehen!\nMira: Vielen Dank, auf Wiedersehen!",
+    "script": "Personalchefin: Guten Morgen, Mira! Schön, dass Sie da sind. Bitte nehmen Sie Platz.\nMira: Guten Morgen! Vielen Dank für die Einladung.\nTeamleiter: Bei Datenhafen arbeiten etwa vierzig Leute. Sie haben sich für die Stelle als Werkstudentin beworben. Warum möchten Sie bei uns arbeiten?\nMira: Ich interessiere mich dafür, mit Daten zu arbeiten. Ich programmiere seit drei Jahren mit Python.\nPersonalchefin: Wie viele Stunden pro Woche möchten Sie arbeiten?\nMira: Bis zu zwanzig Stunden. Mehr geht neben dem Studium nicht.\nTeamleiter: Das passt gut. Was sind Ihre Stärken?\nMira: Ich bin zuverlässig und neugierig. Ich habe in meiner Freizeit Python gelernt.\nPersonalchefin: Haben Sie noch Fragen?\nMira: Ja, zwei. Wie würde ein normaler Arbeitstag aussehen?\nTeamleiter: Am Anfang zeigt Ihnen eine Mitarbeiterin alles. Das ist die Einarbeitung, sie dauert zwei Wochen.\nMira: Und könnte ich auch im Homeoffice arbeiten?\nTeamleiter: Ja, zwei Tage pro Woche sind möglich. Wollen wir uns übrigens duzen?\nMira: Gern! Wann würde ich von Ihnen hören?\nPersonalchefin: Diese Woche, spätestens am Freitag. Auf Wiedersehen!\nMira: Vielen Dank, auf Wiedersehen!",
     "glossary": [
      {
       "de": "sich bewerben",
@@ -24717,7 +24715,7 @@
    },
    "listening": {
     "title": "Die Entscheidung",
-    "script": "Herr Ali: Hallo Leon, hier ist Ali vom „Zum Löwen“. Hast du kurz Zeit?\nLeon: Guten Tag, Herr Ali! Ja, natürlich.\nHerr Ali: Hast du dich schon entschieden? Möchtest du bei uns in der Küche arbeiten?\nLeon: Ja, ich habe mich dafür entschieden, das Angebot anzunehmen. Aber ich muss mich auf das Studium konzentrieren. Könnte ich nur am Freitag und am Samstag arbeiten?\nHerr Ali: Das ist in Ordnung. Am Freitag und am Samstag ist bei uns sowieso am meisten los.\nLeon: Wie viel würde ich pro Stunde bekommen?\nHerr Ali: Dreizehn Euro pro Stunde. Das ist nicht viel, aber du bekommst auch ein Essen am Abend.\nLeon: Das ist sehr nett von Ihnen. Damit bin ich einverstanden.\nHerr Ali: Super! Wann kannst du anfangen? Nächste Woche?\nLeon: Ja, gern, am Freitag. Um wie viel Uhr soll ich kommen?\nHerr Ali: Um vier. Bring bitte feste Schuhe mit. Den Arbeitsvertrag unterschreiben wir am Freitag.\nLeon: Gut, dann bis Freitag! Vielen Dank, Herr Ali.\nHerr Ali: Bis Freitag, Leon, und willkommen im Team!",
+    "script": "Herr Ali: Hallo Leon, hier ist Ali vom „Zum Löwen“. Hast du kurz Zeit?\nLeon: Guten Tag, Herr Ali! Ja, natürlich.\nHerr Ali: Hast du dich schon entschieden? Möchtest du bei uns in der Küche arbeiten?\nLeon: Ja, ich habe mich dafür entschieden, das Angebot anzunehmen. Aber ich muss mich auf das Studium konzentrieren. Könnte ich nur am Freitag und am Samstag arbeiten?\nHerr Ali: Das ist in Ordnung. Am Freitag und am Samstag ist bei uns sowieso am meisten los.\nLeon: Wie viel würde ich pro Stunde bekommen?\nHerr Ali: Dreizehn Euro pro Stunde. Das ist nicht viel, aber du bekommst auch ein Essen am Abend.\nLeon: Das ist sehr nett von Ihnen. Damit bin ich einverstanden.\nHerr Ali: Super! Wann kannst du anfangen? Nächste Woche?\nLeon: Ja, gern, am Freitag. Um wie viel Uhr soll ich kommen?\nHerr Ali: Um fünf. Bring bitte feste Schuhe mit. Den Arbeitsvertrag unterschreiben wir am Freitag.\nLeon: Gut, dann bis Freitag! Vielen Dank, Herr Ali.\nHerr Ali: Bis Freitag, Leon, und willkommen im Team!",
     "glossary": [
      {
       "de": "der Stundenlohn",
@@ -24846,12 +24844,12 @@
       "prompt": "At what time should Leon come?",
       "options": [
        "at six",
-       "at four",
+       "at five",
        "at nine"
       ],
       "answer": 1,
       "hint": "Um wie viel Uhr?",
-      "explanation": "Um vier.",
+      "explanation": "Um fünf.",
       "grammar": false
      },
      {
@@ -25050,7 +25048,7 @@
    "day": 5,
    "reading": {
     "title": "Arbeiten im Ausland – drei Geschichten",
-    "text": "Arbeiten im Ausland – drei Geschichten\n\nImmer mehr Menschen arbeiten für einige Zeit im Ausland. Wir haben drei Personen gefragt, wie es ihnen dort geht.\n\nBen aus Madrid\nBen kommt aus Madrid und lebt seit einigen Jahren in Berlin. Er ist zum Studium gekommen und hat nebenbei in einem Café gearbeitet. Spanien gehört zur EU, deshalb brauchte er kein Visum und keine Arbeitserlaubnis. Im ersten Winter hatte er großes Heimweh. „Ich habe jeden Abend mit meiner Familie telefoniert“, sagt er. Sein Tipp: „Such dir schnell Kontakte, dann fühlst du dich nicht allein.“\n\nMira aus Wien\nMira kommt aus Wien und studiert Informatik in Berlin. Auch Österreich ist in der EU, deshalb darf sie hier arbeiten, ohne eine Arbeitserlaubnis zu brauchen. Manche Wörter sind in Berlin anders: Mira sagt der Jänner, ihre Freunde sagen der Januar. Anfangs haben die Kollegen darüber gelächelt, jetzt finden es alle lustig. „Ich vermisse Wien manchmal“, sagt Mira. „Aber ich freue mich darauf, dass ich im Sommer meine Familie besuche.“\n\nEine Pflegerin aus Portugal\nEine Pflegerin aus Portugal arbeitet seit zwei Jahren in einem Krankenhaus in Hamburg. Auch Portugal gehört zur EU, deshalb war der Umzug nicht schwer. Die Sprache war das größere Problem. Nach der Arbeit hat sie deshalb einen Deutschkurs besucht. „Wenn ich noch besser Deutsch könnte, würde ich mich sicherer fühlen“, sagt sie. „Darum übe ich jeden Tag.“ Ihr Tipp: „Achte darauf, dass du jeden Tag etwas Deutsch sprichst, auch wenn du Fehler machst.“\n\nAlle drei sagen: Ein Jahr im Ausland ist nicht immer leicht, aber es ist eine große Erfahrung.",
+    "text": "Arbeiten im Ausland – drei Geschichten\n\nImmer mehr Menschen arbeiten für einige Zeit im Ausland. Wir haben drei Personen gefragt, wie es ihnen dort geht.\n\nBen aus Madrid\nBen kommt aus Madrid und lebt seit einigen Jahren in Berlin. Er ist zum Studium gekommen und hat nebenbei in einem Café gearbeitet. Spanien gehört zur EU, deshalb brauchte er kein Visum und keine Arbeitserlaubnis. Im ersten Winter hatte er großes Heimweh. „Ich habe jeden Abend mit meiner Familie telefoniert“, sagt er. Sein Tipp: „Such dir schnell Kontakte, dann fühlst du dich nicht allein.“\n\nMira aus Wien\nMira kommt aus Wien und studiert Informatik in Berlin. Auch Österreich ist in der EU, deshalb darf sie hier arbeiten, ohne eine Arbeitserlaubnis zu brauchen. Manche Wörter sind in Berlin anders: Mira sagt der Jänner, ihre Freunde sagen der Januar. Anfangs haben die Kollegen darüber gelächelt, jetzt finden es alle lustig. „Ich vermisse Wien manchmal“, sagt Mira. „Aber ich freue mich darauf, dass ich im Sommer meine Familie besuche.“\n\nEine Pflegerin aus Portugal\nEine Pflegerin aus Portugal arbeitet seit zwei Jahren in einem Krankenhaus in Hamburg. Auch Portugal gehört zur EU, deshalb war der Umzug nicht schwer. Die Sprache war das größere Problem. Nach der Arbeit hat sie deshalb einen Deutschkurs besucht. „Wenn ich noch besser Deutsch sprechen könnte, würde ich mich sicherer fühlen“, sagt sie. „Darum übe ich jeden Tag.“ Ihr Tipp: „Achte darauf, dass du jeden Tag etwas Deutsch sprichst, auch wenn du Fehler machst.“\n\nAlle drei sagen: Ein Jahr im Ausland ist nicht immer leicht, aber es ist eine große Erfahrung.",
     "glossary": [
      {
       "de": "nebenbei",
@@ -25197,7 +25195,7 @@
      },
      {
       "type": "choice",
-      "prompt": "She says: Wenn ich noch besser Deutsch könnte, würde ich mich sicherer fühlen. What does it show?",
+      "prompt": "She says: Wenn ich noch besser Deutsch sprechen könnte, würde ich mich sicherer fühlen. What does it show?",
       "options": [
        "Her German is not as good as she would like.",
        "Her German is already perfect.",
@@ -25212,7 +25210,7 @@
    },
    "listening": {
     "title": "Soll Anna nach Wien gehen?",
-    "script": "Anna: Guten Tag, Frau Weber. Haben Sie kurz Zeit? Ich brauche einen Rat.\nFrau Weber: Natürlich, Anna, komm rein. Meine Katze freut sich auch. Was ist los?\nAnna: Ein Atelier in Wien hat mir ein Angebot gemacht. Ich soll ein Jahr lang Malkurse geben.\nFrau Weber: Das ist ja toll! Was wäre denn der Vorteil?\nAnna: Ich würde viel Erfahrung sammeln, und ich hätte neue Kontakte. Mira würde mir die Stadt zeigen.\nFrau Weber: Und was spricht dagegen?\nAnna: Ben. Wir hätten ein Jahr lang eine Fernbeziehung. Und ich müsste eine Wohnung suchen.\nFrau Weber: Das verstehe ich. Mein Tipp wäre, mit dem Atelier über die Wohnung zu sprechen. Vielleicht helfen die dir.\nAnna: Daran habe ich noch nicht gedacht.\nFrau Weber: Und du solltest mit Ben ehrlich reden. Wenn ihr euch jedes zweite Wochenende sehen würdet, wäre das Jahr nicht so lang.\nAnna: Das stimmt. Aber was wäre, wenn ich Heimweh bekomme?\nFrau Weber: Dann würdest du anrufen, und Ben würde dich besuchen. Achte darauf, dass du dort schnell Kontakte findest.\nAnna: Ich muss mir das gut überlegen. Ich schreibe dem Atelier erst nächste Woche.\nFrau Weber: Lass dir Zeit. Und denk daran, dass es deine Entscheidung ist.\nAnna: Danke, Frau Weber. Das hat mir sehr geholfen.",
+    "script": "Anna: Guten Tag, Frau Weber. Haben Sie kurz Zeit? Ich brauche einen Rat.\nFrau Weber: Natürlich, Anna, komm rein. Meine Katze freut sich auch. Was ist los?\nAnna: Ein Atelier in Wien hat mir ein Angebot gemacht. Ich soll ein Jahr lang Malkurse geben.\nFrau Weber: Das ist ja toll! Was wäre denn der Vorteil?\nAnna: Ich würde viel Erfahrung sammeln, und ich hätte neue Kontakte. Mira würde mir die Stadt zeigen.\nFrau Weber: Und was spricht dagegen?\nAnna: Ben. Wir hätten ein Jahr lang eine Fernbeziehung. Und ich müsste eine Wohnung suchen.\nFrau Weber: Das verstehe ich. Mein Tipp wäre, mit dem Atelier über die Wohnung zu sprechen. Vielleicht hilft es dir.\nAnna: Daran habe ich noch nicht gedacht.\nFrau Weber: Und du solltest mit Ben ehrlich reden. Wenn ihr euch jedes zweite Wochenende sehen würdet, wäre das Jahr nicht so lang.\nAnna: Das stimmt. Aber was wäre, wenn ich Heimweh bekomme?\nFrau Weber: Dann würdest du anrufen, und Ben würde dich besuchen. Achte darauf, dass du dort schnell Kontakte findest.\nAnna: Ich muss mir das gut überlegen. Ich schreibe dem Atelier erst nächste Woche.\nFrau Weber: Lass dir Zeit. Und denk daran, dass es deine Entscheidung ist.\nAnna: Danke, Frau Weber. Das hat mir sehr geholfen.",
     "glossary": [
      {
       "de": "Was spricht dagegen?",
@@ -25452,13 +25450,13 @@
       "type": "build",
       "prompt": "Put in order: What would you do in my place?",
       "tokens": [
-       "Was",
-       "würdest",
-       "du",
-       "an",
-       "meiner",
+       "machen?",
        "Stelle",
-       "machen?"
+       "Was",
+       "an",
+       "würdest",
+       "meiner",
+       "du"
       ],
       "answer": [
        "Was",
