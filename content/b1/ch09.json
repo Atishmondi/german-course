@@ -215,7 +215,7 @@
        ]
       }
      },
-     "more": "Imagine you read the scene with a highlighter and mark only the word nicht. You will find it three times in three different spots, and yet every time the sentence says 'no' to the whole thing. That is the most important idea of today: nicht is not one fixed position, it moves with the sentence. If you try to find the rule while reading, you will lose the story. First enjoy the plan, then sort it on the next cards.",
+     "more": "Imagine you read the scene with a highlighter and mark only the word nicht. You will find it five times in three different spots, and yet every time the sentence says 'no' to the whole thing. That is the most important idea of today: nicht is not one fixed position, it moves with the sentence. If you try to find the rule while reading, you will lose the story. First enjoy the plan, then sort it on the next cards.",
      "steps": [
       "Ben: Ich kenne Innsbruck nicht. Ist die Stadt groß?",
       "Anna: Nein, sie ist nicht groß. Aber ich habe das Goldene Dachl noch nicht gesehen.",
@@ -228,7 +228,7 @@
     {
      "title": "Position 1: nicht at the end",
      "body": "If the sentence has one verb and you say no to everything, nicht comes last. First the verb, then the objects and time, then nicht: Ich kenne Innsbruck nicht.",
-     "lead": "Now the first seat. When the whole sentence is 'no' and it has only one verb, nicht has nothing in front of it to join, so it goes to the very end.",
+     "lead": "Now the first seat. When the whole sentence is 'no' and it has only one verb, there is no second verb part to stand in front of, so nicht goes to the very end.",
      "examples": [
       {
        "de": "Ich verstehe den Plan nicht.",
@@ -751,7 +751,7 @@
       }
      ],
      "deeper": {
-      "text": "Nicht mal (or nicht einmal) means: not even. It is colloquial and stands in front of the thing that surprises you: Ich habe nicht mal ein Foto gemacht means: I did not even take one photo. Nicht mal is stronger than gar nicht in tone, because it adds a note of surprise or disappointment.",
+      "text": "Nicht mal (or nicht einmal) means: not even. It is colloquial and stands in front of the thing that surprises you: Ich habe nicht mal ein Foto gemacht means: I did not even take one photo. Nicht mal adds a note of surprise or disappointment that gar nicht does not have.",
       "example": {
        "de": "Ich habe nicht mal ein Foto gemacht.",
        "en": "I did not even take one photo.",
@@ -1476,11 +1476,11 @@
     {
      "intro": true,
      "title": "Before we start: from 'Das ist kein Tee, sondern Kaffee' to 'Nicht Ben malt, sondern Anna'",
-     "body": "Ben and Anna are in Innsbruck now. At the Goldenes Dachl Ben has a few wrong ideas, and Anna corrects them. To correct someone politely you need nicht and sondern, and you need to know that nicht can stand in front of one single part of the sentence.",
+     "body": "Ben and Anna are in Innsbruck now. At the Goldene Dachl Ben has a few wrong ideas, and Anna corrects them. To correct someone politely you need nicht and sondern, and you need to know that nicht can stand in front of one single part of the sentence.",
      "steps": [
       "You already know: Das ist kein Tee, sondern Kaffee. After kein or nicht, sondern introduces the right thing (A2). And from the last lesson you know three seats for nicht.",
       "New today: Nicht Ben malt, sondern Anna. Nicht stands in front of the one part that is wrong, and nicht before places and prepositional objects.",
-      "By the end you can: correct a wrong idea with nicht, sondern, and you know all five seats of nicht."
+      "By the end you can: correct a wrong idea with nicht, sondern, and you know all five seats of nicht (nicht … sondern included)."
      ],
      "examples": [
       {
@@ -1545,8 +1545,8 @@
      "more": "Correcting someone is a small art. English says 'No, it is not X, it is Y' with a slightly different melody every time. German uses a fixed frame: nicht X, sondern Y. The frame always has a comma in front of sondern. The first half names the wrong thing, the second half names the right thing, and nicht stands directly in front of the wrong part. That is all. The rest of today's lesson shows where the wrong part can stand."
     },
     {
-     "title": "At the Goldenes Dachl: Ben's wrong ideas",
-     "body": "Ben guesses wrong three times, and Anna corrects him in the same frame each time: nicht, a comma, sondern, then the right thing. The first idea is about the material of the roof: it is not gold, it is copper.",
+     "title": "At the Goldene Dachl: Ben's wrong ideas",
+     "body": "Ben guesses wrong twice, and Anna corrects him in the same frame each time: nicht, a comma, sondern, then the right thing. The first idea is about the material of the roof: it is not gold, it is copper.",
      "lead": "A short scene in front of the famous roof in Innsbruck. Ben has a few ideas that are not right, and Anna sets them straight. Read it and look at how every correction has the same frame.",
      "examples": [
       {
@@ -1633,7 +1633,7 @@
       }
      ],
      "deeper": {
-      "text": "The true facts: the Goldenes Dachl is an Erker in the old town, built around 1500 for Kaiser Maximilian I. Its roof has more than 2600 gilded copper shingles, so it only looks like gold. It is a Wahrzeichen of Innsbruck. A guide would say: Das Dach besteht nicht aus Gold, sondern aus vergoldetem Kupfer. Notice vergoldet is an adjective with an ending.",
+      "text": "The true facts: the Goldene Dachl is an Erker in the old town, built around 1500 for Kaiser Maximilian I. Its roof has more than 2600 gilded copper shingles, so it only looks like gold. It is a Wahrzeichen of Innsbruck. A guide would say: Das Dach besteht nicht aus Gold, sondern aus vergoldetem Kupfer. Notice vergoldet is an adjective with an ending.",
       "example": {
        "de": "Das Dach ist vergoldet.",
        "en": "The roof is gilded.",
@@ -1802,7 +1802,7 @@
      "examples": [
       {
        "de": "Nicht Ben hat das Bild gemalt, sondern Anna.",
-       "en": "Not Ben painted the picture, but Anna.",
+       "en": "It was not Ben who painted the picture, but Anna.",
        "parts": [
         [
          "Nicht",
@@ -2102,7 +2102,7 @@
        [
         "nicht nur … sondern auch",
         "adds something",
-        "Anna malt nicht nur, sondern sie gibt auch Kurse."
+        "Anna malt nicht nur, sondern gibt auch Kurse."
        ]
       ]
      }
@@ -2214,10 +2214,10 @@
       }
      ],
      "deeper": {
-      "text": "Sometimes the wrong part can move to the front of the sentence for emphasis, together with nicht: Nicht in Wien, sondern in Wiener Neustadt liegt er. You do not need to write this yourself, but you will find it in newspapers and speeches. Read it as: the first slot holds the wrong part, and sondern brings the correct one.",
+      "text": "Sometimes the wrong part can move to the front of the sentence for emphasis, together with nicht: Nicht in Wien, sondern in Innsbruck steht das Goldene Dachl. You do not need to write this yourself, but you will find it in newspapers and speeches. Read it as: the first slot holds the wrong part, and sondern brings the correct one.",
       "example": {
-       "de": "Nicht in Wien, sondern in Wiener Neustadt liegt er.",
-       "en": "Not in Wien, but in Wiener Neustadt he lies.",
+       "de": "Nicht in Wien, sondern in Innsbruck steht das Goldene Dachl.",
+       "en": "The Golden Roof is not in Wien, but in Innsbruck.",
        "parts": [
         [
          "Nicht",
@@ -2232,15 +2232,15 @@
          "conjunction"
         ],
         [
-         "in Wiener Neustadt",
+         "in Innsbruck",
          "place"
         ],
         [
-         "liegt",
+         "steht",
          "verb"
         ],
         [
-         "er.",
+         "das Goldene Dachl.",
          "subject"
         ]
        ]
@@ -2853,12 +2853,12 @@
    "retrieval": [
     {
      "type": "type",
-     "prompt": "Leon sagt, ___ er morgen kocht. (that)",
+     "prompt": "Ben sagt, ___ er morgen kocht. (that)",
      "answers": [
       "dass"
      ],
      "hint": "B1: the word that sends the verb to the end.",
-     "explanation": "Leon sagt, dass er morgen kocht.",
+     "explanation": "Ben sagt, dass er morgen kocht.",
      "grammar": true
     },
     {
@@ -2998,7 +2998,7 @@
        "why": "New today: laut + dative, one short phrase."
       }
      ],
-     "more": "There are two kinds of conversation about news. In the first you pass the news on: you say what you read and where it comes from, so your friend can decide how much to trust it. In the second you receive news and ask back: what exactly do you mean, where did you read it? Both are very common at the kitchen table, on the phone and at work. There is no new grammar today. You use what you know, in a new situation."
+     "more": "There are two kinds of conversation about news. In the first you pass the news on: you say what you read and where it comes from, so your friend can decide how much to trust it. In the second you receive news and ask back: what exactly do you mean, where did you read it? Both are very common at the kitchen table, on the phone and at work. There is very little new grammar today. You use what you know, in a new situation."
     },
     {
      "title": "The article: Kunstsommer in Innsbruck",
@@ -3007,7 +3007,7 @@
      "examples": [
       {
        "de": "Die Kuratorin sagt: „Wir zeigen viele Leihgaben.“",
-       "en": "The curator says: 'We show many loans.'",
+       "en": "The curator says: 'We are showing many works on loan.'",
        "parts": [
         [
          "Die Kuratorin",
@@ -3059,7 +3059,7 @@
       }
      ],
      "deeper": {
-      "text": "Headlines often drop verbs and articles to be short: Besucherrekord in Innsbruck or Kunstsommer mit Skulpturen und Bildern. This is called a style of its own. In your own sentences you always add the verb: In Innsbruck gibt es einen neuen Besucherrekord. When you pass on a headline, turn it into a complete sentence.",
+      "text": "Headlines often drop verbs and articles to be short: Besucherrekord in Innsbruck or Kunstsommer mit Skulpturen und Bildern. This is a style of its own. In your own sentences you always add the verb: In Innsbruck gibt es einen neuen Besucherrekord. When you pass on a headline, turn it into a complete sentence.",
       "example": {
        "de": "In Innsbruck gibt es einen neuen Besucherrekord.",
        "en": "In Innsbruck there is a new attendance record.",
@@ -3623,7 +3623,7 @@
        ]
       }
      },
-     "more": "A good conversation about news has a rhythm. One person reports and names the source. The other asks back, checks, and sometimes mixes things up. Then the first person corrects with nicht … sondern, politely and without anger. Notice that Anna does not say 'You are wrong'. She says: Das ist nicht in Salzburg, sondern in Innsbruck. The frame you know does the work. Practise this rhythm aloud, with a friend or alone: report, ask back, correct.",
+     "more": "A good conversation about news has a rhythm. One person reports and names the source. The other asks back, checks, and sometimes mixes things up. Then the first person corrects with nicht … sondern, politely and without anger. Notice that Anna does not say 'You are wrong'. She says: Sie ist nicht in Salzburg, sondern in Innsbruck. The frame you know does the work. Practise this rhythm aloud, with a friend or alone: report, ask back, correct.",
      "steps": [
       "Anna: Hallo Mira! Ich habe heute einen Artikel gelesen. Laut der Zeitung gibt es im Juli einen Kunstsommer in Innsbruck.",
       "Mira: Wie meinst du das genau? Eine Ausstellung?",
@@ -3641,7 +3641,7 @@
      "examples": [
       {
        "de": "Das steht so nicht im Artikel.",
-       "en": "That does not say so in the article.",
+       "en": "The article does not say that.",
        "parts": [
         [
          "Das",
@@ -3817,7 +3817,8 @@
      "type": "type",
      "prompt": "Pass it on. Die Kuratorin: „Die Leihgaben sind selten.“ Begin: Die Kuratorin sagt, …",
      "answers": [
-      "Die Kuratorin sagt, dass die Leihgaben selten sind."
+      "Die Kuratorin sagt, dass die Leihgaben selten sind.",
+      "Die Kuratorin sagt, die Leihgaben sind selten."
      ],
      "hint": "A clause that sends the verb to the end.",
      "explanation": "Die Kuratorin sagt, dass die Leihgaben selten sind.",
@@ -4112,19 +4113,19 @@
      "forms": "zitiert, hat zitiert"
     },
     {
-     "de": "die Nachfrage",
-     "en": "follow-up question (also: demand)",
+     "de": "die Rückfrage",
+     "en": "follow-up question",
      "examples": [
       {
-       "de": "Haben Sie noch eine Nachfrage?",
+       "de": "Haben Sie noch eine Rückfrage?",
        "en": "Do you have another follow-up question?"
       },
       {
-       "de": "Die Nachfrage nach Karten ist groß.",
-       "en": "The demand for tickets is big."
+       "de": "Bei Rückfragen rufe ich Sie an.",
+       "en": "If I have questions, I will call you."
       }
      ],
-     "forms": "die Nachfragen"
+     "forms": "die Rückfragen"
     },
     {
      "de": "die Eröffnung",
@@ -4181,7 +4182,7 @@
     "examples": [
      "Laut der Zeitung regnet es morgen den ganzen Tag. In dem Artikel steht auch, dass es kühler wird.",
      "Wie meinst du das genau? Seit wann macht das Café zu? Hast du das selbst gelesen?",
-     "Doch, es ist offen, es hat bis acht Uhr geöffnet. – Nein, es ist leider geschlossen, heute ist Montag."
+     "Doch, es ist geschlossen, heute ist Montag. – Nein, es ist nicht geschlossen, es hat bis acht Uhr geöffnet."
     ]
    },
    "retrieval": [
@@ -4374,7 +4375,7 @@
     },
     {
      "title": "Ads on the board in Wien and online in Berlin",
-     "body": "Anna reads three notes on the board in Wien. Leon posts two ads in Berlin. Read them and look at the words in front of the nouns: gut erhaltene, günstigen, gebrauchte. None of these nouns has an article. The ads still sound natural, because the endings carry the information.",
+     "body": "Anna reads two notes on the board in Wien. Leon posts three ads in Berlin. Read them and look at the words in front of the nouns: gut erhaltene, günstigen, gebrauchte. None of these nouns has an article. The ads still sound natural, because the endings carry the information.",
      "lead": "This card only shows the scene. Read the ads and notice that every noun has an adjective in front of it but no article. The next cards explain why the endings change.",
      "examples": [
       {
@@ -4863,8 +4864,7 @@
       "Uncountable: frische Milch, trockenes Holz, kaltes Wasser",
       "Plural: neue Töpfe, gebrauchte Ölfarben",
       "Ads, headlines, menus: Gut erhaltener Schrank zu verkaufen",
-      "After numbers: zwei alte Stühle, drei neue Bilder",
-      "After viele, einige, mehrere: viele neue Bilder, einige alte Bücher"
+      "After numbers, viele, einige, mehrere: zwei alte Stühle, viele neue Bilder, einige alte Bücher"
      ]
     },
     {
@@ -5131,7 +5131,7 @@
        ]
       }
      },
-     "more": "Work like a small checklist. Step one: Biete or Suche? Step two: which noun, and is it masculine, neuter, feminine or plural? Step three: pick the adjective and give it the ending of the case. Since you offer or look for something, the noun is the object, so only masculine nouns need -en. Step four: add the price, the pick-up and the contact. Five lines, and the ad is done.",
+     "more": "Work like a small checklist. Step one: Biete or Suche? Step two: which noun, and is it masculine, neuter, feminine or plural? Step three: pick the adjective and give it the ending of the case. Since you offer or look for something, the noun is the object, so only masculine nouns need -en. Step four: add the price, the pick-up and the contact. Five small steps, and the ad is done.",
      "steps": [
       "Start: Biete … or Suche …",
       "Adjective + noun without article: gut erhaltenen Schreibtisch",
@@ -6206,7 +6206,7 @@
     },
     {
      "title": "Fixed phrases that always look like this",
-     "body": "Some groups with mit, bei, von and aus appear again and again, and they always have an adjective without an article. Learn them as small blocks: mit großer Freude, von Herzen, bei freiem Eintritt, mit freundlichen Grüßen, bei schönem Wetter, aus ganzem Herzen.",
+     "body": "Some groups with mit, bei, von and aus appear again and again, and most have an adjective without an article. Learn them as small blocks: mit großer Freude, von Herzen, bei freiem Eintritt, mit freundlichen Grüßen, bei schönem Wetter, aus ganzem Herzen.",
      "lead": "You will meet the same groups in invitations, letters and ads. This card gives you the six most useful ones, so you can use them as ready-made blocks.",
      "examples": [
       {
@@ -6365,7 +6365,7 @@
     },
     {
      "title": "Writing the ad: Herr Ali and the choir",
-     "body": "A good ad answers four questions: who, what, when and what it costs or pays. Herr Ali writes: Junge Band mit guter Stimme gesucht, jeden Freitag, Gage 100 Euro. The choir ad says: Notenkenntnisse nicht nötig. Kommen Sie unverbindlich vorbei! Nicht stands in front of the adjective.",
+     "body": "A good ad answers five questions: who, what, when, what it pays, how to come. Herr Ali writes: Junge Band mit guter Stimme gesucht, jeden Freitag, Gage 100 Euro. The choir ad says: Notenkenntnisse nicht nötig. Kommen Sie unverbindlich vorbei! Nicht stands in front of the adjective.",
      "lead": "Now you read and write a full ad. Follow Herr Ali step by step, then read the choir ad and see where nicht stands, as you learned in lesson 1.",
      "examples": [
       {
@@ -6452,7 +6452,7 @@
       }
      ],
      "deeper": {
-      "text": "A choir has different voices: Sopran and Alt are high women's voices, Tenor and Bass are men's voices. A Stimmlage is the range in which you sing comfortably. So an ad can say Sopran und Tenor gesucht, and every singer knows at once whether to apply.",
+      "text": "A choir has different voices: Sopran and Alt are women's voices (Sopran high, Alt lower), Tenor and Bass are men's voices (Tenor high, Bass low). A Stimmlage is the range in which you sing comfortably. So an ad can say Sopran und Tenor gesucht, and every singer knows at once whether to apply.",
       "example": {
        "de": "Der Tenor hat eine hohe Stimme.",
        "en": "The tenor has a high voice.",
@@ -6543,8 +6543,8 @@
        ]
       },
       {
-       "de": "Wir suchen Sänger mit tiefer Stimmlage.",
-       "en": "We need singers with a low voice range.",
+       "de": "Wir suchen Sänger mit hoher Stimmlage.",
+       "en": "We need singers with a high voice range.",
        "parts": [
         [
          "Wir",
@@ -6563,7 +6563,7 @@
          "preposition"
         ],
         [
-         "tiefer",
+         "hoher",
          "adjective"
         ],
         [
@@ -7041,12 +7041,12 @@
     "prompts": [
      "Invite friends to a concert in the garden. Say that it is free and what the weather should be like. Use bei and mit.",
      "You write a short ad for a band. Say that the band needs a good voice and tell what the fee is.",
-     "Write the closing of a letter to Herr Ali and thank him with great pleasure. Use mit großer Freude and mit freundlichen Grüßen."
+     "Write the closing of a reply to Herr Ali's invitation: say that you come with great pleasure. Use mit großer Freude and mit freundlichen Grüßen."
     ],
     "examples": [
-     "Wir laden euch zum Konzert im Garten ein, bei freiem Eintritt. Bei schönem Wetter spielen wir draußen.",
+     "Wir laden euch mit großer Freude zum Konzert im Garten ein, bei freiem Eintritt. Bei schönem Wetter spielen wir draußen.",
      "Junge Band mit guter Stimme gesucht. Wir zahlen eine Gage von 100 Euro pro Abend.",
-     "Ich danke Ihnen mit großer Freude für die Einladung. Mit freundlichen Grüßen Mira"
+     "Vielen Dank für die Einladung, ich komme mit großer Freude. Mit freundlichen Grüßen Mira"
     ]
    },
    "retrieval": [
@@ -7130,7 +7130,7 @@
     {
      "intro": true,
      "title": "Before we start: from 'Im Vordergrund sieht man …' to 'Das Bild wirkt auf mich …'",
-     "body": "Anna calls the WG on video and shows three new paintings: a watercolour of the Inn, an abstract picture and a quick sketch of the Goldenes Dachl. In A2 you learned to say what you see. Today you also say how a picture feels and what you like, with polite reasons.",
+     "body": "Anna calls the WG on video and shows three new paintings: a watercolour of the Inn, an abstract picture and a quick sketch of the Goldene Dachl. In A2 you learned to say what you see. Today you also say how a picture feels and what you like, with polite reasons.",
      "steps": [
       "You already know: Im Vordergrund sieht man … (what you see)",
       "New today: Das Bild wirkt ruhig. Mir gefällt besonders das Licht. (how it feels and what you like)",
@@ -7266,7 +7266,7 @@
     },
     {
      "title": "Anna's video call: three new paintings",
-     "body": "Anna holds her laptop up to the camera. Picture one is a watercolour (Aquarell) of the Inn, picture two is abstract, and picture three is a sketch (Skizze) of the Goldenes Dachl. Each friend says something different. Read the call and see how the three jobs are mixed.",
+     "body": "Anna holds her laptop up to the camera. Picture one is a watercolour (Aquarell) of the Inn, picture two is abstract, and picture three is a sketch (Skizze) of the Goldene Dachl. Each friend says something different. Read the call and see how the three jobs are mixed.",
      "lead": "This card is only the scene. Read the call and notice three kinds of sentences: what you see, how the picture feels and what the friends like.",
      "examples": [
       {
@@ -7382,7 +7382,7 @@
       "Anna: Hier ist mein erstes Bild. Ein Aquarell vom Inn.",
       "Ben: Im Vordergrund sieht man das Wasser, im Hintergrund die Berge.",
       "Leon: Mir gefällt besonders das Licht. Es wirkt so ruhig.",
-      "Mira: Und das dritte? Die Skizze vom Goldenen Dachl ist schön, aber das abstrakte Bild verstehe ich nicht.",
+      "Mira: Die Skizze vom Goldenen Dachl ist schön, aber das abstrakte Bild verstehe ich nicht.",
       "Anna: Das ist Geschmackssache!"
      ]
     },
@@ -7536,7 +7536,7 @@
        [
         "links, rechts, in der Mitte",
         "leuchtendes Rot",
-        "in dunklem Blau"
+        "mit dicker Farbe"
        ]
       ]
      }
@@ -7865,12 +7865,12 @@
     },
     {
      "title": "Polite criticism and reasons",
-     "body": "Say something positive first, then soften the criticism: gefällt mir weniger, weil … . Use Ich bin nicht sicher, ob … for doubt. To say what exactly you do not like, use nicht … sondern: Mir gefällt nicht das Motiv, sondern die Farbe.",
+     "body": "Say something positive first, then soften the criticism: gefällt mir weniger, weil … . Use Ich bin nicht sicher, ob … for doubt. To say exactly which part pleases you, use nicht … sondern: Mir gefällt nicht das Motiv, sondern die Farbe.",
      "lead": "Not everything you see will please you. This card shows three polite moves: a soft criticism with a reason, a doubt with ob, and a precise correction with nicht … sondern from lesson 2.",
      "examples": [
       {
        "de": "Das Motiv gefällt mir weniger, weil die Linien so hart sind.",
-       "en": "The subject pleases me less, because the lines are so hard.",
+       "en": "I like the subject less, because the lines are so hard.",
        "parts": [
         [
          "Das",
@@ -7962,7 +7962,7 @@
       },
       {
        "de": "Mir gefällt nicht das Motiv, sondern die Farbe.",
-       "en": "I do not like the subject, but the colour.",
+       "en": "It is not the subject I like, but the colour.",
        "parts": [
         [
          "Mir",
@@ -8469,7 +8469,7 @@
      "examples": [
       {
        "de": "Die Skizze vom Goldenen Dachl ist schnell gemacht.",
-       "en": "The sketch of the Goldenes Dachl is made quickly."
+       "en": "The sketch of the Goldene Dachl is made quickly."
       },
       {
        "de": "Mira macht eine Skizze für das Bild.",
@@ -8834,7 +8834,7 @@
     },
     {
      "title": "The Kursprogramm: Mira and Leon read the summer courses",
-     "body": "It is July. Mira has handed in her Bachelor and wants something creative. Leon finds the summer Kursprogramm of a Berlin Kunstschule. Almost every course title has an adjective before the noun, and it has different endings: Großer, Kreatives, mutige. Read the boxes first and only notice the endings.",
+     "body": "It is June. Mira works at Datenhafen and wants something creative for the summer. Leon finds the summer Kursprogramm of a Berlin Kunstschule. Almost every course title has an adjective before the noun, and it has different endings: Großer, Kreatives, mutige. Read the boxes first and only notice the endings.",
      "lead": "Today's grammar starts with a real page. Read the five course boxes once for the content and look only at the endings of the adjectives. The next cards explain why they differ.",
      "examples": [
       {
@@ -9536,7 +9536,7 @@
     },
     {
      "title": "Mira and Leon choose their courses",
-     "body": "Mira and Leon talk about the programme. Listen for all three types: der neue Kurs after an article that shows the signal, ein kreativer Kurs after ein, and netten Leuten with no article. Read the dialogue twice. The second time, underline every adjective and name who shows the signal.",
+     "body": "Mira and Leon talk about the programme. Listen for the endings: das neue Kursprogramm (the article shows the signal), einen großen Zeichenkurs (einen shows it), netten Leuten (no article). Read the dialogue twice. The second time, underline every adjective and name who shows the signal.",
      "lead": "Now all three types appear in one conversation. Read it once for the story. Then read it again and ask for each adjective: who shows the signal here, the article or the adjective?",
      "examples": [
       {
@@ -9807,7 +9807,7 @@
     },
     {
      "type": "type",
-     "prompt": "Leon wohnt in einer ___ Wohnung. (klein)",
+     "prompt": "Frau Weber wohnt in einer ___ Wohnung. (klein)",
      "answers": [
       "kleinen"
      ],
@@ -10407,7 +10407,7 @@
       "text": "Notice the verbs. With mit you say what a person has: eine Frau mit lockigen Haaren. With tragen you say what a person wears: Er trägt einen gestreiften Pullover. Both give a detail, but a mit-phrase belongs to the noun and a verb needs a full sentence. You will use both ways in this lesson.",
       "example": {
        "de": "Sie trägt eine rote Brille.",
-       "en": "She wears a red pair of glasses.",
+       "en": "She wears red glasses.",
        "parts": [
         [
          "Sie",
@@ -10877,7 +10877,7 @@
       },
       {
        "de": "Die Frau, die eine rote Brille trägt, ist die Kursleiterin.",
-       "en": "The woman who wears a red pair of glasses is the course leader.",
+       "en": "The woman who wears red glasses is the course leader.",
        "parts": [
         [
          "Die",
@@ -13966,7 +13966,7 @@
     {
      "title": "Füllwörter and time-buying phrases",
      "body": "Native speakers also buy time. Short Füllwörter like also, na ja and sagen wir mal give your head one second. They are normal, but too many in a row sound unsure. One per sentence is natural. Moment, wie sagt man …? is the honest version.",
-     "lead": "The second strategy is not a word but a pause. This card shows five phrases that keep you in the conversation while you search. Notice what each one does, not only what it means.",
+     "lead": "The second strategy is not a word but a pause. This card shows four phrases that keep you in the conversation while you search. Notice what each one does, not only what it means.",
      "examples": [
       {
        "de": "Also, ich würde sagen, die Probe war gut.",
@@ -14248,11 +14248,11 @@
     },
     {
      "title": "Mira's first scene",
-     "body": "In the first evening Mira plays a vet in a scene. She does not know the word Tierärztin, so she improvises. Listen how she uses the tools of this lesson: a Füllwort, so etwas wie, and Ja, und … from her Mitspieler.",
+     "body": "On the first evening Mira plays a vet in a scene. She does not know the word Tierärztin, so she improvises. Listen how she uses the tools of this lesson: a Füllwort, so etwas wie, and Ja, und … from her Mitspieler.",
      "lead": "This dialogue is the whole lesson in one scene. Read it and underline every tool: a time-buying phrase, a paraphrase, and the rule Ja, und …. Then see what happens when the plan fails.",
      "examples": [
       {
-       "de": "Ich bin so etwas wie ein Arzt für Tiere.",
+       "de": "Ich bin so etwas wie eine Ärztin für Tiere.",
        "en": "I am something like a doctor for animals.",
        "parts": [
         [
@@ -14268,7 +14268,7 @@
          "other"
         ],
         [
-         "ein Arzt",
+         "eine Ärztin",
          "noun"
         ],
         [
@@ -14399,7 +14399,7 @@
      "steps": [
       "Kursleiterin: Mira, du bist in einer Praxis. Dein Mitspieler kommt mit einer Katze herein.",
       "Mitspieler: Guten Tag! Was machen Sie beruflich?",
-      "Mira: Ich bin … Moment … wie sagt man das? Ich bin so etwas wie ein Arzt für Tiere.",
+      "Mira: Ich bin … Moment … wie sagt man das? Ich bin so etwas wie eine Ärztin für Tiere.",
       "Mitspieler: Ach, Tierärztin! Dann können Sie bestimmt meiner Katze helfen.",
       "Mira: Ja, und ich habe heute schon drei Katzen behandelt!",
       "Mitspieler: Ja, und dann war die vierte Katze ein Hund!",
@@ -14456,7 +14456,7 @@
     },
     {
      "type": "build",
-     "prompt": "That is something like an umbrella, only for the sun.",
+     "prompt": "Put in order: That is something like an umbrella, only for the sun.",
      "tokens": [
       "Schirm,",
       "ist",
@@ -14576,15 +14576,15 @@
     },
     {
      "type": "build",
-     "prompt": "She was, let us say, not enthusiastic.",
+     "prompt": "Put in order: She was, let us say, not enthusiastic.",
      "tokens": [
-      "Sie",
-      "war,",
-      "sagen",
+      "begeistert.",
       "wir",
+      "Sie",
       "mal,",
       "nicht",
-      "begeistert."
+      "war,",
+      "sagen"
      ],
      "answer": [
       "Sie",
@@ -14737,7 +14737,7 @@
       },
       {
        "de": "Der Zuruf „Bahnhof!“ war laut.",
-       "en": "The call „Bahnhof!“ was loud."
+       "en": "The call 'Bahnhof!' was loud."
       }
      ],
      "forms": "die Zurufe"
@@ -15344,7 +15344,7 @@
     },
     {
      "title": "Singing in Germany, Austria and Switzerland",
-     "body": "Singing is part of life in the D-A-CH countries. „Stille Nacht, heilige Nacht“ was first sung in 1818 in Oberndorf bei Salzburg. In the Alps people jodeln. Many songs are in Mundart, the local dialect, for example Schweizerdeutsch. Herr Ali tells about Switzerland.",
+     "body": "Singing is part of life in the D-A-CH countries. „Stille Nacht, heilige Nacht“ was first sung in 1818 in Oberndorf bei Salzburg. In the Alps people jodeln. Many songs are in Mundart, the local dialect, for example Schweizerdeutsch. Herr Ali comes from Switzerland, so Schweizerdeutsch is his Mundart.",
      "lead": "This card is about three places where singing lives: a village church, the mountains and the dialect of a region. It gives you a small piece of culture you can talk about with Germans.",
      "examples": [
       {
@@ -15833,7 +15833,7 @@
     },
     {
      "title": "Leon and Herr Ali compare songs",
-     "body": "At „Zum Löwen“ Leon asks Herr Ali about singing in Switzerland, and Leon tells about Italy. They talk about kinds of songs, not about words. Listen how both use short sentences with adjectives, and how Herr Ali corrects one small thing with nicht … sondern.",
+     "body": "At „Zum Löwen“ Leon asks Herr Ali about singing in Switzerland, and Leon tells about Italy. They talk about kinds of songs, not about words. Listen how both use short sentences with adjectives, and how Herr Ali corrects one small thing with kein … sondern.",
      "lead": "Last card: a conversation between two people from two countries. Read it as a model for your own talk about songs in your home. The kinds of songs are named, but no line of any song is quoted.",
      "examples": [
       {
@@ -16041,7 +16041,7 @@
     },
     {
      "type": "build",
-     "prompt": "Singing makes me happy.",
+     "prompt": "Put in order: Singing makes me happy.",
      "tokens": [
       "macht",
       "Singen",
@@ -16182,13 +16182,13 @@
     },
     {
      "type": "build",
-     "prompt": "The song is handed down by word of mouth.",
+     "prompt": "Put in order: The song is handed down by word of mouth.",
      "tokens": [
-      "Das",
+      "überliefert.",
       "Lied",
-      "ist",
+      "Das",
       "mündlich",
-      "überliefert."
+      "ist"
      ],
      "answer": [
       "Das",
@@ -16777,7 +16777,7 @@
       "19.45 Uhr: Improtheater auf Zuruf – Mira und ihre Gruppe",
       "20.30 Uhr: Kurze Lesung – ein Gast liest eine Geschichte",
       "Den ganzen Abend: Neue Bilder aus Wien – Anna zeigt ihre Arbeiten",
-      "Den ganzen Abend: Frische Pasta und Hausgemachter Kuchen – Leon kocht"
+      "Den ganzen Abend: Frische Pasta und hausgemachter Kuchen – Leon kocht"
      ]
     },
     {
@@ -16956,7 +16956,7 @@
     {
      "title": "Review: one rule for every adjective ending",
      "body": "Every noun phrase shows gender, case and number once. After der, die, das the article shows it, so the adjective takes -e or -en. After ein, kein, mein and with no article the signal is missing, so the adjective shows it: -er, -es, -em, -e. In the dative plural the ending is always -en.",
-     "lead": "Last time you saw three tables. Now they are one question: who shows the signal? The table shows the same noun in all three columns, so you can see how the adjective changes.",
+     "lead": "Last time you saw three tables. Now they are one question: who shows the signal? Each row of the table shows the same noun in all three columns, so you can see how the adjective changes.",
      "examples": [
       {
        "de": "Der kleine Chor singt gut.",
@@ -17335,7 +17335,7 @@
       },
       {
        "de": "Mir hat nicht die Pasta am besten gefallen, sondern der Kuchen.",
-       "en": "I did not like the pasta best but the cake.",
+       "en": "It was not the pasta I liked best, but the cake.",
        "parts": [
         [
          "Mir",
@@ -17631,14 +17631,14 @@
     },
     {
      "type": "build",
-     "prompt": "Mira does not play today but tomorrow.",
+     "prompt": "Put in order: Mira does not play today but tomorrow.",
      "tokens": [
-      "Mira",
-      "spielt",
+      "morgen.",
       "nicht",
-      "heute,",
+      "Mira",
       "sondern",
-      "morgen."
+      "spielt",
+      "heute,"
      ],
      "answer": [
       "Mira",
@@ -17760,15 +17760,15 @@
     },
     {
      "type": "build",
-     "prompt": "The audience does not call for an encore.",
+     "prompt": "Put in order: The audience does not call for an encore.",
      "tokens": [
-      "Das",
-      "Publikum",
-      "ruft",
-      "nicht",
       "nach",
+      "Publikum",
+      "Zugabe.",
+      "nicht",
+      "Das",
       "einer",
-      "Zugabe."
+      "ruft"
      ],
      "answer": [
       "Das",
@@ -18085,7 +18085,7 @@
    "day": 1,
    "reading": {
     "title": "Ein Wochenende in Innsbruck",
-    "text": "Ein Wochenende in Innsbruck\n\nLetzten Freitag ist Ben aus Madrid nach Wien gekommen. Am Samstagmorgen sind wir zusammen nach Innsbruck gefahren. Wir haben nicht das Auto genommen, sondern den Zug, denn das ist günstiger. Die Fahrt hat gut vier Stunden gedauert.\n\nGleich nach der Ankunft sind wir in die Altstadt gegangen. Das Goldene Dachl hatte ich noch nicht gesehen, und Ben kannte Innsbruck gar nicht. Er hat gedacht, dass das Dach aus Gold ist. Das stimmt nicht: Es ist nicht aus Gold, sondern aus vergoldetem Kupfer. Es hat mehr als 2600 kleine Teile, und Kaiser Maximilian hat es um 1500 bauen lassen.\n\nAm Nachmittag waren wir in der Hofkirche. Dort stehen 28 überlebensgroße Bronzefiguren, die man „Schwarze Mander“ nennt. Ben hat gefragt: „Liegt der Kaiser hier?“ Genau genommen liegt er nicht in Innsbruck, sondern in Wiener Neustadt. In der Hofkirche steht nur ein großes Grabmal für ihn, das ist eine Erinnerung an ihn.\n\nAm Sonntag haben wir die Sprungschanze am Bergisel gesehen. Sie ist nicht alt, sondern von 2002, und die Architektin Zaha Hadid hat sie entworfen. Von oben war die Aussicht auf die Stadt und die Berge fantastisch. Das Wetter war nicht schlecht, aber ein bisschen kalt.\n\nSchloss Ambras haben wir leider nicht mehr geschafft. Dort hat im 16. Jahrhundert ein Erzherzog Kunst und seltene Dinge gesammelt. Das machen wir beim nächsten Mal. Am Sonntagabend sind wir wieder nach Wien gefahren, müde, aber glücklich.",
+    "text": "Ein Wochenende in Innsbruck\n\nLetzten Freitag ist Ben aus Berlin nach Wien gekommen. Am Samstagmorgen sind wir zusammen nach Innsbruck gefahren. Wir haben nicht das Auto genommen, sondern den Zug, denn das ist günstiger. Die Fahrt hat fast fünf Stunden gedauert.\n\nGleich nach der Ankunft sind wir in die Altstadt gegangen. Das Goldene Dachl hatte ich noch nicht gesehen, und Ben kannte Innsbruck gar nicht. Er hat gedacht, dass das Dach aus Gold ist. Das stimmt nicht: Es ist nicht aus Gold, sondern aus vergoldetem Kupfer. Es hat mehr als 2600 kleine Teile, und Kaiser Maximilian hat es um 1500 bauen lassen.\n\nAm Nachmittag waren wir in der Hofkirche. Dort stehen 28 überlebensgroße Bronzefiguren, die man „Schwarze Mander“ nennt. Ben hat gefragt: „Liegt der Kaiser hier?“ Genau genommen liegt er nicht in Innsbruck, sondern in Wiener Neustadt. In der Hofkirche steht nur ein großes Grabmal für ihn, das ist eine Erinnerung an ihn.\n\nAm Sonntag haben wir die Sprungschanze am Bergisel gesehen. Sie ist nicht alt, sondern von 2002, und die Architektin Zaha Hadid hat sie entworfen. Von oben war die Aussicht auf die Stadt und die Berge fantastisch. Das Wetter war nicht schlecht, aber ein bisschen kalt.\n\nSchloss Ambras haben wir leider nicht mehr geschafft. Dort hat im 16. Jahrhundert ein Erzherzog Kunst und seltene Dinge gesammelt. Das machen wir beim nächsten Mal. Am Sonntagabend sind wir wieder nach Wien gefahren, müde, aber glücklich.",
     "glossary": [
      {
       "de": "die Fahrt",
@@ -18132,11 +18132,11 @@
       "options": [
        "about two hours",
        "a whole day",
-       "a good four hours"
+       "almost five hours"
       ],
       "answer": 2,
       "hint": "Die Fahrt hat …",
-      "explanation": "Die Fahrt hat gut vier Stunden gedauert.",
+      "explanation": "Die Fahrt hat fast fünf Stunden gedauert.",
       "grammar": false
      },
      {
@@ -18226,7 +18226,7 @@
        "the Hofkirche"
       ],
       "answer": 1,
-      "hint": "Das haben wir leider nicht mehr geschafft.",
+      "hint": "… haben wir leider nicht mehr geschafft.",
       "explanation": "Schloss Ambras haben wir nicht mehr geschafft.",
       "grammar": false
      },
@@ -18558,7 +18558,7 @@
    "day": 2,
    "reading": {
     "title": "Gesucht, gefunden",
-    "text": "Gesucht, gefunden\n\nDie Kleinanzeigen der Woche aus Berlin, Wien und Hamburg\n\nAuf dem Brett im Café, in der Zeitung und im Internet: Kleinanzeigen sind kurz, aber sie sagen viel. Hier sind acht Anzeigen aus drei Städten.\n\n1. Berlin: Gut erhaltenes Fahrrad zu verkaufen, kaum benutzt, 80 Euro VB. Nur Abholung. Nichtraucherhaushalt. Kontakt: Nachricht an Leon.\n\n2. Wien: Suche gut erhaltene Staffelei für meinen Malkurs. Gern gebraucht, aber günstig. Kontakt: Nachricht an Anna.\n\n3. Hamburg: Nachbarschaftschor sucht Stimmen! Sopran und Tenor besonders gesucht. Notenkenntnisse nicht nötig, vorsingen muss niemand. Kommen Sie unverbindlich vorbei, jeden Dienstag um 19 Uhr.\n\n4. Berlin: Junge Band sucht Bühne für Live-Musik. Wir spielen auch bei freiem Eintritt und mit kleiner Gage. Wir kommen gern in Kneipen und Restaurants.\n\n5. Wien: Alte Bilderrahmen aus Holz zu verschenken. Nur Abholung, bitte vormittags.\n\n6. Berlin: Zeichenkurs für Anfänger, jeden Mittwoch, mit netten Leuten und guter Musik. Kleine Gruppe, nur acht Plätze. Bleistifte und Papier bringen wir mit.\n\n7. Berlin: Neue Töpfe, nie benutzt, 25 Euro Festpreis. Nur Abholung.\n\n8. Hamburg: Gebrauchte Gitarre, kaum benutzt, mit weichem Koffer, 60 Euro VB. Nur Abholung.\n\nTipp: Bei VB dürfen Sie weniger anbieten, bei Festpreis nicht. Schreiben Sie immer höflich und fragen Sie zuerst, ob die Sache noch zu haben ist.",
+    "text": "Gesucht, gefunden\n\nDie Kleinanzeigen der Woche aus Berlin, Wien und Hamburg\n\nAuf dem Brett im Café, in der Zeitung und im Internet: Kleinanzeigen sind kurz, aber sie sagen viel. Hier sind acht Anzeigen aus drei Städten.\n\n1. Berlin: Gut erhaltenes Fahrrad zu verkaufen, kaum benutzt, 80 Euro VB. Nur Abholung. Nichtraucherhaushalt. Kontakt: Nachricht an Leon.\n\n2. Wien: Suche gut erhaltene Staffelei für meinen Malkurs. Gern gebraucht, aber günstig. Kontakt: Nachricht an Anna.\n\n3. Berlin: Nachbarschaftschor sucht Stimmen! Sopran und Tenor besonders gesucht. Notenkenntnisse nicht nötig, vorsingen muss niemand. Kommen Sie unverbindlich vorbei, jeden Dienstag um 19 Uhr.\n\n4. Berlin: Junge Band sucht Bühne für Live-Musik. Wir spielen auch bei freiem Eintritt und mit kleiner Gage. Wir kommen gern in Kneipen und Restaurants.\n\n5. Wien: Alte Bilderrahmen aus Holz zu verschenken. Nur Abholung, bitte vormittags.\n\n6. Berlin: Zeichenkurs für Anfänger, jeden Mittwoch, mit netten Leuten und guter Musik. Kleine Gruppe, nur acht Plätze. Bleistifte und Papier bringen wir mit.\n\n7. Berlin: Neue Töpfe, nie benutzt, 25 Euro Festpreis. Nur Abholung.\n\n8. Hamburg: Gebrauchte Gitarre, kaum benutzt, mit weichem Koffer, 60 Euro VB. Nur Abholung.\n\nTipp: Bei VB dürfen Sie weniger anbieten, bei Festpreis nicht. Schreiben Sie immer höflich und fragen Sie zuerst, ob die Sache noch zu haben ist.",
     "glossary": [
      {
       "de": "die Kleinanzeige",
@@ -18587,7 +18587,7 @@
       "prompt": "Mira wants to learn drawing with other beginners. Which ad is for her?",
       "options": [
        "the Zeichenkurs in Berlin",
-       "the Nachbarschaftschor in Hamburg",
+       "the Nachbarschaftschor in Berlin",
        "the young band in Berlin"
       ],
       "answer": 0,
@@ -18716,7 +18716,7 @@
    },
    "listening": {
     "title": "Das Fahrrad ist noch da",
-    "script": "Käufer: Guten Tag, ich rufe wegen Ihrer Anzeige an. Ist das Fahrrad noch zu haben?\nLeon: Ja, das Fahrrad ist noch da. Es ist gut erhalten und kaum benutzt.\nKäufer: Wie alt ist es denn?\nLeon: Zwei Jahre. Ich bin nicht oft damit gefahren.\nKäufer: Und der Preis? In der Anzeige steht 80 Euro VB.\nLeon: Genau, es ist kein Festpreis. 60 Euro ist mir aber zu wenig. Sagen wir 70?\nKäufer: Das ist in Ordnung. Können Sie das Fahrrad zu mir bringen?\nLeon: Nein, ich bringe es nicht. Es gibt nur Abholung, bei mir in Neukölln.\nKäufer: Gut, ich komme morgen Abend. Ist die Wohnung ein Raucherhaushalt?\nLeon: Nein, nicht ein Raucherhaushalt, sondern ein Nichtraucherhaushalt. Das steht auch in der Anzeige.\nKäufer: Ach ja, stimmt. Wie komme ich am besten zu Ihnen?\nLeon: Am besten mit der U-Bahn. Ich schicke Ihnen die Adresse.\nKäufer: Danke, dann bis morgen!",
+    "script": "Käufer: Guten Tag, ich rufe wegen Ihrer Anzeige an. Ist das Fahrrad noch zu haben?\nLeon: Ja, das Fahrrad ist noch da. Es ist gut erhalten und kaum benutzt.\nKäufer: Wie alt ist es denn?\nLeon: Zwei Jahre. Ich bin nicht oft damit gefahren.\nKäufer: Und der Preis? In der Anzeige steht 80 Euro VB.\nLeon: Genau, es ist kein Festpreis. 60 Euro ist mir aber zu wenig. Sagen wir 70?\nKäufer: Das ist in Ordnung. Können Sie das Fahrrad zu mir bringen?\nLeon: Nein, ich bringe es nicht. Es gibt nur Abholung, bei mir in Neukölln.\nKäufer: Gut, ich komme morgen Abend. Ist die Wohnung ein Raucherhaushalt?\nLeon: Nein, kein Raucherhaushalt, sondern ein Nichtraucherhaushalt. Das steht auch in der Anzeige.\nKäufer: Ach ja, stimmt. Wie komme ich am besten zu Ihnen?\nLeon: Am besten mit der U-Bahn. Ich schicke Ihnen die Adresse.\nKäufer: Danke, dann bis morgen!",
     "glossary": [
      {
       "de": "der Käufer",
@@ -18836,8 +18836,8 @@
        "It is not a smoking household, but a non-smoking one."
       ],
       "answer": 2,
-      "hint": "Listen for nicht … sondern.",
-      "explanation": "Nicht ein Raucherhaushalt, sondern ein Nichtraucherhaushalt.",
+      "hint": "Listen for the correction with sondern.",
+      "explanation": "Kein Raucherhaushalt, sondern ein Nichtraucherhaushalt.",
       "grammar": true
      },
      {
@@ -19026,7 +19026,7 @@
     ],
     "examples": [
      "Im Vordergrund sieht man ein Haus, im Hintergrund Berge. Das Bild wirkt ruhig, und mir gefällt besonders das Licht.",
-     "Ich verkaufe gut erhaltenes Fahrrad, kaum benutzt. Es kostet 80 Euro, VB. Nur Abholung, bitte.",
+     "Ich verkaufe ein gut erhaltenes Fahrrad, kaum benutzt. Es kostet 80 Euro, VB. Nur Abholung, bitte.",
      "Die Farben gefallen mir sehr, aber das Motiv gefällt mir weniger, weil es so dunkel wirkt."
     ]
    }
@@ -19499,7 +19499,7 @@
    "day": 4,
    "reading": {
     "title": "Kunstabend bei Herrn Ali: Mutige Bühne, frische Pasta",
-    "text": "Kunstabend bei Herrn Ali: Mutige Bühne, frische Pasta\n\nAm Samstagabend war im „Zum Löwen“ kein Platz mehr frei. Herr Ali hatte zu einem Kunstabend mit offener Bühne eingeladen, und fast achtzig Gäste kamen. Im Programmheft stand eine bunte Mischung: alte Volkslieder, Improtheater, neue Bilder und hausgemachter Kuchen.\n\nDen Anfang machte der Nachbarschaftschor von „Viertel hilft“. Die Chorleiterin stimmte das erste Lied an, und bald sang der ganze Saal mit. Auch Frau Weber stand im Chor. „Ich singe nicht besonders gut, aber sehr gern“, sagte sie nach dem Auftritt. Als Zugabe sang der Chor einen Kanon, und das Publikum klatschte im Takt.\n\nDanach spielte Mira mit ihrer Improgruppe. Die Gäste riefen drei Vorgaben: Brücke, Geige und Eifersucht. Aus dem Stegreif erzählten die Spieler eine Geschichte von einer Geige, die jede Nacht allein über die Brücke wanderte. Als einem Spieler ein Wort fehlte, umschrieb er es einfach, und seine Mitspielerin half ihm mit dem richtigen Wort weiter. Im Saal lachten alle.\n\nAnna kam extra aus Wien und zeigte neue Bilder aus ihrem Atelier. „Mir hat besonders das große blaue Bild gefallen“, sagte ein Gast. Anna plant jetzt eine Vernissage in Wien, nicht in einer Galerie, sondern in ihrem Atelier.\n\nLeon kochte den ganzen Abend. Frische Pasta und hausgemachter Kuchen waren schnell weg. Herr Ali war zufrieden: „Die Generalprobe war nicht gut, aber der Abend war großartig. Nächstes Jahr machen wir wieder einen Kunstabend!“",
+    "text": "Kunstabend bei Herrn Ali: Mutige Bühne, frische Pasta\n\nAm Samstagabend war im „Zum Löwen“ kein Platz mehr frei. Herr Ali hatte zu einem Kunstabend mit offener Bühne eingeladen, und fast achtzig Gäste kamen. Im Programmheft stand eine bunte Mischung: alte Volkslieder, Improtheater, neue Bilder und hausgemachter Kuchen.\n\nDen Anfang machte der Nachbarschaftschor von „Viertel hilft“. Die Chorleiterin stimmte das erste Lied an, und bald sang der ganze Saal mit. Auch Frau Weber stand im Chor. „Ich singe nicht besonders gut, aber sehr gern“, sagte sie nach dem Auftritt. Als Zugabe sang der Chor einen Kanon, und das Publikum klatschte im Takt.\n\nDanach spielte Mira mit ihrer Improgruppe. Die Gäste riefen drei Vorgaben: Brücke, Geige und Eifersucht. Aus dem Stegreif erzählten die Spieler eine Geschichte von einer Geige, die jede Nacht allein über die Brücke wanderte. Als einer Spielerin ein Wort fehlte, umschrieb sie es einfach, und ihr Mitspieler half ihr mit dem richtigen Wort weiter. Im Saal lachten alle.\n\nAnna kam extra aus Wien und zeigte neue Bilder aus ihrem Atelier. „Mir hat besonders das große blaue Bild gefallen“, sagte ein Gast. Anna plant jetzt eine Vernissage in Wien, nicht in einer Galerie, sondern in ihrem Atelier.\n\nLeon kochte den ganzen Abend. Frische Pasta und hausgemachter Kuchen waren schnell weg. Herr Ali war zufrieden: „Die Generalprobe war nicht gut, aber der Abend war großartig. Nächstes Jahr machen wir wieder einen Kunstabend!“",
     "glossary": [
      {
       "de": "die offene Bühne",
@@ -19625,9 +19625,9 @@
       "type": "choice",
       "prompt": "What did a player do when a word was missing?",
       "options": [
-       "He stopped the scene.",
-       "He described the word with other words.",
-       "He left the stage."
+       "She stopped the scene.",
+       "She described the word with other words.",
+       "She left the stage."
       ],
       "answer": 1,
       "hint": "Paragraph three.",
@@ -19903,15 +19903,15 @@
      },
      {
       "type": "build",
-      "prompt": "That did not please me so much.",
+      "prompt": "Put in order: That did not please me so much.",
       "tokens": [
-       "Das",
-       "hat",
-       "mir",
-       "nicht",
-       "so",
        "gut",
-       "gefallen."
+       "Das",
+       "nicht",
+       "mir",
+       "gefallen.",
+       "hat",
+       "so"
       ],
       "answer": [
        "Das",
