@@ -13,7 +13,7 @@ Status key: ☐ to do · ☑ done
 
 ## Grammar reference
 8. ☑ **Core grammar tables** (der/die/das in every case, pronouns, verb endings…): 47 tables, A1–B1, colour-coded by gender.
-9. ☐ (78 of 80 tables have videos; a2-adj-none and a2-was-fuer still have none) **A video on every table**: at least one Anja or Easy German video per table, **embedded** (watch it inside the card), not just a link. Fill the 4 missing ones (stem-changing verbs, adjectives with no article, deshalb/trotzdem, Plusquamperfekt).
+9. ☑ (all 80 tables have videos, 2026-11-29) **A video on every table**: at least one Anja or Easy German video per table, **embedded** (watch it inside the card), not just a link. Fill the 4 missing ones (stem-changing verbs, adjectives with no article, deshalb/trotzdem, Plusquamperfekt).
 10. ☑ **Videos everywhere grammar is taught**: every lesson grammar card has its video embedded too (in place already; check that every lesson has one).
 
 ## Design and navigation (redesign with `eli5` + `awwwards` + `impeccable`)
@@ -38,7 +38,7 @@ Status key: ☐ to do · ☑ done
 23. ☑ **Whole website in one week** (KEPT by you 2026-11-19, final) (your goal, replaces "one chapter per week"): all 36 chapters + checks by about 2026-11-25. You learn alongside.
 24. ☐ **Weekly real speaking** (tandem or tutor) from week 6.
 25. ☑ **Real voices for listening** (Nicos Weg, Easy German); text-to-speech only for slow drills.
-26. ☐ **Stop rule:** after ch01 + ch02 work, app changes only if something blocks learning.
+26. ☑ (in force: build finished 2026-11-29) **Stop rule:** after ch01 + ch02 work, app changes only if something blocks learning.
 27. ☑ **Redo any lesson** whenever you want: a "Redo lesson" button on finished lessons and in the Chapters page. Your first score and progress are kept; the redo is practice.
 
 28. ☑ **Colour-coded sentences everywhere** (16 roles now, A1). For A2/B1 add roles for the later grammar when those chapters are written: passive (werden + participle), subordinate-clause verb at the end, relative pronoun, reflexive pronoun, genitive, Konjunktiv II, zu + infinitive, modal + infinitive.
