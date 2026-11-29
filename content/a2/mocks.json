@@ -1,0 +1,1460 @@
+[
+ {
+  "id": "a2-mock-1",
+  "level": "a2",
+  "title": "A2-Probeprüfung 1: Alltag in der Berliner WG",
+  "sections": [
+   {
+    "skill": "listening",
+    "instructions": "Part 1. You will hear four short conversations. Choose the right answer. You can play the audio as often as you like in practice.",
+    "text": "Erster Dialog.\nMira: Hallo Leon, wo bist du denn? Wir warten schon seit zwanzig Minuten.\nLeon: Entschuldige, ich bin noch am Bahnhof. Die S-Bahn fährt heute nicht, deshalb nehme ich ein Taxi. Ich bin in zehn Minuten da.\nMira: Okay, wir bestellen schon mal die Getränke.\nZweiter Dialog.\nAnna: Ben, wohin stellen wir das neue Regal?\nBen: Ich finde, es steht am besten neben dem Fenster.\nAnna: Aber da steht schon der Schreibtisch. Wir stellen das Regal lieber an die Wand neben der Tür.\nBen: Gut, du hast recht. Dann hängen wir das Bild über das Regal.\nDritter Dialog.\nHerr Ali: Restaurant „Zum Löwen“, guten Tag.\nMira: Guten Tag, Herr Ali, hier ist Mira. Ich möchte gern am Samstag zum Probearbeiten kommen. Passt Ihnen das?\nHerr Ali: Am Samstag haben wir viele Gäste. Könnten Sie schon um fünf Uhr kommen?\nMira: Um fünf kann ich leider nicht, ich habe bis halb sechs Vorlesung. Geht auch sechs Uhr?\nHerr Ali: Ja, das geht. Bringen Sie bitte schwarze Schuhe mit.\nVierter Dialog.\nFrau Weber: Mein Rücken tut seit Tagen weh. Was kann ich machen?\nArzt: Sie sollten mehr Sport machen und nicht so lange am Computer sitzen. Ich gebe Ihnen ein paar Übungen.",
+    "questions": [
+     {
+      "type": "choice",
+      "prompt": "Dialog 1: Why does Leon take a taxi?",
+      "options": [
+       "The S-Bahn does not run today.",
+       "He is too tired to walk.",
+       "He has lost his ticket."
+      ],
+      "answer": 0,
+      "hint": "Listen for deshalb.",
+      "explanation": "Die S-Bahn fährt heute nicht, deshalb nimmt Leon ein Taxi."
+     },
+     {
+      "type": "choice",
+      "prompt": "Dialog 1: In how many minutes will Leon arrive?",
+      "options": [
+       "in twenty minutes",
+       "in ten minutes",
+       "in half an hour"
+      ],
+      "answer": 1,
+      "hint": "Listen to the end of Leon's last sentence.",
+      "explanation": "Leon sagt: Ich bin in zehn Minuten da. Zwanzig Minuten warten die anderen schon."
+     },
+     {
+      "type": "choice",
+      "prompt": "Dialog 2: Where do Anna and Ben put the shelf in the end?",
+      "options": [
+       "next to the window",
+       "behind the sofa",
+       "next to the door"
+      ],
+      "answer": 2,
+      "hint": "They change their mind once.",
+      "explanation": "Sie stellen das Regal an die Wand neben der Tür, weil am Fenster schon der Schreibtisch steht."
+     },
+     {
+      "type": "choice",
+      "prompt": "Dialog 3: When will Mira start on Saturday?",
+      "options": [
+       "at six o'clock",
+       "at five o'clock",
+       "at half past five"
+      ],
+      "answer": 0,
+      "hint": "Listen for what Mira can and cannot do.",
+      "explanation": "Um fünf kann Mira nicht, deshalb kommt sie um sechs Uhr."
+     },
+     {
+      "type": "choice",
+      "prompt": "Dialog 3: What should Mira bring?",
+      "options": [
+       "her own apron",
+       "black shoes",
+       "a bottle of water"
+      ],
+      "answer": 1,
+      "hint": "Listen to Herr Ali's last sentence.",
+      "explanation": "Herr Ali sagt: Bringen Sie bitte schwarze Schuhe mit."
+     },
+     {
+      "type": "choice",
+      "prompt": "Dialog 4: What does the doctor advise Frau Weber to do?",
+      "options": [
+       "stay in bed",
+       "take a long holiday",
+       "do more sport"
+      ],
+      "answer": 2,
+      "hint": "Listen for sollten.",
+      "explanation": "Der Arzt sagt: Sie sollten mehr Sport machen."
+     }
+    ]
+   },
+   {
+    "skill": "listening",
+    "instructions": "Part 2. You will hear four announcements. Say whether each sentence is right (Richtig) or wrong (Falsch).",
+    "text": "Erste Ansage.\nAchtung, eine Durchsage für die Fahrgäste nach München. Der ICE 593 fährt heute nicht von Gleis acht, sondern von Gleis zwölf ab. Er fährt zwanzig Minuten später. Wir bitten um Entschuldigung.\nZweite Ansage.\nLiebe Gäste, heute kosten im dritten Stock alle Lampen und Teppiche nur halb so viel. Wenn Sie ein Sofa kaufen, liefern wir es kostenlos nach Hause. Das Restaurant im Erdgeschoss ist bis zwanzig Uhr geöffnet.\nDritte Ansage.\nDas Wetter am Wochenende. Am Samstag ist es kalt, und es regnet. Am Sonntag wird es besser. Die Sonne scheint, und es wird bis zu achtzehn Grad warm.\nVierte Ansage.\nUnd jetzt eine Nachricht für alle Musikfreunde. Die Band Nordlicht spielt am Freitag im Park. Das Konzert beginnt um neunzehn Uhr und kostet nichts. Wenn es regnet, findet das Konzert in der Stadthalle statt.",
+    "questions": [
+     {
+      "type": "choice",
+      "prompt": "The train to München leaves from platform eight.",
+      "options": [
+       "Richtig",
+       "Falsch"
+      ],
+      "answer": 1,
+      "hint": "Listen for the platform number after sondern.",
+      "explanation": "Der Zug fährt nicht von Gleis acht, sondern von Gleis zwölf ab."
+     },
+     {
+      "type": "choice",
+      "prompt": "Lamps are cheaper than usual today.",
+      "options": [
+       "Richtig",
+       "Falsch"
+      ],
+      "answer": 0,
+      "hint": "Listen to the third floor.",
+      "explanation": "Im dritten Stock kosten alle Lampen und Teppiche nur halb so viel."
+     },
+     {
+      "type": "choice",
+      "prompt": "The furniture store delivers a sofa only for money.",
+      "options": [
+       "Richtig",
+       "Falsch"
+      ],
+      "answer": 1,
+      "hint": "Listen for kostenlos.",
+      "explanation": "Wenn man ein Sofa kauft, liefert das Möbelhaus es kostenlos."
+     },
+     {
+      "type": "choice",
+      "prompt": "On Sunday the weather will be better than on Saturday.",
+      "options": [
+       "Richtig",
+       "Falsch"
+      ],
+      "answer": 0,
+      "hint": "Compare the two days.",
+      "explanation": "Am Samstag regnet es, am Sonntag scheint die Sonne."
+     },
+     {
+      "type": "choice",
+      "prompt": "If it rains, the concert takes place in the Stadthalle.",
+      "options": [
+       "Richtig",
+       "Falsch"
+      ],
+      "answer": 0,
+      "hint": "Listen for the last sentence.",
+      "explanation": "Wenn es regnet, findet das Konzert in der Stadthalle statt."
+     }
+    ]
+   },
+   {
+    "skill": "listening",
+    "instructions": "Part 3. You will hear a phone call. Choose the right answer.",
+    "text": "Gespräch am Telefon.\nBen: Hallo Leon, hier ist Ben. Hast du Zeit? Ich brauche deine Hilfe.\nLeon: Klar, worum geht es?\nBen: Anna hat nächsten Samstag Geburtstag. Ich möchte eine Überraschungsparty machen, aber ich weiß nicht, wo. Unsere Wohnung ist zu klein.\nLeon: Wie wäre es mit dem Restaurant von Herrn Ali? Der Garten ist schön, und im Sommer sitzt man dort gern.\nBen: Gute Idee. Aber ich glaube, dass es dort teuer ist.\nLeon: Nicht unbedingt. Ich war letzte Woche dort, und Herr Ali hat mir gesagt, dass er für Freunde einen guten Preis macht. Ich frage ihn morgen.\nBen: Super, danke. Und wer kocht? Ich würde gern selbst kochen, aber ich habe keine Zeit.\nLeon: Das Essen macht Herr Ali. Du musst nur einen Kuchen kaufen.\nBen: Gut. Aber sag Anna bitte nichts! Es soll eine Überraschung sein.",
+    "questions": [
+     {
+      "type": "choice",
+      "prompt": "Why does Ben call Leon?",
+      "options": [
+       "He needs help with a surprise party.",
+       "He wants to borrow a car.",
+       "He wants to invite Leon to dinner."
+      ],
+      "answer": 0,
+      "hint": "Listen to the first things Ben says.",
+      "explanation": "Ben braucht Hilfe für eine Überraschungsparty."
+     },
+     {
+      "type": "choice",
+      "prompt": "Why does Ben not want the party at home?",
+      "options": [
+       "The neighbours are noisy.",
+       "The flat is too small.",
+       "Anna does not like the flat."
+      ],
+      "answer": 1,
+      "hint": "Listen for zu klein.",
+      "explanation": "Ben sagt: Unsere Wohnung ist zu klein."
+     },
+     {
+      "type": "choice",
+      "prompt": "What does Ben worry about at the restaurant?",
+      "options": [
+       "The food could be cold.",
+       "The garden could be closed.",
+       "The price could be high."
+      ],
+      "answer": 2,
+      "hint": "Listen for teuer.",
+      "explanation": "Ben glaubt, dass es dort teuer ist."
+     },
+     {
+      "type": "choice",
+      "prompt": "What does Leon say about Herr Ali?",
+      "options": [
+       "He gives friends a good price.",
+       "He is on holiday this week.",
+       "He wants to cook for Ben."
+      ],
+      "answer": 0,
+      "hint": "Listen to what Herr Ali said last week.",
+      "explanation": "Herr Ali macht für Freunde einen guten Preis."
+     },
+     {
+      "type": "choice",
+      "prompt": "What must Ben do for the party?",
+      "options": [
+       "cook the food",
+       "buy a cake",
+       "bring music"
+      ],
+      "answer": 1,
+      "hint": "Listen for nur.",
+      "explanation": "Herr Ali macht das Essen, Ben muss nur einen Kuchen kaufen."
+     }
+    ]
+   },
+   {
+    "skill": "reading",
+    "instructions": "Part 1. Read the email. Say whether each sentence is right (Richtig) or wrong (Falsch).",
+    "text": "Von: Leon\nAn: Mira\nBetreff: Samstag\n\nLiebe Mira,\ndanke für deine Nachricht! Ich freue mich, dass du am Samstag beim Umzug helfen kannst. Wir fangen um neun Uhr an, weil der Lieferwagen schon um halb zehn kommt. Den kleinen Tisch und die Stühle tragen wir selbst, aber das große Sofa bringen wir mit dem Lieferwagen. Meine neue Wohnung liegt im dritten Stock, und leider gibt es keinen Aufzug. Wenn du Zeit hast, bring bitte zwei Kisten mit. Zum Mittagessen koche ich für alle eine Suppe. Als ich letzte Woche die Wohnung gesehen habe, war sie noch leer. Jetzt ist sie schön hell, und der Boden ist neu. Ich bin gespannt, wie sie dir gefällt. Kannst du auch Ben fragen? Er hat ein Auto und könnte mir helfen.\nBis Samstag!\nLeon",
+    "questions": [
+     {
+      "type": "choice",
+      "prompt": "Mira helps Leon with his move on Saturday.",
+      "options": [
+       "Richtig",
+       "Falsch"
+      ],
+      "answer": 0,
+      "hint": "Look at the first sentences.",
+      "explanation": "Mira kann am Samstag beim Umzug helfen."
+     },
+     {
+      "type": "choice",
+      "prompt": "The delivery van comes at nine o'clock.",
+      "options": [
+       "Richtig",
+       "Falsch"
+      ],
+      "answer": 1,
+      "hint": "Look for the time of the Lieferwagen.",
+      "explanation": "Der Lieferwagen kommt um halb zehn."
+     },
+     {
+      "type": "choice",
+      "prompt": "The sofa comes with the delivery van.",
+      "options": [
+       "Richtig",
+       "Falsch"
+      ],
+      "answer": 0,
+      "hint": "Look for das große Sofa.",
+      "explanation": "Das große Sofa bringen sie mit dem Lieferwagen."
+     },
+     {
+      "type": "choice",
+      "prompt": "There is a lift in the building.",
+      "options": [
+       "Richtig",
+       "Falsch"
+      ],
+      "answer": 1,
+      "hint": "Look for the third floor.",
+      "explanation": "Es gibt keinen Aufzug."
+     },
+     {
+      "type": "choice",
+      "prompt": "Mira should bring two boxes.",
+      "options": [
+       "Richtig",
+       "Falsch"
+      ],
+      "answer": 0,
+      "hint": "Look for bring bitte.",
+      "explanation": "Leon schreibt: Bring bitte zwei Kisten mit."
+     }
+    ]
+   },
+   {
+    "skill": "reading",
+    "instructions": "Part 2. Read the notices. Choose the right answer.",
+    "text": "A: Zimmer frei!\nIn unserer netten WG in Neukölln wird ein Zimmer frei (16 Quadratmeter). Miete: 380 Euro warm. Wir sind drei Studenten und suchen eine ruhige Mitbewohnerin oder einen ruhigen Mitbewohner. Zimmer ansehen: Mittwoch ab 18 Uhr. Telefon: 030 555 8841.\n\nB: Hilfe gesucht\nDas Café am Fluss sucht eine freundliche Hilfe für Samstag und Sonntag. Arbeitszeit: 9 bis 15 Uhr. Wir zahlen 12 Euro pro Stunde. Erfahrung ist nicht nötig. Bitte melden Sie sich bei Frau Krämer.\n\nC: Fahrrad reparieren\nJeden Donnerstag um 17 Uhr zeigen wir dir in der Fahrradwerkstatt, wie du dein Rad reparierst. Werkzeug ist da. Kosten: nur 3 Euro.\n\nD: Spanisch für Anfänger\nSprachkurs am Dienstag und Freitag, 19 bis 20.30 Uhr, Volkshochschule, Raum 4. Anmeldung bei Frau Lopez.",
+    "questions": [
+     {
+      "type": "choice",
+      "prompt": "Leon is looking for a quiet flat share. Which notice fits?",
+      "options": [
+       "Notice B",
+       "Notice C",
+       "Notice D",
+       "Notice A"
+      ],
+      "answer": 3,
+      "hint": "Look for the word ruhig.",
+      "explanation": "Anzeige A sucht eine ruhige Mitbewohnerin oder einen ruhigen Mitbewohner."
+     },
+     {
+      "type": "choice",
+      "prompt": "Anna wants to earn some money at the weekend. Which notice fits?",
+      "options": [
+       "Notice B",
+       "Notice A",
+       "Notice C",
+       "Notice D"
+      ],
+      "answer": 0,
+      "hint": "Look for Samstag und Sonntag.",
+      "explanation": "Das Café am Fluss sucht eine Aushilfe für Samstag und Sonntag."
+     },
+     {
+      "type": "choice",
+      "prompt": "How much is the room per month?",
+      "options": [
+       "300 euros",
+       "380 euros",
+       "480 euros"
+      ],
+      "answer": 1,
+      "hint": "Look at Miete in notice A.",
+      "explanation": "Die Miete ist 380 Euro warm."
+     },
+     {
+      "type": "choice",
+      "prompt": "What time does the bike workshop start on Thursday?",
+      "options": [
+       "at 7 pm",
+       "at 3 pm",
+       "at 5 pm"
+      ],
+      "answer": 2,
+      "hint": "Look at notice C.",
+      "explanation": "Jeden Donnerstag um 17 Uhr."
+     },
+     {
+      "type": "choice",
+      "prompt": "Anna would like to learn Spanish. On which days is the course?",
+      "options": [
+       "Tuesday and Friday",
+       "Monday and Wednesday",
+       "Thursday and Saturday"
+      ],
+      "answer": 0,
+      "hint": "Look at notice D.",
+      "explanation": "Der Kurs ist am Dienstag und Freitag."
+     }
+    ]
+   },
+   {
+    "skill": "reading",
+    "instructions": "Part 3. Read Mira's blog text. Choose the right answer.",
+    "text": "Mein erstes Jahr in Berlin\n\nAls ich vor einem Jahr aus Wien nach Berlin gezogen bin, kannte ich niemanden. Ich habe in einer kleinen WG gewohnt, und am Anfang habe ich mich oft allein gefühlt. Wenn ich abends nichts zu tun hatte, habe ich meine Familie angerufen. Dann habe ich einen Sportkurs an der Uni gemacht, und dort habe ich Leon kennengelernt. Er hat mir die Stadt gezeigt, und wir sind oft mit dem Fahrrad gefahren. Heute habe ich viele Freunde, deshalb fühle ich mich hier wohl. Mein Studium finde ich schwer, aber interessant. Ich studiere Informatik und möchte später bei einer großen Firma arbeiten. Trotzdem denke ich oft an Wien. Im Sommer möchte ich meine Familie besuchen, und ich würde gern auch einmal Freunde mitnehmen.",
+    "questions": [
+     {
+      "type": "choice",
+      "prompt": "Why did Mira feel alone at the beginning?",
+      "options": [
+       "She did not like her flat.",
+       "She did not know anyone in Berlin.",
+       "She could not speak German."
+      ],
+      "answer": 1,
+      "hint": "Look at the first sentence.",
+      "explanation": "Als Mira nach Berlin gezogen ist, kannte sie niemanden."
+     },
+     {
+      "type": "choice",
+      "prompt": "Where did Mira meet Leon?",
+      "options": [
+       "in a restaurant",
+       "at the station",
+       "in a sports course"
+      ],
+      "answer": 2,
+      "hint": "Look for kennengelernt.",
+      "explanation": "Sie hat Leon in einem Sportkurs an der Uni kennengelernt."
+     },
+     {
+      "type": "choice",
+      "prompt": "What does Mira say about her studies?",
+      "options": [
+       "They are hard but interesting.",
+       "They are easy and boring.",
+       "They are too expensive."
+      ],
+      "answer": 0,
+      "hint": "Look for schwer.",
+      "explanation": "Sie findet das Studium schwer, aber interessant."
+     },
+     {
+      "type": "choice",
+      "prompt": "Why does Mira feel at home in Berlin now?",
+      "options": [
+       "She has a big flat.",
+       "She has many friends.",
+       "She has a new job."
+      ],
+      "answer": 1,
+      "hint": "Look for deshalb.",
+      "explanation": "Sie hat viele Freunde, deshalb fühlt sie sich wohl."
+     },
+     {
+      "type": "choice",
+      "prompt": "What does Mira want to do in summer?",
+      "options": [
+       "start a new course",
+       "work in a café",
+       "visit her family in Wien"
+      ],
+      "answer": 2,
+      "hint": "Look at the last sentences.",
+      "explanation": "Im Sommer möchte sie zu ihrer Familie nach Wien fahren."
+     }
+    ]
+   },
+   {
+    "skill": "writing",
+    "instructions": "Read about Leon. Fill in the form, build two sentences and complete the message. Type your answers.",
+    "text": "Leon Rossi ist 22 Jahre alt und kommt aus Italien. Er wohnt jetzt in Berlin und studiert Informatik. Am Samstag zieht er in eine neue Wohnung um. Seine Freunde helfen ihm.",
+    "questions": [
+     {
+      "type": "type",
+      "prompt": "Form: Alter: ___ Jahre (write the number as a word or digits)",
+      "answers": [
+       "zweiundzwanzig",
+       "22"
+      ],
+      "hint": "Look for the number in the text.",
+      "explanation": "Leon ist 22 Jahre alt."
+     },
+     {
+      "type": "type",
+      "prompt": "Form: Herkunftsland: Leon kommt aus ___.",
+      "answers": [
+       "Italien"
+      ],
+      "hint": "Look at the first sentence.",
+      "explanation": "Leon kommt aus Italien."
+     },
+     {
+      "type": "type",
+      "prompt": "Form: Studienfach: Leon studiert ___.",
+      "answers": [
+       "Informatik"
+      ],
+      "hint": "Look for studiert.",
+      "explanation": "Leon studiert Informatik."
+     },
+     {
+      "type": "build",
+      "prompt": "Build: Because Leon is tired, he goes to bed early.",
+      "tokens": [
+       "Bett.",
+       "früh",
+       "Weil",
+       "er",
+       "ins",
+       "ist,",
+       "Leon",
+       "müde",
+       "geht"
+      ],
+      "answer": [
+       "Weil",
+       "Leon",
+       "müde",
+       "ist,",
+       "geht",
+       "er",
+       "früh",
+       "ins",
+       "Bett."
+      ],
+      "hint": "After the weil clause (verb last) the main verb comes straight away.",
+      "explanation": "Weil Leon müde ist, geht er früh ins Bett.",
+      "grammar": true
+     },
+     {
+      "type": "build",
+      "prompt": "Build: Do you know when the course begins?",
+      "tokens": [
+       "der",
+       "beginnt?",
+       "wann",
+       "Kurs",
+       "Weißt",
+       "du,"
+      ],
+      "answer": [
+       "Weißt",
+       "du,",
+       "wann",
+       "der",
+       "Kurs",
+       "beginnt?"
+      ],
+      "hint": "The question word starts the side sentence; the verb goes last.",
+      "explanation": "Weißt du, wann der Kurs beginnt?",
+      "grammar": true
+     },
+     {
+      "type": "type",
+      "prompt": "Message: Liebe Mira, vielen Dank ___ deine Hilfe!",
+      "answers": [
+       "für"
+      ],
+      "hint": "A preposition for what you thank someone for.",
+      "explanation": "Vielen Dank für deine Hilfe."
+     },
+     {
+      "type": "type",
+      "prompt": "Message: Ich freue mich schon sehr ___ den Umzug.",
+      "answers": [
+       "auf"
+      ],
+      "hint": "Think of sich freuen + a future event.",
+      "explanation": "Ich freue mich auf den Umzug."
+     },
+     {
+      "type": "type",
+      "prompt": "Message ending: Viele ___, Leon",
+      "answers": [
+       "Grüße"
+      ],
+      "hint": "A friendly closing for an email.",
+      "explanation": "Viele Grüße."
+     }
+    ]
+   },
+   {
+    "skill": "grammar",
+    "instructions": "Grammar from all of A2. Choose, type or build.",
+    "questions": [
+     {
+      "type": "choice",
+      "prompt": "Gestern ___ wir nach Potsdam gefahren.",
+      "options": [
+       "sind",
+       "haben",
+       "seid"
+      ],
+      "answer": 0,
+      "hint": "Fahren is a movement verb.",
+      "explanation": "Bewegung von A nach B: sein. Wir sind gefahren.",
+      "grammar": true
+     },
+     {
+      "type": "type",
+      "prompt": "Ben hat das Buch schon ___. (lesen)",
+      "answers": [
+       "gelesen"
+      ],
+      "hint": "Perfekt: the participle goes to the end.",
+      "explanation": "Ben hat das Buch gelesen.",
+      "grammar": true
+     },
+     {
+      "type": "type",
+      "prompt": "Als Kind ___ ich nicht lange fernsehen. (dürfen)",
+      "answers": [
+       "durfte"
+      ],
+      "hint": "Past of a modal verb, no -t- ending for ich.",
+      "explanation": "Ich durfte.",
+      "grammar": true
+     },
+     {
+      "type": "choice",
+      "prompt": "Berlin ist ___ als Hamburg.",
+      "options": [
+       "großer",
+       "größer",
+       "mehr groß"
+      ],
+      "answer": 1,
+      "hint": "Comparative with an umlaut.",
+      "explanation": "groß - größer - am größten.",
+      "grammar": true
+     },
+     {
+      "type": "build",
+      "prompt": "Build: I think that the film is good.",
+      "tokens": [
+       "dass",
+       "der",
+       "ist.",
+       "gut",
+       "Film",
+       "finde,",
+       "Ich"
+      ],
+      "answer": [
+       "Ich",
+       "finde,",
+       "dass",
+       "der",
+       "Film",
+       "gut",
+       "ist."
+      ],
+      "hint": "After dass the verb goes to the end.",
+      "explanation": "Ich finde, dass der Film gut ist.",
+      "grammar": true
+     },
+     {
+      "type": "choice",
+      "prompt": "___ ich klein war, habe ich viel gespielt.",
+      "options": [
+       "Wenn",
+       "Wann",
+       "Als"
+      ],
+      "answer": 2,
+      "hint": "One time in the past.",
+      "explanation": "Einmalig in der Vergangenheit: als.",
+      "grammar": true
+     },
+     {
+      "type": "choice",
+      "prompt": "Ich freue ___ auf das Wochenende.",
+      "options": [
+       "mich",
+       "mir",
+       "dich"
+      ],
+      "answer": 0,
+      "hint": "Reflexive pronoun for ich.",
+      "explanation": "sich freuen: Ich freue mich.",
+      "grammar": true
+     },
+     {
+      "type": "choice",
+      "prompt": "Mira trägt einen ___ Mantel.",
+      "options": [
+       "blaue",
+       "blauen",
+       "blauer"
+      ],
+      "answer": 1,
+      "hint": "Accusative masculine after ein-.",
+      "explanation": "einen blauen Mantel: Akkusativ maskulin, -en.",
+      "grammar": true
+     },
+     {
+      "type": "type",
+      "prompt": "Wir wohnen in einer ___ Wohnung. (klein)",
+      "answers": [
+       "kleinen"
+      ],
+      "hint": "Dative feminine after in einer.",
+      "explanation": "in einer kleinen Wohnung: Dativ, -en.",
+      "grammar": true
+     },
+     {
+      "type": "choice",
+      "prompt": "Wenn ich mehr Zeit ___, würde ich öfter ins Kino gehen.",
+      "options": [
+       "habe",
+       "hatte",
+       "hätte"
+      ],
+      "answer": 2,
+      "hint": "An unreal wish.",
+      "explanation": "Unreale Bedingung: Wenn ich mehr Zeit hätte.",
+      "grammar": true
+     },
+     {
+      "type": "choice",
+      "prompt": "Leon wartet ___ den Bus.",
+      "options": [
+       "auf",
+       "für",
+       "an"
+      ],
+      "answer": 0,
+      "hint": "warten + preposition.",
+      "explanation": "warten auf + Akkusativ.",
+      "grammar": true
+     },
+     {
+      "type": "type",
+      "prompt": "Wartest du auf den Bus? – Ja, ich warte ___.",
+      "answers": [
+       "darauf"
+      ],
+      "hint": "da-word for a thing.",
+      "explanation": "Auf den Bus: darauf.",
+      "grammar": true
+     },
+     {
+      "type": "choice",
+      "prompt": "Weißt du, ___ der Laden heute offen ist?",
+      "options": [
+       "dass",
+       "ob",
+       "weil"
+      ],
+      "answer": 1,
+      "hint": "A yes-or-no question inside a sentence.",
+      "explanation": "Ja/Nein-Frage im Nebensatz: ob.",
+      "grammar": true
+     },
+     {
+      "type": "type",
+      "prompt": "Hast du das Geschenk für Anna? – Ja, ich gebe ___ ___ heute. (two pronouns)",
+      "answers": [
+       "es ihr"
+      ],
+      "hint": "The thing before the person.",
+      "explanation": "Ich gebe es ihr: Akkusativ vor Dativ.",
+      "grammar": true
+     },
+     {
+      "type": "choice",
+      "prompt": "Das ist die Band, ___ im Park spielt.",
+      "options": [
+       "der",
+       "die",
+       "das"
+      ],
+      "answer": 1,
+      "hint": "Look at the noun before the comma.",
+      "explanation": "die Band: feminin, deshalb die.",
+      "grammar": true
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a2-mock-2",
+  "level": "a2",
+  "title": "A2-Probeprüfung 2: Arbeit, Feste und Freizeit",
+  "sections": [
+   {
+    "skill": "listening",
+    "instructions": "Part 1. You will hear four short conversations. Choose the right answer. You can play the audio as often as you like in practice.",
+    "text": "Erster Dialog.\nVerkäuferin: Guten Tag, kann ich Ihnen helfen?\nBen: Ja, ich suche ein Geschenk für meine Frau. Sie malt sehr gern.\nVerkäuferin: Dann ist dieses neue Buch über Kunst vielleicht etwas für sie. Es kostet vierundzwanzig Euro.\nBen: Das ist ein bisschen teuer. Haben Sie auch etwas Kleineres?\nVerkäuferin: Ja, hier sind schöne Postkarten, sechs Stück für nur acht Euro.\nBen: Gut, die nehme ich.\nZweiter Dialog.\nMira: Frau Weber, ich bin krank. Ich kann heute leider nicht zum Kurs kommen.\nFrau Weber: Das ist schade. Gute Besserung! Sie sollten viel Tee trinken. Die Hausaufgabe schicke ich Ihnen per E-Mail.\nDritter Dialog.\nLeon: Hast du am Samstag schon etwas vor?\nAnna: Ja, ich gehe mit Ben ins Museum. Aber am Sonntag hätte ich Zeit.\nLeon: Sonntag passt. Wenn das Wetter schön ist, fahren wir mit dem Rad an den See.\nVierter Dialog.\nHerr Ali: Die Lieferung stimmt nicht. Ich habe Tomaten und Äpfel bestellt, aber hier sind nur Tomaten.\nFahrer: Die Äpfel bringen wir morgen früh, ganz sicher.\nHerr Ali: Dann brauche ich sie bis acht Uhr, denn ab neun Uhr kommen die ersten Gäste.",
+    "questions": [
+     {
+      "type": "choice",
+      "prompt": "Dialog 1: Who is the present for?",
+      "options": [
+       "Ben's mother",
+       "a friend from work",
+       "Ben's wife"
+      ],
+      "answer": 2,
+      "hint": "Listen to the first sentence of Ben.",
+      "explanation": "Ben sucht ein Geschenk für seine Frau."
+     },
+     {
+      "type": "choice",
+      "prompt": "Dialog 1: What does Ben buy in the end?",
+      "options": [
+       "postcards",
+       "a book about art",
+       "a small picture"
+      ],
+      "answer": 0,
+      "hint": "The book is too expensive.",
+      "explanation": "Das Buch ist zu teuer, deshalb nimmt Ben die Postkarten."
+     },
+     {
+      "type": "choice",
+      "prompt": "Dialog 2: What does Frau Weber advise Mira to do?",
+      "options": [
+       "go to the doctor",
+       "drink a lot of tea",
+       "do the homework today"
+      ],
+      "answer": 1,
+      "hint": "Listen for sollten.",
+      "explanation": "Frau Weber sagt: Sie sollten viel Tee trinken."
+     },
+     {
+      "type": "choice",
+      "prompt": "Dialog 3: When do Leon and Anna meet?",
+      "options": [
+       "on Saturday",
+       "on Friday",
+       "on Sunday"
+      ],
+      "answer": 2,
+      "hint": "Anna has no time on one day.",
+      "explanation": "Am Samstag geht Anna ins Museum, am Sonntag hat sie Zeit."
+     },
+     {
+      "type": "choice",
+      "prompt": "Dialog 4: What is missing from the delivery?",
+      "options": [
+       "the apples",
+       "the tomatoes",
+       "the lemons"
+      ],
+      "answer": 0,
+      "hint": "Listen to what Herr Ali ordered.",
+      "explanation": "Herr Ali hat Tomaten und Äpfel bestellt, aber es sind nur Tomaten da."
+     },
+     {
+      "type": "choice",
+      "prompt": "Dialog 4: Until when does Herr Ali need the missing food?",
+      "options": [
+       "until nine o'clock",
+       "until eight o'clock",
+       "until noon"
+      ],
+      "answer": 1,
+      "hint": "The first guests come later.",
+      "explanation": "Er braucht sie bis acht Uhr, denn ab neun Uhr kommen die ersten Gäste."
+     }
+    ]
+   },
+   {
+    "skill": "listening",
+    "instructions": "Part 2. You will hear four announcements. Say whether each sentence is right (Richtig) or wrong (Falsch).",
+    "text": "Erste Ansage.\nWillkommen im Naturkundemuseum! Heute haben wir von zehn bis zwanzig Uhr geöffnet. Jeden Dienstag ist der Eintritt für Studenten frei. Bitte essen und trinken Sie nur im Café.\nZweite Ansage.\nAchtung, liebe Fahrgäste! Weil es eine Baustelle gibt, fährt die Linie 12 heute nicht bis zum Hauptbahnhof. Bitte steigen Sie an der Haltestelle Marktplatz aus und nehmen Sie die Linie 7.\nDritte Ansage.\nNeu in Berlin-Mitte, die Pizzeria Bella! Dienstags kosten alle Pizzen nur sieben Euro. Wenn du mit drei Freunden kommst, gibt es ein Getränk gratis. Wir freuen uns auf euch!\nVierte Ansage.\nGuten Tag, Sie sind verbunden mit der Praxis Doktor Kern. Wir sind von Montag bis Donnerstag von 8 bis 17 Uhr da. Am Freitag sind wir nur von 8 bis 12 Uhr geöffnet. Für einen Termin rufen Sie bitte zwischen 9 und 11 Uhr an.",
+    "questions": [
+     {
+      "type": "choice",
+      "prompt": "On Tuesdays students do not pay to enter the museum.",
+      "options": [
+       "Richtig",
+       "Falsch"
+      ],
+      "answer": 0,
+      "hint": "Listen for the day and for frei.",
+      "explanation": "Jeden Dienstag ist der Eintritt für Studenten frei."
+     },
+     {
+      "type": "choice",
+      "prompt": "Bus line 12 goes to the main station today.",
+      "options": [
+       "Richtig",
+       "Falsch"
+      ],
+      "answer": 1,
+      "hint": "Listen for the reason and the stop Marktplatz.",
+      "explanation": "Die Linie 12 fährt heute nicht bis zum Hauptbahnhof."
+     },
+     {
+      "type": "choice",
+      "prompt": "The pizzas are cheaper on Tuesdays.",
+      "options": [
+       "Richtig",
+       "Falsch"
+      ],
+      "answer": 0,
+      "hint": "Listen for dienstags.",
+      "explanation": "Dienstags kosten alle Pizzen nur sieben Euro."
+     },
+     {
+      "type": "choice",
+      "prompt": "On Fridays the doctor's office closes at twelve.",
+      "options": [
+       "Richtig",
+       "Falsch"
+      ],
+      "answer": 0,
+      "hint": "Listen for Freitag.",
+      "explanation": "Am Freitag ist die Praxis nur von 8 bis 12 Uhr geöffnet."
+     },
+     {
+      "type": "choice",
+      "prompt": "You can call for an appointment in the afternoon.",
+      "options": [
+       "Richtig",
+       "Falsch"
+      ],
+      "answer": 1,
+      "hint": "Listen for zwischen.",
+      "explanation": "Man soll zwischen 9 und 11 Uhr anrufen."
+     }
+    ]
+   },
+   {
+    "skill": "listening",
+    "instructions": "Part 3. You will hear a radio interview with Herr Ali. Choose the right answer.",
+    "text": "Radiointerview.\nModeratorin: Herr Ali, Sie haben vor fünf Jahren das Restaurant „Zum Löwen“ gekauft. Was haben Sie vorher gemacht?\nHerr Ali: Ich habe früher in einer Schule gearbeitet. Aber ich habe immer gern gekocht, und mein Traum war ein eigenes Restaurant. Als ich fünfzig geworden bin, habe ich gedacht, dass ich jetzt anfangen muss.\nModeratorin: Was ist heute besonders schwer?\nHerr Ali: Die Arbeitszeiten. Ich stehe um sechs Uhr auf und gehe selten vor Mitternacht ins Bett. Trotzdem bin ich zufrieden, weil ich meine Arbeit gern mache.\nModeratorin: Haben Sie einen Tipp für junge Leute?\nHerr Ali: Ja, sie sollten Geduld haben. Am Anfang ist alles schwer.\nModeratorin: Und was machen Sie, wenn Sie nicht arbeiten?\nHerr Ali: Dann gehe ich spazieren, oder ich besuche meine Schwester in der Schweiz.",
+    "questions": [
+     {
+      "type": "choice",
+      "prompt": "What did Herr Ali do before the restaurant?",
+      "options": [
+       "He worked in a hotel.",
+       "He worked in a bank.",
+       "He worked in a school."
+      ],
+      "answer": 2,
+      "hint": "Listen to his first answer.",
+      "explanation": "Früher hat Herr Ali in einer Schule gearbeitet."
+     },
+     {
+      "type": "choice",
+      "prompt": "Why did he buy the restaurant?",
+      "options": [
+       "He always liked cooking.",
+       "He needed more money.",
+       "His family asked him."
+      ],
+      "answer": 0,
+      "hint": "Listen for sein Traum.",
+      "explanation": "Er hat immer gern gekocht, und sein Traum war ein eigenes Restaurant."
+     },
+     {
+      "type": "choice",
+      "prompt": "What is the hardest thing today?",
+      "options": [
+       "the guests",
+       "the long working hours",
+       "the cooking"
+      ],
+      "answer": 1,
+      "hint": "Listen for schwer.",
+      "explanation": "Die Arbeitszeiten sind schwer."
+     },
+     {
+      "type": "choice",
+      "prompt": "What is Herr Ali's advice for young people?",
+      "options": [
+       "They should save money.",
+       "They should travel more.",
+       "They should be patient."
+      ],
+      "answer": 2,
+      "hint": "Listen for sollten.",
+      "explanation": "Sie sollten Geduld haben."
+     },
+     {
+      "type": "choice",
+      "prompt": "What does Herr Ali do in his free time?",
+      "options": [
+       "He goes for walks or visits his sister.",
+       "He plays football.",
+       "He reads in the garden."
+      ],
+      "answer": 0,
+      "hint": "Listen to the last answer.",
+      "explanation": "Er geht spazieren oder besucht seine Schwester in der Schweiz."
+     }
+    ]
+   },
+   {
+    "skill": "reading",
+    "instructions": "Part 1. Read the newspaper text. Say whether each sentence is right (Richtig) or wrong (Falsch).",
+    "text": "Sommerfest in Neukölln\n\nAm Samstag feiern die Menschen in Neukölln ihr großes Sommerfest. Auf dem Marktplatz, der mitten im Viertel liegt, gibt es von zehn Uhr bis Mitternacht Musik, Essen und Spiele. Die Band Nordlicht, die letztes Jahr schon einmal hier gespielt hat, kommt um 19 Uhr auf die Bühne. Für Kinder gibt es ein Zelt, in dem man malen kann. Der Eintritt ist frei, aber Essen und Getränke muss man bezahlen. Weil viele Gäste kommen, bittet die Stadt: Fahren Sie mit der U-Bahn, denn es gibt nur wenige Parkplätze. Wenn es regnet, findet das Fest in der Schulhalle statt.",
+    "questions": [
+     {
+      "type": "choice",
+      "prompt": "The festival goes on until midnight.",
+      "options": [
+       "Richtig",
+       "Falsch"
+      ],
+      "answer": 0,
+      "hint": "Look for the times.",
+      "explanation": "Das Fest dauert von zehn Uhr bis Mitternacht."
+     },
+     {
+      "type": "choice",
+      "prompt": "The band Nordlicht plays in Neukölln for the first time.",
+      "options": [
+       "Richtig",
+       "Falsch"
+      ],
+      "answer": 1,
+      "hint": "Look for letztes Jahr.",
+      "explanation": "Die Band hat letztes Jahr schon einmal hier gespielt."
+     },
+     {
+      "type": "choice",
+      "prompt": "Children can paint in a tent.",
+      "options": [
+       "Richtig",
+       "Falsch"
+      ],
+      "answer": 0,
+      "hint": "Look for Kinder.",
+      "explanation": "Für Kinder gibt es ein Zelt zum Malen."
+     },
+     {
+      "type": "choice",
+      "prompt": "Visitors pay an entrance fee.",
+      "options": [
+       "Richtig",
+       "Falsch"
+      ],
+      "answer": 1,
+      "hint": "Look for Eintritt.",
+      "explanation": "Der Eintritt ist frei."
+     },
+     {
+      "type": "choice",
+      "prompt": "If it rains, the festival is cancelled.",
+      "options": [
+       "Richtig",
+       "Falsch"
+      ],
+      "answer": 1,
+      "hint": "Look for the last sentence.",
+      "explanation": "Bei Regen findet das Fest in der Schulhalle statt."
+     }
+    ]
+   },
+   {
+    "skill": "reading",
+    "instructions": "Part 2. Read Anna's email. Choose the right answer.",
+    "text": "Von: Anna\nAn: Frau Weber\nBetreff: Donnerstag\n\nSehr geehrte Frau Weber,\nich schreibe Ihnen, weil ich am Donnerstag leider nicht zum Kurs kommen kann. Mein Bruder besucht uns aus München, und ich muss ihn um 15 Uhr am Bahnhof abholen. Könnten Sie mir bitte die Hausaufgabe per E-Mail schicken? Ich habe auch eine Frage zur Präsentation. Soll ich sie mit Bildern machen oder nur mit Text? Ich würde gern über meine Heimatstadt München sprechen. Am Freitag kann ich Ihnen den Text zeigen, wenn Sie Zeit haben.\nVielen Dank im Voraus!\nViele Grüße\nAnna",
+    "questions": [
+     {
+      "type": "choice",
+      "prompt": "Why can Anna not come on Thursday?",
+      "options": [
+       "She is ill.",
+       "She must pick up her brother at the station.",
+       "She has an exam."
+      ],
+      "answer": 1,
+      "hint": "Look for weil.",
+      "explanation": "Sie muss ihren Bruder um 15 Uhr am Bahnhof abholen."
+     },
+     {
+      "type": "choice",
+      "prompt": "What does Anna ask Frau Weber to do?",
+      "options": [
+       "change the exam date",
+       "call her on Thursday",
+       "send the homework by email"
+      ],
+      "answer": 2,
+      "hint": "Look for Könnten Sie.",
+      "explanation": "Anna bittet: Könnten Sie mir die Hausaufgabe per E-Mail schicken?"
+     },
+     {
+      "type": "choice",
+      "prompt": "What is Anna's question about the presentation?",
+      "options": [
+       "with pictures or only with text",
+       "how long it should be",
+       "on which day it takes place"
+      ],
+      "answer": 0,
+      "hint": "Look for Soll ich.",
+      "explanation": "Anna fragt: Soll ich sie mit Bildern machen oder nur mit Text?"
+     },
+     {
+      "type": "choice",
+      "prompt": "What would Anna like to talk about?",
+      "options": [
+       "her painting",
+       "her home town München",
+       "her new flat"
+      ],
+      "answer": 1,
+      "hint": "Look for Ich würde gern.",
+      "explanation": "Anna würde gern über München sprechen."
+     },
+     {
+      "type": "choice",
+      "prompt": "When can Anna show her text to Frau Weber?",
+      "options": [
+       "on Thursday",
+       "on Monday",
+       "on Friday"
+      ],
+      "answer": 2,
+      "hint": "Look for Zeit.",
+      "explanation": "Am Freitag kann Anna den Text zeigen."
+     }
+    ]
+   },
+   {
+    "skill": "reading",
+    "instructions": "Part 3. Read the notices. Choose the right answer.",
+    "text": "A: Kochkurs Italienisch einfach\nMittwoch, 18 bis 21 Uhr, Küche der Volkshochschule. Kosten: 25 Euro plus Essen. Anmeldung bis Montag.\n\nB: Fotokurs für Anfänger\nSamstag, 10 bis 13 Uhr. Bitte bringen Sie Ihre Kamera mit. Kosten: 20 Euro.\n\nC: Spielabend\nJeden ersten Freitag im Monat ab 19 Uhr im Café Lila. Eintritt frei. Wer Lust hat, bringt ein Spiel mit.\n\nD: Radtour zum Müggelsee\nSonntag, Treffpunkt 9 Uhr am Brandenburger Tor. Dauer: ungefähr fünf Stunden. Bitte nehmen Sie Essen und Trinken mit. Bei Regen fällt die Tour aus.",
+    "questions": [
+     {
+      "type": "choice",
+      "prompt": "Which event is free?",
+      "options": [
+       "the game evening",
+       "the cooking course",
+       "the photo course"
+      ],
+      "answer": 0,
+      "hint": "Look for Eintritt frei.",
+      "explanation": "Der Spielabend hat freien Eintritt."
+     },
+     {
+      "type": "choice",
+      "prompt": "What must you do for the cooking course before Monday?",
+      "options": [
+       "pay in cash",
+       "register",
+       "buy the food"
+      ],
+      "answer": 1,
+      "hint": "Look for Anmeldung.",
+      "explanation": "Die Anmeldung ist bis Montag."
+     },
+     {
+      "type": "choice",
+      "prompt": "What do you bring to the photo course?",
+      "options": [
+       "a laptop",
+       "your lunch",
+       "your camera"
+      ],
+      "answer": 2,
+      "hint": "Look at notice B.",
+      "explanation": "Bringen Sie Ihre Kamera mit."
+     },
+     {
+      "type": "choice",
+      "prompt": "When does the bike tour not take place?",
+      "options": [
+       "when it rains",
+       "on Sunday mornings",
+       "in the evening"
+      ],
+      "answer": 0,
+      "hint": "Look for Bei Regen.",
+      "explanation": "Bei Regen fällt die Tour aus."
+     },
+     {
+      "type": "choice",
+      "prompt": "Ben wants to learn something on Saturday morning. Which notice fits?",
+      "options": [
+       "Notice A",
+       "Notice B",
+       "Notice D"
+      ],
+      "answer": 1,
+      "hint": "Look at the days and times.",
+      "explanation": "Der Fotokurs ist am Samstag von 10 bis 13 Uhr."
+     }
+    ]
+   },
+   {
+    "skill": "writing",
+    "instructions": "Read about Anna. Fill in the form, build two sentences and complete the email. Type your answers.",
+    "text": "Anna ist 26 Jahre alt und kommt aus München. Sie wohnt jetzt mit ihrem Mann Ben in Berlin. Sie malt gern und möchte im Herbst einen Malkurs besuchen. Am Donnerstag kann sie nicht zum Deutschkurs kommen und schreibt deshalb eine E-Mail an Frau Weber.",
+    "questions": [
+     {
+      "type": "type",
+      "prompt": "Form: Alter: ___ Jahre (write the number as a word or digits)",
+      "answers": [
+       "sechsundzwanzig",
+       "26"
+      ],
+      "hint": "Look for the number in the text.",
+      "explanation": "Anna ist 26 Jahre alt."
+     },
+     {
+      "type": "type",
+      "prompt": "Form: Heimatstadt: ___",
+      "answers": [
+       "München"
+      ],
+      "hint": "Look at the first sentence.",
+      "explanation": "Anna kommt aus München."
+     },
+     {
+      "type": "type",
+      "prompt": "Form: Hobby: Anna ___ gern.",
+      "answers": [
+       "malt"
+      ],
+      "hint": "Look for the hobby verb, er/sie form.",
+      "explanation": "Anna malt gern."
+     },
+     {
+      "type": "build",
+      "prompt": "Build: Anna is tired, so she goes to bed early.",
+      "tokens": [
+       "ist",
+       "Anna",
+       "Bett.",
+       "sie",
+       "ins",
+       "geht",
+       "deshalb",
+       "müde,",
+       "früh"
+      ],
+      "answer": [
+       "Anna",
+       "ist",
+       "müde,",
+       "deshalb",
+       "geht",
+       "sie",
+       "früh",
+       "ins",
+       "Bett."
+      ],
+      "hint": "After deshalb the verb stays in part 2.",
+      "explanation": "Anna ist müde, deshalb geht sie früh ins Bett.",
+      "grammar": true
+     },
+     {
+      "type": "build",
+      "prompt": "Build: Do you know where the museum is?",
+      "tokens": [
+       "ist?",
+       "das",
+       "Weißt",
+       "Museum",
+       "du,",
+       "wo"
+      ],
+      "answer": [
+       "Weißt",
+       "du,",
+       "wo",
+       "das",
+       "Museum",
+       "ist?"
+      ],
+      "hint": "The question word starts the side sentence; the verb goes last.",
+      "explanation": "Weißt du, wo das Museum ist?",
+      "grammar": true
+     },
+     {
+      "type": "type",
+      "prompt": "Email: Ich kann am Donnerstag nicht kommen, ___ ich krank bin.",
+      "answers": [
+       "weil"
+      ],
+      "hint": "A reason with the verb at the end.",
+      "explanation": "Weil schickt das Verb ans Ende."
+     },
+     {
+      "type": "type",
+      "prompt": "Email: Ich warte ___ Ihre Antwort.",
+      "answers": [
+       "auf"
+      ],
+      "hint": "warten + preposition.",
+      "explanation": "warten auf + Akkusativ."
+     },
+     {
+      "type": "type",
+      "prompt": "Email ending: Mit freundlichen ___",
+      "answers": [
+       "Grüßen"
+      ],
+      "hint": "A polite closing.",
+      "explanation": "Mit freundlichen Grüßen."
+     }
+    ]
+   },
+   {
+    "skill": "grammar",
+    "instructions": "Grammar from all of A2. Choose, type or build.",
+    "questions": [
+     {
+      "type": "choice",
+      "prompt": "Ich ___ die Vase auf den Tisch.",
+      "options": [
+       "stehe",
+       "liege",
+       "stelle"
+      ],
+      "answer": 2,
+      "hint": "Is there a movement and an object?",
+      "explanation": "Mit Objekt und Bewegung: stellen.",
+      "grammar": true
+     },
+     {
+      "type": "type",
+      "prompt": "Am Wochenende ___ ich Leon besuchen. (werden)",
+      "answers": [
+       "werde"
+      ],
+      "hint": "Future with werden + infinitive.",
+      "explanation": "Ich werde Leon besuchen.",
+      "grammar": true
+     },
+     {
+      "type": "type",
+      "prompt": "Du siehst müde aus. Du ___ mehr schlafen. (sollen: advice)",
+      "answers": [
+       "solltest"
+      ],
+      "hint": "Advice form for du.",
+      "explanation": "Du solltest mehr schlafen.",
+      "grammar": true
+     },
+     {
+      "type": "type",
+      "prompt": "Am ___ gefällt mir der Park. (gern)",
+      "answers": [
+       "liebsten"
+      ],
+      "hint": "gern - lieber - am ...",
+      "explanation": "gern, lieber, am liebsten.",
+      "grammar": true
+     },
+     {
+      "type": "build",
+      "prompt": "Build: I am staying at home because I am ill.",
+      "tokens": [
+       "zu",
+       "Ich",
+       "weil",
+       "ich",
+       "Hause,",
+       "bin.",
+       "bleibe",
+       "krank"
+      ],
+      "answer": [
+       "Ich",
+       "bleibe",
+       "zu",
+       "Hause,",
+       "weil",
+       "ich",
+       "krank",
+       "bin."
+      ],
+      "hint": "After weil the verb goes last.",
+      "explanation": "Ich bleibe zu Hause, weil ich krank bin.",
+      "grammar": true
+     },
+     {
+      "type": "choice",
+      "prompt": "Es regnet. ___ gehen wir spazieren.",
+      "options": [
+       "Trotzdem",
+       "Deshalb",
+       "Weil"
+      ],
+      "answer": 0,
+      "hint": "A surprising result.",
+      "explanation": "Regen, aber wir gehen: trotzdem.",
+      "grammar": true
+     },
+     {
+      "type": "choice",
+      "prompt": "Ist ___ da? – Nein, niemand.",
+      "options": [
+       "etwas",
+       "jemand",
+       "alle"
+      ],
+      "answer": 1,
+      "hint": "The answer niemand tells you the question.",
+      "explanation": "jemand - niemand.",
+      "grammar": true
+     },
+     {
+      "type": "type",
+      "prompt": "Hast du einen Bruder? – Ja, ich habe ___.",
+      "answers": [
+       "einen"
+      ],
+      "hint": "einer/einen: accusative masculine.",
+      "explanation": "Ich habe einen.",
+      "grammar": true
+     },
+     {
+      "type": "type",
+      "prompt": "An deiner Stelle ___ ich das machen. (Konjunktiv II)",
+      "answers": [
+       "würde"
+      ],
+      "hint": "The form for ich.",
+      "explanation": "An deiner Stelle würde ich das machen.",
+      "grammar": true
+     },
+     {
+      "type": "build",
+      "prompt": "Build: Can you tell me where the station is?",
+      "tokens": [
+       "Sie",
+       "Bahnhof",
+       "der",
+       "ist?",
+       "wo",
+       "sagen,",
+       "mir",
+       "Können"
+      ],
+      "answer": [
+       "Können",
+       "Sie",
+       "mir",
+       "sagen,",
+       "wo",
+       "der",
+       "Bahnhof",
+       "ist?"
+      ],
+      "hint": "The side sentence ends with the verb.",
+      "explanation": "Können Sie mir sagen, wo der Bahnhof ist?",
+      "grammar": true
+     },
+     {
+      "type": "type",
+      "prompt": "Ich bin um sechs Uhr ___. (aufstehen: Perfekt)",
+      "answers": [
+       "aufgestanden"
+      ],
+      "hint": "Separable verb: ge- goes in the middle.",
+      "explanation": "Ich bin aufgestanden.",
+      "grammar": true
+     },
+     {
+      "type": "choice",
+      "prompt": "___ gehst du? – Ins Kino.",
+      "options": [
+       "Wo",
+       "Woher",
+       "Wohin"
+      ],
+      "answer": 2,
+      "hint": "The answer says ins.",
+      "explanation": "Ins Kino = Richtung: wohin.",
+      "grammar": true
+     },
+     {
+      "type": "choice",
+      "prompt": "___ Film ist das? – Ein Krimi.",
+      "options": [
+       "Was für ein",
+       "Welcher",
+       "Wer"
+      ],
+      "answer": 0,
+      "hint": "You ask about the kind of film.",
+      "explanation": "Was für ein fragt nach der Art.",
+      "grammar": true
+     },
+     {
+      "type": "choice",
+      "prompt": "Anna ist so groß ___ Ben.",
+      "options": [
+       "als",
+       "wie",
+       "dass"
+      ],
+      "answer": 1,
+      "hint": "so ... wie.",
+      "explanation": "so groß wie.",
+      "grammar": true
+     },
+     {
+      "type": "type",
+      "prompt": "Das Fahrrad gehört Anna. Das ist ___ Fahrrad.",
+      "answers": [
+       "Annas"
+      ],
+      "hint": "A name + s.",
+      "explanation": "Annas Fahrrad.",
+      "grammar": true
+     }
+    ]
+   }
+  ]
+ }
+]
