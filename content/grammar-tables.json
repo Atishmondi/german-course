@@ -584,7 +584,8 @@
    "a1-c07-04",
    "a2-c02-05",
    "a2-c02-06",
-   "b1-c02-08"
+   "b1-c02-08",
+   "b1-c11-01"
   ]
  },
  {
@@ -1408,7 +1409,8 @@
    "b1-c03-08",
    "b1-c06-08",
    "b1-c10-02",
-   "b1-c10-03"
+   "b1-c10-03",
+   "b1-c11-02"
   ]
  },
  {
@@ -2165,7 +2167,9 @@
    "b1-c05-01",
    "b1-c05-02",
    "b1-c09-07",
-   "b1-c09-08"
+   "b1-c09-08",
+   "b1-c11-05",
+   "b1-c11-07"
   ]
  },
  {
@@ -2272,7 +2276,9 @@
    "b1-c05-01",
    "b1-c05-02",
    "b1-c09-07",
-   "b1-c09-08"
+   "b1-c09-08",
+   "b1-c11-05",
+   "b1-c11-07"
   ]
  },
  {
@@ -2596,7 +2602,8 @@
    "b1-c05-03",
    "b1-c05-09",
    "b1-c05-10",
-   "b1-c05-12"
+   "b1-c05-12",
+   "b1-c11-07"
   ]
  },
  {
@@ -3724,7 +3731,8 @@
    "a2-c12-09",
    "b1-c06-07",
    "b1-c06-08",
-   "b1-c06-09"
+   "b1-c06-09",
+   "b1-c11-10"
   ]
  },
  {
@@ -3794,7 +3802,8 @@
    "a2-c12-01",
    "a2-c12-02",
    "a2-c12-03",
-   "a2-c12-09"
+   "a2-c12-09",
+   "b1-c11-04"
   ]
  },
  {
@@ -3908,7 +3917,11 @@
   ],
   "chapter": "A2 ch 12",
   "lessons": [
-   "a2-c12-03"
+   "a2-c12-03",
+   "b1-c11-01",
+   "b1-c11-02",
+   "b1-c11-03",
+   "b1-c11-06"
   ]
  },
  {
@@ -5523,7 +5536,8 @@
    "b1-c08-08",
    "b1-c10-02",
    "b1-c10-06",
-   "b1-c10-13"
+   "b1-c10-13",
+   "b1-c11-05"
   ]
  },
  {
@@ -6304,7 +6318,8 @@
    "b1-c06-07",
    "b1-c06-08",
    "b1-c06-09",
-   "b1-c06-12"
+   "b1-c06-12",
+   "b1-c11-11"
   ]
  },
  {
@@ -6363,7 +6378,10 @@
   "videos": [
    "yt:ZTXJBFFhkyM"
   ],
-  "chapter": "B1 ch 12"
+  "chapter": "B1 ch 12",
+  "lessons": [
+   "b1-c11-05"
+  ]
  },
  {
   "id": "b1-konj2",
@@ -6555,7 +6573,8 @@
    "b1-c04-08",
    "b1-c04-09",
    "b1-c04-10",
-   "b1-c04-15"
+   "b1-c04-15",
+   "b1-c11-10"
   ]
  },
  {
@@ -6863,6 +6882,554 @@
    "b1-c09-08",
    "b1-c09-09",
    "b1-c09-12"
+  ]
+ },
+ {
+  "id": "b1-art-pronouns",
+  "level": "b1",
+  "group": "Pronouns",
+  "title": "Article words as pronouns: einer, keiner, meiner, welche",
+  "why": "When the noun is already clear, you leave it out and the article word stands alone. It takes the gender of the missing noun and almost the same ending as the article.",
+  "headers": [
+   "Case",
+   "masc.",
+   "fem.",
+   "neuter",
+   "plural"
+  ],
+  "rows": [
+   [
+    "Nominative: one",
+    {
+     "t": "einer",
+     "g": "m"
+    },
+    {
+     "t": "eine",
+     "g": "f"
+    },
+    {
+     "t": "eins",
+     "g": "n"
+    },
+    {
+     "t": "welche",
+     "g": "pl"
+    }
+   ],
+   [
+    "Nominative: none",
+    {
+     "t": "keiner",
+     "g": "m"
+    },
+    {
+     "t": "keine",
+     "g": "f"
+    },
+    {
+     "t": "keins",
+     "g": "n"
+    },
+    {
+     "t": "keine",
+     "g": "pl"
+    }
+   ],
+   [
+    "Nominative: mine",
+    {
+     "t": "meiner",
+     "g": "m"
+    },
+    {
+     "t": "meine",
+     "g": "f"
+    },
+    {
+     "t": "meins",
+     "g": "n"
+    },
+    {
+     "t": "meine",
+     "g": "pl"
+    }
+   ],
+   [
+    "Accusative: one",
+    {
+     "t": "einen",
+     "g": "m"
+    },
+    {
+     "t": "eine",
+     "g": "f"
+    },
+    {
+     "t": "eins",
+     "g": "n"
+    },
+    {
+     "t": "welche",
+     "g": "pl"
+    }
+   ],
+   [
+    "Accusative: none",
+    {
+     "t": "keinen",
+     "g": "m"
+    },
+    {
+     "t": "keine",
+     "g": "f"
+    },
+    {
+     "t": "keins",
+     "g": "n"
+    },
+    {
+     "t": "keine",
+     "g": "pl"
+    }
+   ],
+   [
+    "Accusative: mine",
+    {
+     "t": "meinen",
+     "g": "m"
+    },
+    {
+     "t": "meine",
+     "g": "f"
+    },
+    {
+     "t": "meins",
+     "g": "n"
+    },
+    {
+     "t": "meine",
+     "g": "pl"
+    }
+   ],
+   [
+    "Dative: one",
+    {
+     "t": "einem",
+     "g": "m"
+    },
+    {
+     "t": "einer",
+     "g": "f"
+    },
+    {
+     "t": "einem",
+     "g": "n"
+    },
+    {
+     "t": "welchen",
+     "g": "pl"
+    }
+   ],
+   [
+    "Dative: none",
+    {
+     "t": "keinem",
+     "g": "m"
+    },
+    {
+     "t": "keiner",
+     "g": "f"
+    },
+    {
+     "t": "keinem",
+     "g": "n"
+    },
+    {
+     "t": "keinen",
+     "g": "pl"
+    }
+   ],
+   [
+    "Dative: mine",
+    {
+     "t": "meinem",
+     "g": "m"
+    },
+    {
+     "t": "meiner",
+     "g": "f"
+    },
+    {
+     "t": "meinem",
+     "g": "n"
+    },
+    {
+     "t": "meinen",
+     "g": "pl"
+    }
+   ]
+  ],
+  "notes": [
+   "The pronoun takes the gender of the noun you leave out.",
+   "Same endings as the article; only masc. nominative gets -er and neuter nominative/accusative -(e)s: einer, meins.",
+   "deiner, seiner, ihrer, unserer, eurer work like meiner.",
+   "Plural of einer is welche (some); welch- is also the question word."
+  ],
+  "examples": [
+   {
+    "de": "Wem gehört der Helm? – Meiner.",
+    "en": "Whose helmet is it? – Mine."
+   },
+   {
+    "de": "Mit welchem Mieter hast du gesprochen? – Mit keinem.",
+    "en": "Which tenant did you talk to? – None."
+   }
+  ],
+  "videos": [
+   "yt:o-Zu-bUlPb4",
+   "yt:dFYZJQs68JA"
+  ],
+  "chapter": "B1 ch 11",
+  "lessons": [
+   "b1-c11-01",
+   "b1-c11-02",
+   "b1-c11-03",
+   "b1-c11-08",
+   "b1-c11-09"
+  ]
+ },
+ {
+  "id": "b1-irgend",
+  "level": "b1",
+  "group": "Pronouns",
+  "title": "irgend-: some, any, somewhere",
+  "why": "irgend- in front of a question word or ein- makes it open: you do not know or do not care which one.",
+  "headers": [
+   "Word",
+   "Meaning",
+   "Example"
+  ],
+  "rows": [
+   [
+    "irgendein / irgendeine / irgendwelche",
+    "any … (at all)",
+    "Hast du irgendeinen Tipp?"
+   ],
+   [
+    "irgendwer / irgendjemand",
+    "someone",
+    "Hat irgendjemand eine Karte?"
+   ],
+   [
+    "irgendwas / irgendetwas",
+    "something",
+    "Ich habe irgendwas gehört."
+   ],
+   [
+    "irgendwo",
+    "somewhere",
+    "Irgendwo gibt es einen Biergarten."
+   ],
+   [
+    "irgendwohin",
+    "(to) somewhere",
+    "Gehen wir irgendwohin."
+   ],
+   [
+    "irgendwie",
+    "somehow",
+    "Irgendwie klappt das."
+   ],
+   [
+    "irgendwann",
+    "some time",
+    "Wir fahren irgendwann nach Leipzig."
+   ]
+  ],
+  "notes": [
+   "irgendein has the ein-endings: irgendeinen, irgendeinem; plural irgendwelche.",
+   "irgendwas and irgendwer are spoken."
+  ],
+  "examples": [
+   {
+    "de": "Hast du irgendeinen Tipp für Leipzig?",
+    "en": "Do you have any tip at all for Leipzig?"
+   },
+   {
+    "de": "Irgendwann fahren wir nach Zürich.",
+    "en": "Some day we'll go to Zürich."
+   }
+  ],
+  "videos": [
+   "yt:iFIOL1rssNc"
+  ],
+  "chapter": "B1 ch 11",
+  "lessons": [
+   "b1-c11-04",
+   "b1-c11-09"
+  ]
+ },
+ {
+  "id": "b1-adj-nouns",
+  "level": "b1",
+  "group": "Adjectives",
+  "title": "Adjectives as nouns: der Angestellte, ein Angestellter",
+  "why": "Many words for people are adjectives used as nouns. They get a capital letter but keep the adjective endings.",
+  "headers": [
+   "Case",
+   "der (m)",
+   "ein (m)",
+   "die / eine (f)",
+   "plural (die)"
+  ],
+  "rows": [
+   [
+    "Nominative",
+    {
+     "t": "der Angestellte",
+     "g": "m"
+    },
+    {
+     "t": "ein Angestellter",
+     "g": "m"
+    },
+    {
+     "t": "die Angestellte",
+     "g": "f"
+    },
+    {
+     "t": "die Angestellten",
+     "g": "pl"
+    }
+   ],
+   [
+    "Accusative",
+    {
+     "t": "den Angestellten",
+     "g": "m"
+    },
+    {
+     "t": "einen Angestellten",
+     "g": "m"
+    },
+    {
+     "t": "die Angestellte",
+     "g": "f"
+    },
+    {
+     "t": "die Angestellten",
+     "g": "pl"
+    }
+   ],
+   [
+    "Dative",
+    {
+     "t": "dem Angestellten",
+     "g": "m"
+    },
+    {
+     "t": "einem Angestellten",
+     "g": "m"
+    },
+    {
+     "t": "der Angestellten",
+     "g": "f"
+    },
+    {
+     "t": "den Angestellten",
+     "g": "pl"
+    }
+   ],
+   [
+    "Genitive",
+    {
+     "t": "des Angestellten",
+     "g": "m"
+    },
+    {
+     "t": "eines Angestellten",
+     "g": "m"
+    },
+    {
+     "t": "der Angestellten",
+     "g": "f"
+    },
+    {
+     "t": "der Angestellten",
+     "g": "pl"
+    }
+   ]
+  ],
+  "notes": [
+   "Same endings as adjectives after der, after ein and without article (plural without article: Angestellte).",
+   "Typical words: Angestellte, Arbeitslose, Jugendliche, Reisende, Verwandte, Kranke, Befragte, Deutsche, Erwachsene, Vorgesetzte, Studierende.",
+   "Nationalities: der Deutsche / ein Deutscher is an adjective noun, but der Schweizer and der Österreicher are not (die Schweizer, no -n)."
+  ],
+  "examples": [
+   {
+    "de": "Ich kenne einen Angestellten im Rathaus.",
+    "en": "I know an employee at the town hall."
+   },
+   {
+    "de": "Viele Jugendliche fahren mit dem Rad.",
+    "en": "Many young people ride a bike."
+   }
+  ],
+  "videos": [
+   "yt:hf3CGRBV15s",
+   "yt:ZTXJBFFhkyM"
+  ],
+  "chapter": "B1 ch 11",
+  "lessons": [
+   "b1-c11-05",
+   "b1-c11-06",
+   "b1-c11-07",
+   "b1-c11-09"
+  ]
+ },
+ {
+  "id": "b1-adj-neuter",
+  "level": "b1",
+  "group": "Adjectives",
+  "title": "etwas Neues, nichts Besonderes: neuter adjective nouns",
+  "why": "After etwas, nichts, viel, wenig and alles an adjective becomes a neuter noun: capital letter and an adjective ending.",
+  "headers": [
+   "After …",
+   "Ending",
+   "Example"
+  ],
+  "rows": [
+   [
+    "etwas, nichts, viel, wenig, mehr",
+    {
+     "t": "capital + -es (nom/acc), -em (dat)",
+     "g": "n"
+    },
+    "etwas Neues, nichts Besonderes, mit etwas Neuem"
+   ],
+   [
+    "alles",
+    {
+     "t": "capital + -e",
+     "g": "n"
+    },
+    "alles Gute, alles Schöne"
+   ],
+   [
+    "das + superlative",
+    {
+     "t": "capital + -e",
+     "g": "n"
+    },
+    "das Beste, das Wichtigste"
+   ],
+   [
+    "das + adjective",
+    {
+     "t": "capital + -e",
+     "g": "n"
+    },
+    "das Typische"
+   ]
+  ],
+  "notes": [
+   "Always a capital letter.",
+   "Alles Gute! is a fixed greeting.",
+   "Spoken German often says was for etwas: Ich suche was Neues."
+  ],
+  "examples": [
+   {
+    "de": "Gibt es etwas Neues?",
+    "en": "Is there anything new?"
+   },
+   {
+    "de": "Das Beste an Leipzig ist der Park.",
+    "en": "The best thing about Leipzig is the park."
+   }
+  ],
+  "videos": [
+   "yt:_zxq6dkt_xE",
+   "yt:t2jLvRrDThM"
+  ],
+  "chapter": "B1 ch 11",
+  "lessons": [
+   "b1-c11-07",
+   "b1-c11-08"
+  ]
+ },
+ {
+  "id": "b1-relative-was-wo",
+  "level": "b1",
+  "group": "Pronouns",
+  "title": "Relative clauses with was and wo",
+  "why": "After alles, nichts, etwas, das and neuter superlatives the relative word is was; after a place it can be wo.",
+  "headers": [
+   "Before the comma",
+   "Relative word",
+   "Example"
+  ],
+  "rows": [
+   [
+    "alles, nichts, etwas, vieles, einiges",
+    "was",
+    "Alles, was ich brauche, ist hier."
+   ],
+   [
+    "das (= what)",
+    "was",
+    "Das, was du sagst, stimmt."
+   ],
+   [
+    "das Beste, das Schönste, das Erste",
+    "was",
+    "Das ist das Beste, was ich kenne."
+   ],
+   [
+    "a whole clause",
+    "was",
+    "Er ist nie da, was mich ärgert."
+   ],
+   [
+    "a place: die Stadt, der Ort",
+    "wo",
+    "Die Stadt, wo ich wohne, ist klein."
+   ],
+   [
+    "da, dort, überall, irgendwo",
+    "wo",
+    "Überall, wo es Wasser gibt, ist es schön."
+   ],
+   [
+    "a clear neuter noun",
+    "das",
+    "Das Haus, das ich suche, ist alt."
+   ]
+  ],
+  "notes": [
+   "Comma before, verb at the end.",
+   "was never changes its form.",
+   "wo means where (in der / in dem), not direction."
+  ],
+  "examples": [
+   {
+    "de": "Es gibt nichts, was er lieber mag, als zu kochen.",
+    "en": "There is nothing he likes more than cooking."
+   },
+   {
+    "de": "Wien ist die Stadt, wo Anna wohnt.",
+    "en": "Vienna is the city where Anna lives."
+   }
+  ],
+  "videos": [
+   "yt:XchW3E0kTPk",
+   "yt:uTtzEyKCGlo"
+  ],
+  "chapter": "B1 ch 11",
+  "lessons": [
+   "b1-c11-10",
+   "b1-c11-11",
+   "b1-c11-12"
   ]
  }
 ]
