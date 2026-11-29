@@ -2464,7 +2464,7 @@
     },
     {
      "title": "The WG group chat",
-     "body": "The WG plans the trip in a group chat. Read the messages and find every zu. You will see the seven verbs, a separable zu-form (anzurufen), a Perfekt sentence and a modal sentence without zu. Everything from this lesson sits in one conversation, like the chats you will read in real life.",
+     "body": "The WG plans the trip in a group chat. Read the messages and find every zu. You will see five of the seven verbs, a separable zu-form (anzurufen), a Perfekt sentence and a modal sentence without zu. Everything from this lesson sits in one conversation, like the chats you will read in real life.",
      "lead": "This is the last card of the lesson. The WG uses all the patterns together in one chat, and you can practise reading them in a real situation.",
      "examples": [
       {
@@ -3761,8 +3761,8 @@
      "lead": "You can now build every kind of zu-part. This card puts them into a pros-and-cons list for a hut holiday in Tirol, so you can practise giving reasons.",
      "examples": [
       {
-       "de": "Es ist ungewöhnlich, im Schlafsaal zu schlafen.",
-       "en": "It is unusual to sleep in a dormitory.",
+       "de": "Es ist günstig, im Schlafsaal zu schlafen.",
+       "en": "It is cheap to sleep in a dormitory.",
        "parts": [
         [
          "Es",
@@ -3773,7 +3773,7 @@
          "verb"
         ],
         [
-         "ungewöhnlich,",
+         "günstig,",
          "adjective"
         ],
         [
@@ -3900,7 +3900,7 @@
       ],
       "rows": [
        [
-        "Es ist ungewöhnlich, im Schlafsaal zu schlafen.",
+        "Es ist günstig, im Schlafsaal zu schlafen.",
         "Es ist nicht bequem, mit vielen Leuten in einem Zimmer zu schlafen."
        ],
        [
@@ -4075,7 +4075,7 @@
        ]
       }
      },
-     "more": "Read the talk like a football match with four players. First, only follow the story: who wants what? Then watch each player's moves. Mira uses Idee + zu. Ben uses Ich finde es + adjective + zu. Anna uses Ich finde es schön + zu and Es macht Spaß + zu. Ben finally uses Mut + zu. Leon uses Gelegenheit + zu and nicht leicht + zu. Last, count the little word zu: you should find it nine or ten times. Each zu has a verb right behind it. That is your safety net.",
+     "more": "Read the talk like a football match with four players. First, only follow the story: who wants what? Then watch each player's moves. Mira uses Idee + zu. Ben uses Ich finde es + adjective + zu. Anna uses Ich finde es schön + zu and Es macht Spaß + zu. Ben finally uses Mut + zu. Leon uses Gelegenheit + zu and nicht leicht + zu. Last, count the little word zu: you should find it ten times as a separate word, and twice inside a verb (loszufahren, mitzukommen). Each zu has a verb right behind it. That is your safety net.",
      "table": {
       "headers": [
        "who",
@@ -4639,7 +4639,7 @@
      "examples": [
       {
        "de": "Auf der Hütte sieht man den Sternenhimmel.",
-       "en": "On the hut you can see the starry sky."
+       "en": "At the hut you can see the starry sky."
       },
       {
        "de": "Der Sternenhimmel ist nachts sehr hell.",
@@ -4700,7 +4700,7 @@
       },
       {
        "de": "Mira möchte auf den Gipfel klettern.",
-       "en": "Mira wants to climb to the summit."
+       "en": "Mira would like to climb to the summit."
       }
      ],
      "forms": "die Gipfel"
@@ -4947,11 +4947,11 @@
      "lead": "Anna's two offers are on the table. Before we give any reasons, we read them and learn the labels that every offer uses: destination, length, meals, price and what costs extra.",
      "examples": [
       {
-       "de": "Das Reiseangebot „Strand & Stadt“ dauert sieben Nächte in Lissabon.",
-       "en": "The travel offer 'Beach & City' lasts seven nights in Lisbon.",
+       "de": "Die Reise „Strand & Stadt“ nach Lissabon dauert sieben Nächte.",
+       "en": "The trip 'Beach & City' to Lisbon lasts seven nights.",
        "parts": [
         [
-         "Das Reiseangebot „Strand & Stadt“",
+         "Die Reise „Strand & Stadt“ nach Lissabon",
          "subject"
         ],
         [
@@ -4959,12 +4959,8 @@
          "verb"
         ],
         [
-         "sieben Nächte",
+         "sieben Nächte.",
          "time"
-        ],
-        [
-         "in Lissabon.",
-         "place"
         ]
        ]
       },
@@ -5505,15 +5501,15 @@
     },
     {
      "title": "Comparing offers: reasons and opinions",
-     "body": "To compare, mix a comparative with a reason: Das Angebot A ist besser, weil die Verpflegung inklusive ist. To say what you think, use Ich glaube, dass … or Ich finde, dass … The verb goes to the end of the dass-clause, as before.",
+     "body": "To compare, mix a comparative with a reason: Angebot A ist besser, weil die Verpflegung inklusive ist. To say what you think, use Ich glaube, dass … or Ich finde, dass … The verb goes to the end of the dass-clause, as before.",
      "lead": "With the rule in place we start using it. Here we compare the two offers with a comparative plus a reason, and with a few ways to say what you think.",
      "examples": [
       {
-       "de": "Das Angebot A ist besser, weil die Verpflegung inklusive ist.",
+       "de": "Angebot A ist besser, weil die Verpflegung inklusive ist.",
        "en": "Offer A is better because the meals are included.",
        "parts": [
         [
-         "Das Angebot A",
+         "Angebot A",
          "subject"
         ],
         [
@@ -5788,11 +5784,11 @@
        ]
       },
       {
-       "de": "Die Buchung ist fest, weil Anna schon bezahlt hat.",
-       "en": "The booking is firm because Anna has already paid.",
+       "de": "Die Reise ist fest gebucht, weil Anna schon bezahlt hat.",
+       "en": "The trip is firmly booked because Anna has already paid.",
        "parts": [
         [
-         "Die Buchung",
+         "Die Reise",
          "subject"
         ],
         [
@@ -5800,8 +5796,8 @@
          "verb"
         ],
         [
-         "fest,",
-         "adjective"
+         "fest gebucht,",
+         "verb2"
         ],
         [
          "weil",
@@ -5884,7 +5880,7 @@
        [
         "die Stornogebühr",
         "cancellation fee",
-        "Die Stornogebühr kostet 50 Euro."
+        "Die Stornogebühr beträgt 50 Euro."
        ],
        [
         "die Ermäßigung",
@@ -6373,7 +6369,7 @@
       "book early"
      ],
      "answer": 2,
-     "hint": "Früh means early.",
+     "hint": "Look at the first part of the word.",
      "explanation": "Frühbucher = early booker.",
      "grammar": false
     }
@@ -6503,8 +6499,8 @@
      "en": "booking",
      "examples": [
       {
-       "de": "Die Buchung ist fest.",
-       "en": "The booking is firm."
+       "de": "Die Reise ist fest gebucht.",
+       "en": "The trip is firmly booked."
       },
       {
        "de": "Anna hat die Buchung gestern gemacht.",
@@ -6533,8 +6529,8 @@
      "en": "cancellation fee",
      "examples": [
       {
-       "de": "Die Stornogebühr kostet 50 Euro.",
-       "en": "The cancellation fee costs 50 euros."
+       "de": "Die Stornogebühr beträgt 50 Euro.",
+       "en": "The cancellation fee is 50 euros."
       },
       {
        "de": "Wenn wir stornieren, zahlen wir eine Stornogebühr.",
@@ -6552,7 +6548,7 @@
        "en": "If you book early, you get an early-booking discount."
       },
       {
-       "de": "Der Frühbucherrabatt ist 10 Prozent.",
+       "de": "Der Frühbucherrabatt beträgt 10 Prozent.",
        "en": "The early-booking discount is 10 percent."
       }
      ],
@@ -6922,7 +6918,7 @@
         ],
         [
          "nehmen.",
-         "verbend"
+         "verb2"
         ]
        ]
       }
@@ -8410,7 +8406,7 @@
       },
       {
        "de": "Die Flugzeit ist kurz, aber die Fahrt zum Flughafen dauert lange.",
-       "en": "The flight time is short, but the trip to the airport takes long."
+       "en": "The flight time is short, but the trip to the airport takes a long time."
       }
      ],
      "forms": "die Flugzeiten"
@@ -8425,7 +8421,7 @@
       },
       {
        "de": "Wir haben ein Abteil im Nachtzug.",
-       "en": "We have a compartment in the night train."
+       "en": "We have a compartment on the night train."
       }
      ],
      "forms": "die Abteile"
@@ -9289,8 +9285,8 @@
     },
     {
      "title": "Mira in Innsbruck: the talk",
-     "body": "Mira visits the Touristeninformation in Innsbruck and speaks Sie. Listen for the four facts: time, price, place, condition. Notice which polite questions she uses and how the employee answers with wenn and weil. Read the talk twice: first for meaning, then to find every verb at the end.",
-     "lead": "Now everything comes together in one talk: the greeting, polite questions, the answers with wenn and weil, and a recommendation at the end.",
+     "body": "Mira visits the Touristeninformation in Innsbruck and speaks Sie. Listen for the four facts: time, price, place, condition. Notice which polite questions she uses and how the employee answers with dann and weil. Read the talk twice: first for meaning, then to find every verb at the end.",
+     "lead": "Now everything comes together in one talk: the greeting, polite questions, the answers, a reason with weil and a recommendation at the end.",
      "examples": [
       {
        "de": "Guten Tag! Ich möchte mich nach Wanderungen erkundigen.",
@@ -9554,7 +9550,7 @@
       },
       {
        "de": "Danke! Was können Sie mir empfehlen?",
-       "en": "Mira: Thanks! What can you recommend to me?",
+       "en": "Mira: Thanks! What can you recommend?",
        "parts": [
         [
          "Danke!",
@@ -9766,7 +9762,7 @@
       },
       {
        "de": "Was können Sie mir empfehlen?",
-       "en": "What can you recommend to me?",
+       "en": "What can you recommend?",
        "parts": [
         [
          "Was",
@@ -9946,7 +9942,7 @@
       "a hiking trail"
      ],
      "answer": 2,
-     "hint": "Wandern means to hike, and Weg means path.",
+     "hint": "Look for the verb hidden in the first part of the word.",
      "explanation": "der Wanderweg = hiking trail.",
      "grammar": false
     }
@@ -10260,7 +10256,7 @@
       },
       {
        "de": "Ist das Restaurant empfehlenswert?",
-       "en": "Is the restaurant worth recommending?"
+       "en": "Can you recommend the restaurant?"
       }
      ]
     },
@@ -10501,7 +10497,7 @@
       },
       {
        "de": "Leon schläft lange, weil er müde ist.",
-       "en": "Leon sleeps long because he is tired.",
+       "en": "Leon sleeps in because he is tired.",
        "parts": [
         [
          "Leon",
@@ -10624,7 +10620,7 @@
       },
       {
        "de": "Wir sind fit, obwohl wir früh aufgestanden sind.",
-       "en": "We are fit although we got up early.",
+       "en": "We feel fresh although we got up early.",
        "parts": [
         [
          "Wir",
@@ -10932,7 +10928,7 @@
      "examples": [
       {
        "de": "Es ist neblig, trotzdem steigen wir auf.",
-       "en": "It is foggy, still we climb up.",
+       "en": "It is foggy, but we climb up anyway.",
        "parts": [
         [
          "Es",
@@ -11029,7 +11025,7 @@
       "text": "In everyday talk you sometimes hear obwohl alone at the start of a new sentence, as a correction of yourself: Ich komme mit. Obwohl, ich habe keine Zeit. Here the word order after obwohl is normal. This is spoken German only. In writing and in exams, obwohl always sends the verb to the end of its clause.",
       "example": {
        "de": "Ich komme mit. Obwohl, ich habe keine Zeit.",
-       "en": "I am coming along. Although, I have no time.",
+       "en": "I am coming along. Then again, I have no time.",
        "parts": [
         [
          "Ich",
@@ -11247,7 +11243,7 @@
      "lead": "Now everything comes together in a real conversation. Read it once for the story, then again to find every obwohl, trotzdem and weil, and the two useful phrases for a hard day.",
      "examples": [
       {
-       "de": "Der Nebel ist dick, aber wir steigen weiter auf.",
+       "de": "Der Nebel ist dicht, aber wir steigen weiter auf.",
        "en": "The fog is thick, but we are climbing on.",
        "parts": [
         [
@@ -11259,7 +11255,7 @@
          "verb"
         ],
         [
-         "dick,",
+         "dicht,",
          "other"
         ],
         [
@@ -11352,7 +11348,7 @@
      },
      "more": "Read the dialogue like a small play. Two friends, one decision. Mira does not want to stop, Leon worries about the blister, and in the end the sun decides. Underline every verb at the end of a clause, and write down the sentences that start with obwohl. Then cover the German and say them from the English. After the second reading the order stops feeling strange.",
      "steps": [
-      "Leon: Der Nebel wird immer dicker. Sollen wir umkehren?",
+      "Leon: Der Nebel wird immer dichter. Sollen wir umkehren?",
       "Mira: Nein, noch nicht. Obwohl es neblig ist, sehen wir den Weg gut.",
       "Leon: Du gehst so langsam. Hast du eine Blase?",
       "Mira: Ja, weil die Wanderschuhe neu sind. Halb so schlimm, ich gehe weiter.",
@@ -11788,11 +11784,11 @@
      "examples": [
       {
        "de": "Du hast dein Handy vergessen? Halb so schlimm.",
-       "en": "You forgot your phone? Not that bad."
+       "en": "You forgot your phone? No big deal."
       },
       {
        "de": "Halb so schlimm, wir haben Zeit.",
-       "en": "Not that bad, we have time."
+       "en": "No big deal, we have time."
       }
      ]
     },
@@ -12217,7 +12213,7 @@
         ],
         [
          "geklaut.",
-         "verbend"
+         "verb2"
         ]
        ]
       }
@@ -12538,7 +12534,7 @@
       }
      ],
      "deeper": {
-      "text": "Word building helps you remember. Abenteuer (adventure) becomes abenteuerlich with -lich. vergessen becomes vergesslich (forgetful), and with un- it becomes unvergesslich: not forgettable. So the picture is in the word. Be careful with the ending: after ein, the adjective gets -er in the nominative masculine: ein unvergesslicher Urlaub, but Der Urlaub war unvergesslich without ending.",
+      "text": "Word building helps you remember. Abenteuer (adventure) becomes abenteuerlich with -lich. vergessen gives two words that look alike: vergesslich (forgetful, a person who forgets things) and unvergesslich (unforgettable, something nobody forgets). Do not mix them up. Be careful with the ending: after ein, the adjective gets -er in the nominative masculine: ein unvergesslicher Urlaub, but Der Urlaub war unvergesslich without ending.",
       "example": {
        "de": "Der Urlaub war unvergesslich.",
        "en": "The holiday was unforgettable.",
@@ -12713,10 +12709,10 @@
       }
      ],
      "deeper": {
-      "text": "A Fundbüro is an official office. In German-speaking countries, cities and train companies run one, and honest finders bring things there. Owners get them back if they describe the object well. That is why Ben asked the same day: Hat jemand einen Rucksack gebracht? Abroad you cannot always count on that, so the happy ending is even better.",
+      "text": "A Fundbüro is an official office. In German-speaking countries, cities and train companies run one, and honest finders bring things there. Owners get them back if they describe the object well. That is why Ben asked the same day: Hat jemand einen Rucksack abgegeben? Abroad you cannot always count on that, so the happy ending is even better.",
       "example": {
-       "de": "Hat jemand einen Rucksack gebracht?",
-       "en": "Has someone brought a rucksack?",
+       "de": "Hat jemand einen Rucksack abgegeben?",
+       "en": "Has anyone handed in a rucksack?",
        "parts": [
         [
          "Hat",
@@ -12731,20 +12727,20 @@
          "object"
         ],
         [
-         "gebracht?",
+         "abgegeben?",
          "verb2"
         ]
        ]
       }
      },
-     "more": "Read the story like a film with five scenes: sun, café, police, phone call, happy end. After the first reading, close the text and tell the five scenes in your own words, even in short sentences. After the second reading, find the five verbs that are at the end of a clause with a conjunction. This is how you notice patterns without a grammar lecture.",
+     "more": "Read the story like a film with five scenes: sun, café, police, phone call, happy end. After the first reading, close the text and tell the five scenes in your own words, even in short sentences. After the second reading, find the four verbs that are at the end of a clause with a conjunction. This is how you notice patterns without a grammar lecture.",
      "steps": [
-      "Ben und Anna sind im Juni nach Lissabon geflogen.",
+      "Ben und Anna sind im Juli nach Lissabon geflogen.",
       "Ben hat einen Sonnenbrand bekommen, weil er zu lange in der Sonne gelegen hat.",
       "Obwohl Ben einen Sonnenbrand hatte, ist er am Abend in die Altstadt gegangen.",
       "Als er im Café war, hat jemand seinen Rucksack gestohlen.",
       "Da der Reisepass im Rucksack war, ist Ben sofort zur Polizei gegangen. Dort hat er Anzeige erstattet.",
-      "Am nächsten Tag hat das Fundbüro angerufen: Jemand hat den Rucksack gefunden und gebracht! Zum Glück war alles noch da.",
+      "Am nächsten Tag hat das Fundbüro angerufen: Jemand hat den Rucksack gefunden und abgegeben! Zum Glück war alles noch da.",
       "Ben war erleichtert. Es war ein Missgeschick, aber am Ende war es ein unvergesslicher Urlaub."
      ]
     },
@@ -13071,7 +13067,7 @@
      "prompt": "Der Plan ___ schiefgegangen.",
      "options": [
       "hat",
-      "war",
+      "wird",
       "ist"
      ],
      "answer": 2,
@@ -13256,7 +13252,7 @@
      "examples": [
       {
        "de": "Das ist mir peinlich.",
-       "en": "That is embarrassing for me."
+       "en": "I am embarrassed about that."
       },
       {
        "de": "Es war peinlich, den Schlüssel zu vergessen.",
@@ -14271,7 +14267,7 @@
       "Wanne"
      ],
      "answer": 0,
-     "hint": "Dank sounds like the English thank.",
+     "hint": "Listen for a k right after the ng sound.",
      "explanation": "Dank has [ŋk], dann has [n].",
      "grammar": false
     },
@@ -14388,7 +14384,7 @@
     },
     {
      "type": "build",
-     "prompt": "Build: Although the train is late, we make it.",
+     "prompt": "Build: Although the train is late, we will make it.",
      "tokens": [
       "schaffen",
       "Obwohl",
@@ -14670,12 +14666,12 @@
      "en": "We ask for your understanding.",
      "examples": [
       {
-       "de": "Der Zug ist später. Wir bitten um Verständnis.",
-       "en": "The train is later. We ask for your understanding."
+       "de": "Der Zug kommt später. Wir bitten um Verständnis.",
+       "en": "The train is arriving later. We ask for your understanding."
       },
       {
        "de": "Wir bitten um Verständnis für die Verspätung.",
-       "en": "We ask for your understanding for the delay."
+       "en": "We ask for your understanding regarding the delay."
       }
      ]
     }
@@ -14689,7 +14685,7 @@
     "examples": [
      "Der Zug nach Innsbruck hat 25 Minuten Verspätung. Er fährt von Gleis 11. Grund ist eine Störung.",
      "Wenn mein Zug Verspätung hat, warte ich, weil es keinen anderen Zug gibt. Obwohl ich müde bin, bleibe ich ruhig.",
-     "Achtung, danke, ich singe gern. Mein Bruder ist krank."
+     "Achtung, danke! Ich singe nicht gern, wenn ich krank bin."
     ]
    },
    "retrieval": [
@@ -14751,7 +14747,7 @@
    "grammar": {
     "topic": "Alm culture; da, weil, obwohl and zu in use",
     "point": "No new grammar today: you use what you know. Reasons with weil or da (verb at the end), contrasts with obwohl (verb at the end), and zu + infinitive after Lust haben or Es ist schwer. The Alm always takes auf: auf der Alm (where?), auf die Alm (where to?).",
-    "oneLine": "Obwohl die Arbeit hart ist, möchte Mira den Sommer auf der Alm verbringen.",
+    "oneLine": "Obwohl die Arbeit hart ist, möchte Mira zwei Wochen auf der Alm verbringen.",
     "mistake": {
      "wrong": "Mira arbeitet in der Alm.",
      "right": "Mira arbeitet auf der Alm.",
@@ -14822,8 +14818,8 @@
        "why": "You know this: Es ist + adjective + zu (lesson 3)."
       },
       {
-       "de": "Obwohl die Arbeit hart ist, möchte Mira den Sommer auf der Alm verbringen.",
-       "en": "Although the work is hard, Mira wants to spend the summer on the Alm.",
+       "de": "Obwohl die Arbeit hart ist, möchte Mira zwei Wochen auf der Alm verbringen.",
+       "en": "Although the work is hard, Mira would like to spend two weeks on the Alm.",
        "parts": [
         [
          "Obwohl",
@@ -14850,8 +14846,8 @@
          "subject"
         ],
         [
-         "den Sommer",
-         "object"
+         "zwei Wochen",
+         "time"
         ],
         [
          "auf der Alm",
@@ -15582,7 +15578,7 @@
     },
     {
      "title": "Leon visits: pros and cons",
-     "body": "Leon comes up for a day. He wants to become a cook, so he loves the fresh cheese. Read the dialogue and find one pro and one con for each of them. Listen for zu after a noun or adjective, da with a known reason and obwohl with a contrast.",
+     "body": "Leon comes up for a day. He loves good food, so the fresh cheese is a highlight for him. Read the dialogue and find one pro and one con for each of them. Listen for zu after a noun or adjective, da with a known reason and obwohl with a contrast.",
      "lead": "To finish, two friends discuss the Alm. Leon sees the cheese, Mira sees the work. Their dialogue mixes all the patterns of the chapter, so read it twice.",
      "steps": [
       "Leon: Grüß Gott, Mira! Wow, die Aussicht ist ja wunderschön!",
@@ -15865,7 +15861,7 @@
       "She guides tourists through a city."
      ],
      "answer": 0,
-     "hint": "Look at the table on the first card.",
+     "hint": "Look at the table on the card What is an Alm?",
      "explanation": "Die Sennerin hütet die Kühe, melkt sie und macht Käse.",
      "grammar": false
     },
@@ -15940,7 +15936,7 @@
       "Electricity is very expensive."
      ],
      "answer": 1,
-     "hint": "nur wenig = only a little.",
+     "hint": "Look at the word nur: none, or some?",
      "explanation": "nur wenig Strom = only a little electricity.",
      "grammar": false
     },
@@ -16111,8 +16107,8 @@
        "en": "The dairywoman looks after the cows."
       },
       {
-       "de": "Mira hat den ganzen Sommer Kühe gehütet.",
-       "en": "Mira looked after cows all summer."
+       "de": "Mira hat zwei Wochen lang Kühe gehütet.",
+       "en": "Mira looked after cows for two weeks."
       }
      ]
     },
@@ -16364,7 +16360,7 @@
      "steps": [
       "Überschrift: Eine Woche Lissabon: Sonne, Straßenbahn und Kunst",
       "Einleitung: Im Juli war ich mit Ben eine Woche in Lissabon. Heute möchte ich euch von unserer Reise erzählen.",
-      "Höhepunkt 1: Mit der alten gelben Straßenbahn 28 sind wir durch die Altstadt gefahren. Das war ein toller Eindruck!",
+      "Höhepunkt 1: Mit der alten gelben Straßenbahn 28 sind wir durch die Altstadt gefahren. Die Altstadt hat einen tollen Eindruck auf mich gemacht!",
       "Höhepunkt 2: Obwohl ich schon viele Museen kenne, war das Kunstmuseum am Fluss atemberaubend.",
       "Tipp: Mein Geheimtipp: Es lohnt sich, abends zu einem Aussichtspunkt zu gehen.",
       "Schluss: Mein Fazit: Lissabon ist lohnenswert! Wart ihr schon einmal dort? Schreibt es in die Kommentare!"
@@ -16786,10 +16782,10 @@
       }
      ],
      "deeper": {
-      "text": "Es lohnt sich, … zu … and lohnenswert say the same thing: something is worth the effort. With a noun you use the short sentence: Die Gästekarte lohnt sich. With an action you need zu: Es lohnt sich, die Gästekarte zu kaufen. Careful with zu früh: here zu is not the infinitive word but means too. Es ist zu früh means it is too early.",
+      "text": "Es lohnt sich, … zu … and lohnenswert say the same thing: something is worth the effort. With a noun you use the short sentence: Die Seilbahnkarte lohnt sich. With an action you need zu: Es lohnt sich, die Seilbahnkarte zu kaufen. Careful with zu früh: here zu is not the infinitive word but means too. Es ist zu früh means it is too early.",
       "example": {
-       "de": "Es lohnt sich, die Gästekarte zu kaufen.",
-       "en": "It is worth buying the guest card.",
+       "de": "Es lohnt sich, die Seilbahnkarte zu kaufen.",
+       "en": "It is worth buying the cable car ticket.",
        "parts": [
         [
          "Es",
@@ -16804,7 +16800,7 @@
          "reflexive"
         ],
         [
-         "die Gästekarte",
+         "die Seilbahnkarte",
          "object"
         ],
         [
@@ -17082,7 +17078,7 @@
       }
      ],
      "deeper": {
-      "text": "Many Austrian holiday regions give guests a free Gästekarte when they stay overnight. What it includes depends on the region: often buses, sometimes cable cars, museums or discounts. So the honest answer to Lohnt sich die Gästekarte? is often: Das kommt darauf an (it depends). It is a useful, very German answer when you are not sure, and you can add a wenn clause.",
+      "text": "Many Austrian holiday regions give guests a free Gästekarte when they stay overnight. What it includes depends on the region: often buses, sometimes cable cars, museums or discounts. So the honest answer to Lohnt sich die Gästekarte? is often: Das kommt darauf an (it depends). It is a useful, very German answer when you are not sure, and you can add a wenn clause or a question word with the verb at the end.",
       "example": {
        "de": "Das kommt darauf an, wie lange ihr bleibt.",
        "en": "It depends on how long you stay.",
@@ -17216,7 +17212,7 @@
       }
      ],
      "deeper": {
-      "text": "Experienced bloggers write the Schluss with Mein Fazit and then zusammenfassen in one sentence: what was best, and for whom the trip is right. A useful frame is: … ist perfekt für Leute, die … The relative clause from A2 tells the reader in one line if the trip is for them. It is short, honest and helps readers decide.",
+      "text": "Experienced bloggers write the Schluss with Mein Fazit and then sum up in one sentence: what was best, and for whom the trip is right. A useful frame is: … ist perfekt für Leute, die … The relative clause from A2 tells the reader in one line if the trip is for them. It is short, honest and helps readers decide.",
       "example": {
        "de": "Wien ist perfekt für Leute, die Kunst und Kaffee lieben.",
        "en": "Vienna is perfect for people who love art and coffee.",
@@ -17501,8 +17497,8 @@
      "forms": "die Eindrücke",
      "examples": [
       {
-       "de": "Das war ein toller Eindruck.",
-       "en": "That was a great impression."
+       "de": "Lissabon hat einen tollen Eindruck auf mich gemacht.",
+       "en": "Lisbon made a great impression on me."
       },
       {
        "de": "Ich habe viele Eindrücke gesammelt.",
@@ -17593,8 +17589,8 @@
        "en": "The trip is worthwhile."
       },
       {
-       "de": "Lissabon ist eine lohnenswerte Reise.",
-       "en": "Lisbon is a worthwhile trip."
+       "de": "Eine Reise nach Lissabon ist lohnenswert.",
+       "en": "A trip to Lisbon is worthwhile."
       }
      ]
     },
@@ -18325,7 +18321,7 @@
     },
     {
      "title": "Meeting people abroad",
-     "body": "Travelling means meeting people. Some stay with a Gastfamilie, some just talk to locals. Often the Gastfreundschaft is great, but sometimes there is a small Kulturschock. Ben remembers his first months in Berlin: dinner at six, shops closed on Sunday. And it was hard to make himself understood, although he had learned some German.",
+     "body": "Travelling means meeting people. Some stay with a Gastfamilie, some just talk to locals. Often the Gastfreundschaft is great, but sometimes there is a small Kulturschock. Ben remembers his first months in Germany: dinner at six, shops closed on Sunday. And it was hard to make himself understood, although he speaks English.",
      "lead": "Trips are not only places but also people. This card gives you the words for encounters abroad, and you will see zu and obwohl tell Ben's story of arriving in Germany.",
      "examples": [
       {
@@ -18448,7 +18444,7 @@
       ]
      },
      "deeper": {
-      "text": "Ben's surprises are real differences. In Spain many people eat dinner at nine or ten in the evening; in Germany six or seven is common. And in Germany most shops are closed on Sundays by law, so people buy food on Saturday. In Berlin small kiosks called Spätis stay open. fremd has two sides: Ich bin hier fremd means I am not from here.",
+      "text": "Ben's surprises are real differences. In Spain many people eat dinner at nine or ten in the evening; in Germany six or seven is common. And in Germany most shops are closed on Sundays by law, so people buy food on Saturday. In Berlin small kiosks called Spätis stay open. fremd has two sides: a place or a thing can be fremd (foreign, strange), and a person can be fremd: Ich bin hier fremd means I am not from here.",
       "example": {
        "de": "Entschuldigung, ich bin hier fremd.",
        "en": "Excuse me, I am not from here.",
@@ -18485,7 +18481,7 @@
      "steps": [
       "Anna: Lissabon war wunderschön! Mein Highlight war das Kunstmuseum am Fluss.",
       "Ben: Und mein Problem war der Rucksack. Jemand hat ihn gestohlen, aber zum Glück war er später im Fundbüro.",
-      "Mira: Obwohl ich jeden Tag um fünf aufgestanden bin, war die Alm mein schönster Sommer!",
+      "Mira: Obwohl ich jeden Tag um fünf aufgestanden bin, war die Zeit auf der Alm wunderschön!",
       "Leon: Mein Tipp: Es lohnt sich, auf der Alm Käse zu probieren. Ich habe Lust, selbst Käse zu machen.",
       "Anna: Und ich habe schon wieder Fernweh.",
       "Ben: Nächstes Jahr haben wir vor, alle zusammen ans Meer zu fahren.",
@@ -18496,8 +18492,8 @@
      ],
      "examples": [
       {
-       "de": "Obwohl ich jeden Tag um fünf aufgestanden bin, war die Alm mein schönster Sommer!",
-       "en": "Although I got up at five every day, the Alm was my best summer!",
+       "de": "Obwohl ich jeden Tag um fünf aufgestanden bin, war die Zeit auf der Alm wunderschön!",
+       "en": "Although I got up at five every day, my time on the Alm was wonderful!",
        "parts": [
         [
          "Obwohl",
@@ -18524,12 +18520,12 @@
          "verb"
         ],
         [
-         "die Alm",
+         "die Zeit auf der Alm",
          "subject"
         ],
         [
-         "mein schönster Sommer!",
-         "object"
+         "wunderschön!",
+         "adjective"
         ]
        ]
       },
@@ -18644,7 +18640,7 @@
      "examples": [
       {
        "de": "Meine Traumreise geht nach Japan.",
-       "en": "My dream trip goes to Japan.",
+       "en": "My dream trip is to Japan.",
        "parts": [
         [
          "Meine Traumreise",
@@ -18953,7 +18949,7 @@
       "Welcome back!"
      ],
      "answer": 2,
-     "hint": "zurück = back.",
+     "hint": "Think about when you say it: before or after a trip?",
      "explanation": "Willkommen zurück! = Welcome back!",
      "grammar": false
     },
@@ -19047,7 +19043,7 @@
      "examples": [
       {
        "de": "Im Frühling kommt die Reiselust.",
-       "en": "In spring the desire to travel comes."
+       "en": "In spring the urge to travel arrives."
       },
       {
        "de": "Anna hat viel Reiselust.",
@@ -19062,7 +19058,7 @@
      "examples": [
       {
        "de": "Meine Traumreise geht nach Japan.",
-       "en": "My dream trip goes to Japan."
+       "en": "My dream trip is to Japan."
       },
       {
        "de": "Was ist deine Traumreise?",
@@ -19122,7 +19118,7 @@
      "examples": [
       {
        "de": "Wir haben uns mit Händen und Füßen verständigt.",
-       "en": "We made ourselves understood with hands and feet."
+       "en": "We made ourselves understood with gestures (literally: with hands and feet)."
       },
       {
        "de": "Es war schwer, mich zu verständigen.",
@@ -19166,7 +19162,7 @@
      "examples": [
       {
        "de": "Ben vermisst die Sonne von Madrid.",
-       "en": "Ben misses the sun of Madrid."
+       "en": "Ben misses the Madrid sun."
       },
       {
        "de": "Ich vermisse meine Familie.",
@@ -19676,7 +19672,7 @@
     "free": {
      "prompt": "Mein Traumurlaub: write a message to the WG (80 to 130 words). Say what type of holiday-maker you are, what you feel like doing, and what you find important or boring. Use at least three zu-sentences, one separable zu-form (for example mitzunehmen) and one sentence with weil. Start with „Hallo zusammen,“ and a small letter on the next line; end with „Liebe Grüße“ and your name on the next line.",
      "minWords": 80,
-     "model": "Hallo zusammen,\nich habe den Test auch gemacht, und ich bin eher der Naturtyp. Im Sommer habe ich Lust, in den Bergen zu wandern und auf einer Hütte zu schlafen. Es ist schön, morgens früh aufzustehen und den Sonnenaufgang zu sehen. Ich finde es langweilig, den ganzen Tag am Strand zu liegen, weil ich nicht gern still sitze. Aber ein Tag am See ist für mich auch okay. Ich habe vor, gute Wanderschuhe zu kaufen. Vergesst nicht, eine Regenjacke mitzunehmen, weil es in den Bergen oft regnet! Wir können auch einen Tag in München bleiben. Dann hat Anna die Gelegenheit, ins Museum zu gehen.\nLiebe Grüße\nLeon",
+     "model": "Hallo zusammen,\nich habe den Test auch gemacht. Ich bin der Aktivtyp, aber ich mag auch die Ruhe in den Bergen. Im Sommer habe ich Lust, in den Bergen zu wandern und auf einer Hütte zu schlafen. Es ist schön, morgens früh aufzustehen und den Sonnenaufgang zu sehen. Ich finde es langweilig, den ganzen Tag am Strand zu liegen, weil ich nicht gern still sitze. Aber ein Tag am See ist für mich auch okay. Ich habe vor, gute Wanderschuhe zu kaufen. Vergesst nicht, eine Regenjacke mitzunehmen, weil es in den Bergen oft regnet! Wir können auch einen Tag in München bleiben. Dann hat Anna die Gelegenheit, ins Museum zu gehen.\nLiebe Grüße\nLeon",
      "checks": [
       {
        "label": "uses at least three zu-infinitives",
@@ -19874,7 +19870,7 @@
    },
    "listening": {
     "title": "In der Touristeninformation Innsbruck",
-    "script": "Mitarbeiterin: Guten Tag! Wie kann ich Ihnen helfen?\nMira: Guten Tag! Ich möchte mich nach der Seilbahn erkundigen. Können Sie mir sagen, wann sie morgens fährt?\nMitarbeiterin: Die erste Seilbahn fährt um halb neun, die letzte um fünf Uhr nachmittags.\nMira: Und wissen Sie, was eine Fahrt kostet?\nMitarbeiterin: Hin und zurück kostet sie 38 Euro. Aber haben Sie eine Gästekarte?\nMira: Ja, die habe ich vom Hotel bekommen.\nMitarbeiterin: Wunderbar! Wenn Sie eine Gästekarte haben, zahlen Sie nur die Hälfte.\nMira: Super. Mein Freund und ich wandern gern. Gibt es auch eine Führung?\nMitarbeiterin: Ja, jeden Mittwoch gibt es eine geführte Wanderung. Der Ausgangspunkt ist oben an der Seilbahn.\nMira: Können Sie mir sagen, wie lange die Wanderung dauert?\nMitarbeiterin: Etwa vier Stunden. Da es oben oft kalt ist, brauchen Sie eine warme Jacke.\nMira: Haben Sie einen Prospekt über die Wanderwege?\nMitarbeiterin: Bitte schön, der ist kostenlos.\nMira: Vielen Dank für Ihre Hilfe!",
+    "script": "Mitarbeiterin: Guten Tag! Wie kann ich Ihnen helfen?\nMira: Guten Tag! Ich möchte mich nach der Seilbahn erkundigen. Können Sie mir sagen, wann sie morgens fährt?\nMitarbeiterin: Die erste Seilbahn fährt um halb neun, die letzte um fünf Uhr nachmittags.\nMira: Und wissen Sie, was eine Fahrt kostet?\nMitarbeiterin: Hin und zurück kostet sie 38 Euro. Aber haben Sie eine Gästekarte?\nMira: Ja, die habe ich vom Hotel bekommen.\nMitarbeiterin: Wunderbar! Wenn Sie eine Gästekarte haben, ist die Fahrt kostenlos.\nMira: Super. Mein Freund und ich wandern gern. Gibt es auch eine Führung?\nMitarbeiterin: Ja, jeden Mittwoch gibt es eine geführte Wanderung. Der Ausgangspunkt ist oben an der Seilbahn.\nMira: Können Sie mir sagen, wie lange die Wanderung dauert?\nMitarbeiterin: Etwa vier Stunden. Da es oben oft kalt ist, brauchen Sie eine warme Jacke.\nMira: Haben Sie einen Prospekt über die Wanderwege?\nMitarbeiterin: Bitte schön, der ist kostenlos.\nMira: Vielen Dank für Ihre Hilfe!",
     "questions": [
      {
       "type": "choice",
@@ -19949,9 +19945,9 @@
        "It is free.",
        "Nothing."
       ],
-      "answer": 0,
+      "answer": 1,
       "hint": "Listen to the wenn-sentence.",
-      "explanation": "Wenn Sie eine Gästekarte haben, zahlen Sie nur die Hälfte.",
+      "explanation": "Wenn Sie eine Gästekarte haben, ist die Fahrt kostenlos.",
       "grammar": true
      },
      {
@@ -20146,7 +20142,7 @@
     "free": {
      "prompt": "Write an email (80 to 130 words) to a Touristeninformation. Use Sie. Start with Sehr geehrte Damen und Herren, and end with Mit freundlichen Grüßen (no comma). Ask at least two polite indirect questions (Können Sie mir sagen, wann …? / … ob …?), give one reason with weil or da, and use one wenn-clause.",
      "minWords": 80,
-     "model": "Sehr geehrte Damen und Herren,\n\nmeine Freundin und ich machen im Juli Urlaub in Innsbruck, und wir möchten uns nach Wanderungen erkundigen. Können Sie mir sagen, wann die Seilbahn morgens fährt? Wir möchten früh losgehen, weil es mittags oft heiß ist. Ich möchte auch wissen, ob es eine geführte Wanderung gibt und wie lange sie dauert. Da wir kein Auto haben, ist die Anfahrt mit dem Bus für uns wichtig. Wenn es einen Prospekt über die Wanderwege gibt, schicken Sie ihn mir bitte. Ist die Seilbahn mit der Gästekarte kostenlos?\n\nVielen Dank für Ihre Hilfe.\n\nMit freundlichen Grüßen\nMira",
+     "model": "Sehr geehrte Damen und Herren,\n\nein Freund und ich machen im Juli Urlaub in Innsbruck, und wir möchten uns nach Wanderungen erkundigen. Können Sie mir sagen, wann die Seilbahn morgens fährt? Wir möchten früh losgehen, weil es mittags oft heiß ist. Ich möchte auch wissen, ob es eine geführte Wanderung gibt und wie lange sie dauert. Da wir kein Auto haben, ist die Anfahrt mit dem Bus für uns wichtig. Wenn es einen Prospekt über die Wanderwege gibt, schicken Sie ihn mir bitte. Ist die Seilbahn mit der Gästekarte kostenlos?\n\nVielen Dank für Ihre Hilfe.\n\nMit freundlichen Grüßen\nMira",
      "checks": [
       {
        "label": "asks at least two polite indirect questions (wann/wo/wie/ob/was … verb at the end)",
@@ -20187,7 +20183,7 @@
    "day": 3,
    "reading": {
     "title": "Unser Tag am Gipfel",
-    "text": "Unser Tag am Gipfel\n\nInnsbruck, Samstag, 21 Uhr\n\nLiebes Tagebuch,\ngestern war die Reise ein bisschen chaotisch. In München hatte unser Zug 25 Minuten Verspätung, weil es eine Störung gab. Obwohl wir lange gewartet haben, haben wir den letzten Bus nach Innsbruck noch geschafft. Halb so schlimm!\n\nHeute Morgen sind wir um sechs Uhr aufgestanden, da Gewitter in den Bergen oft am Nachmittag kommen. Als wir losgegangen sind, hat es leicht geregnet. Die Wettervorhersage war eigentlich gut, trotzdem war der Himmel grau. Der Aufstieg war steil und der Weg war rutschig. Nach zwei Stunden war es plötzlich so neblig, dass wir fast nichts gesehen haben.\n\nDann hat Mira gesagt: „Ich habe eine Blase.“ Ihre Wanderschuhe sind neu, deshalb tun ihr die Füße weh. Ich wollte umkehren, aber Mira wollte weitergehen. Wir haben eine Pause gemacht, Tee getrunken und ein Pflaster auf die Blase geklebt. Obwohl Mira Schmerzen hatte, hat sie gelacht und gesagt: „Wir schaffen das!“\n\nEine Stunde später ist der Nebel weggegangen. Zum Glück! Als wir am Gipfel angekommen sind, hat die Sonne geschienen. Der Blick auf die Berge war unvergesslich. Am Gipfelkreuz haben wir Fotos gemacht und unsere Brote gegessen.\n\nDer Abstieg war leichter, aber sehr lang. Jetzt sitzen wir in einer Hütte, essen Suppe und sind erschöpft. Morgen habe ich bestimmt Muskelkater. Obwohl der Tag anstrengend war, war es der schönste Tag der Reise.\n\nLeon",
+    "text": "Unser Tag am Gipfel\n\nTirol, Samstag, 21 Uhr\n\nLiebes Tagebuch,\ngestern war die Reise ein bisschen chaotisch. In München hatte unser Zug 25 Minuten Verspätung, weil es eine Störung gab. Obwohl wir lange gewartet haben, haben wir den letzten Bus nach Innsbruck noch geschafft. Halb so schlimm!\n\nHeute Morgen sind wir um sechs Uhr aufgestanden, da Gewitter in den Bergen oft am Nachmittag kommen. Als wir losgegangen sind, hat es leicht geregnet. Die Wettervorhersage war eigentlich gut, trotzdem war der Himmel grau. Der Aufstieg war steil und der Weg war rutschig. Nach zwei Stunden war es plötzlich so neblig, dass wir fast nichts gesehen haben.\n\nDann hat Mira gesagt: „Ich habe eine Blase.“ Ihre Wanderschuhe sind neu, deshalb tun ihr die Füße weh. Ich wollte umkehren, aber Mira wollte weitergehen. Wir haben eine Pause gemacht, Tee getrunken und ein Pflaster auf die Blase geklebt. Obwohl Mira Schmerzen hatte, hat sie gelacht und gesagt: „Wir schaffen das!“\n\nEine Stunde später ist der Nebel weggegangen. Zum Glück! Als wir am Gipfel angekommen sind, hat die Sonne geschienen. Der Blick auf die Berge war unvergesslich. Am Gipfelkreuz haben wir Fotos gemacht und unsere Brote gegessen.\n\nDer Abstieg war leichter, aber sehr lang. Jetzt sitzen wir in einer Hütte, essen Suppe und sind erschöpft. Morgen habe ich bestimmt Muskelkater. Obwohl der Tag anstrengend war, war es der schönste Tag der Reise.\n\nLeon",
     "glossary": [
      {
       "de": "Liebes Tagebuch",
@@ -20357,7 +20353,7 @@
    },
    "listening": {
     "title": "Durchsagen",
-    "script": "Durchsage 1, Berlin Hauptbahnhof: Achtung an Gleis 12! Der ICE nach München, Abfahrt 9 Uhr 34, hat heute voraussichtlich 15 Minuten Verspätung. Grund dafür ist eine Störung am Zug. Wir bitten um Verständnis.\nMira: Fünfzehn Minuten? Halb so schlimm. Dann kaufe ich noch schnell einen Kaffee.\n\nDurchsage 2, im ICE: Sehr geehrte Fahrgäste, in wenigen Minuten erreichen wir Nürnberg Hauptbahnhof. Da wir Verspätung haben, erreichen Sie den Anschlusszug nach Regensburg nicht. Bitte fragen Sie unseren Zugbegleiter. Nächster Halt: Nürnberg. Ausstieg in Fahrtrichtung rechts.\nLeon: Wir fahren weiter bis München, also ist das kein Problem für uns.\n\nDurchsage 3, München Hauptbahnhof: Achtung an Gleis 11! Der Zug nach Innsbruck fällt heute aus. Bitte nehmen Sie den Ersatzverkehr mit Bussen. Die Busse fahren vor dem Bahnhof ab.\nMira: Der Zug fällt aus? Obwohl wir Fahrkarten haben, müssen wir mit dem Bus fahren. Das kann passieren.\n\nDurchsage 4, am Flughafen Innsbruck: Der Bus in die Innenstadt verzögert sich um zehn Minuten, da es auf der Straße einen Unfall gab. Bitte warten Sie an Haltestelle 2.\nLeon: Zehn Minuten noch. Wir warten, weil der nächste Bus erst in einer Stunde kommt.",
+    "script": "Durchsage 1, Berlin Hauptbahnhof: Achtung an Gleis 12! Der ICE nach München, Abfahrt 9 Uhr 34, hat heute voraussichtlich 15 Minuten Verspätung. Grund dafür ist eine Störung am Zug. Wir bitten um Verständnis.\nMira: Fünfzehn Minuten? Halb so schlimm. Dann kaufe ich noch schnell einen Kaffee.\n\nDurchsage 2, im ICE: Sehr geehrte Fahrgäste, in wenigen Minuten erreichen wir Nürnberg Hauptbahnhof. Da wir Verspätung haben, erreichen Sie den Anschlusszug nach Regensburg nicht. Bitte fragen Sie unseren Zugbegleiter. Nächster Halt: Nürnberg. Ausstieg in Fahrtrichtung rechts.\nLeon: Wir fahren weiter bis München, also ist das kein Problem für uns.\n\nDurchsage 3, München Hauptbahnhof: Achtung an Gleis 11! Der Zug nach Innsbruck fällt heute aus. Bitte nehmen Sie den Ersatzverkehr mit Bussen. Die Busse fahren vor dem Bahnhof ab.\nMira: Der Zug fällt aus? Obwohl wir Fahrkarten haben, müssen wir mit dem Bus fahren. Das kann passieren.\n\nDurchsage 4, Innsbruck Hauptbahnhof: Der Bus zur Talstation der Seilbahn verzögert sich um zehn Minuten, da es auf der Straße einen Unfall gab. Bitte warten Sie an Haltestelle 2.\nLeon: Zehn Minuten noch. Wir warten, weil der nächste Bus erst in einer Stunde kommt.",
     "questions": [
      {
       "type": "choice",
@@ -20662,7 +20658,7 @@
    "day": 4,
    "reading": {
     "title": "Mein Almsommer in Tirol",
-    "text": "Mein Almsommer in Tirol: Kühe, Käse und Sterne\n\nHallo ihr Lieben,\nheute möchte ich euch von meinem Almsommer erzählen. Im Juli war ich zwei Wochen auf einer Alm in der Nähe von Innsbruck. Die Alm gehört Freunden von meiner Tante. Eigentlich wollte ich nur wandern, aber dann hatte ich Lust, einmal richtig auf einer Alm zu arbeiten.\n\nHöhepunkt 1: der Alltag\nIch hatte keine Ahnung, dass der Tag auf der Alm so früh anfängt! Um fünf Uhr bin ich aufgestanden und habe mit der Sennerin die Kühe gemolken. Danach waren die Kühe auf der Weide, und wir haben Käse gemacht. Obwohl die Arbeit hart war, war ich jeden Abend glücklich. Da die Hütte sehr abgelegen ist, gibt es nur wenig Strom. Deshalb habe ich mein Handy nur abends benutzt. Außerdem war der Sternenhimmel atemberaubend.\n\nHöhepunkt 2: Besuch aus dem Tal\nAm Wochenende ist Leon zu mir auf die Alm gekommen. Er möchte Koch werden, und er fand unseren Käse fantastisch. Er hat versucht, selbst Butter zu machen. Das war lustig!\n\nMeine Tipps\nEs lohnt sich, gute Schuhe mitzunehmen, weil die Wege oft rutschig sind. Vergesst nicht, Sonnencreme einzupacken, denn in der Höhe ist die Sonne stark. Und ich würde nicht im August fahren, da dann sehr viele Touristen kommen.\n\nMein Fazit\nEin Almsommer ist kein Urlaub, sondern Arbeit. Trotzdem war es mein schönstes Erlebnis in diesem Jahr. Im September ist der Almabtrieb, und ich habe vor, wieder hinzufahren.\n\nWas meint ihr? Würdet ihr auf einer Alm arbeiten? Schreibt es in die Kommentare!\n\nKommentare\nAnna: Wunderschöne Fotos, Mira! Ich habe jetzt richtig Fernweh. Wie viel hat die Unterkunft gekostet?\nMira: Nichts! Da ich geholfen habe, durfte ich kostenlos in der Hütte wohnen.\nHerr Ali: Liebe Mira, das klingt wie in der Schweiz, wo ich herkomme. Bei uns sagt man Alp. Bringen Sie mir bitte ein Stück Käse mit!",
+    "text": "Mein Almsommer in Tirol: Kühe, Käse und Sterne\n\nHallo ihr Lieben,\nheute möchte ich euch von meinem Almsommer erzählen. Im Juli war ich zwei Wochen auf einer Alm in der Nähe von Innsbruck. Die Alm gehört Freunden von meiner Tante. Eigentlich wollte ich nur wandern, aber dann hatte ich Lust, einmal richtig auf einer Alm zu arbeiten.\n\nHöhepunkt 1: der Alltag\nIch hatte keine Ahnung, dass der Tag auf der Alm so früh anfängt! Um fünf Uhr bin ich aufgestanden und habe mit der Sennerin die Kühe gemolken. Danach waren die Kühe auf der Weide, und wir haben Käse gemacht. Obwohl die Arbeit hart war, war ich jeden Abend glücklich. Da die Hütte sehr abgelegen ist, gibt es nur wenig Strom. Deshalb habe ich mein Handy nur abends benutzt. Außerdem war der Sternenhimmel atemberaubend.\n\nHöhepunkt 2: Besuch aus dem Tal\nAm Wochenende ist Leon zu mir auf die Alm gekommen. Er kocht sehr gern, und er fand unseren Käse fantastisch. Er hat versucht, selbst Butter zu machen. Das war lustig!\n\nMeine Tipps\nEs lohnt sich, gute Schuhe mitzunehmen, weil die Wege oft rutschig sind. Vergesst nicht, Sonnencreme einzupacken, denn in der Höhe ist die Sonne stark. Und ich würde nicht im August fahren, da dann sehr viele Touristen kommen.\n\nMein Fazit\nEin Almsommer ist kein Urlaub, sondern Arbeit. Trotzdem war es mein schönstes Erlebnis in diesem Jahr. Im September ist der Almabtrieb, und ich habe vor, wieder hinzufahren.\n\nWas meint ihr? Würdet ihr auf einer Alm arbeiten? Schreibt es in die Kommentare!\n\nKommentare\nAnna: Wunderschöne Fotos, Mira! Ich habe jetzt richtig Fernweh. Wie viel hat die Unterkunft gekostet?\nMira: Nichts! Da ich geholfen habe, durfte ich kostenlos in der Hütte wohnen.\nHerr Ali: Liebe Mira, das klingt wie in der Schweiz, wo ich herkomme. Bei uns sagt man Alp. Bringen Sie mir bitte ein Stück Käse mit!",
     "glossary": [
      {
       "de": "ihr Lieben",
@@ -20836,7 +20832,7 @@
    },
    "listening": {
     "title": "Willkommen zurück!",
-    "script": "Anna: Endlich sind alle wieder da! Willkommen zurück, ihr zwei!\nMira: Danke! Ich habe euch Käse von der Alm mitgebracht.\nBen: Super! Und wie war es? Bist du wirklich jeden Tag um fünf aufgestanden?\nMira: Ja, jeden Tag. Obwohl ich am Anfang sehr müde war, habe ich es geliebt.\nLeon: Und ich habe auf der Alm gelernt, wie man Käse macht. Jetzt habe ich noch mehr Lust, Koch zu werden.\nAnna: Lissabon war auch toll. Mein Highlight war die Straßenbahn 28.\nBen: Und mein Tiefpunkt war der Rucksack. Jemand hat ihn am zweiten Tag gestohlen.\nMira: Oh nein! Und dann?\nBen: Zum Glück war er zwei Tage später im Fundbüro. Nur meine Sonnenbrille war weg.\nLeon: Und unser Zug von München hatte 25 Minuten Verspätung. Halb so schlimm.\nAnna: Ich habe schon wieder Fernweh. Nächstes Jahr habe ich vor, nach Japan zu fliegen.\nBen: Japan ist zu teuer. Da wir alle gern wandern, fahren wir lieber zusammen in die Berge.\nMira: Gute Idee! Oh, es klingelt.\nFrau Weber: Guten Abend, ihr Lieben! Na, wie war's?\nLeon: Hallo, Frau Weber! Toll! Möchten Sie ein Stück Almkäse probieren?\nFrau Weber: Sehr gern. Meine Katze hat euch vermisst. Willkommen zurück!",
+    "script": "Anna: Endlich sind alle wieder da! Willkommen zurück, ihr zwei!\nMira: Danke! Ich habe euch Käse von der Alm mitgebracht.\nBen: Super! Und wie war es? Bist du wirklich jeden Tag um fünf aufgestanden?\nMira: Ja, jeden Tag. Obwohl ich am Anfang sehr müde war, habe ich es geliebt.\nLeon: Und ich habe auf der Alm gelernt, wie man Käse macht. Jetzt habe ich noch mehr Lust, kochen zu lernen.\nAnna: Lissabon war auch toll. Mein Highlight war die Straßenbahn 28.\nBen: Und mein Tiefpunkt war der Rucksack. Jemand hat ihn am zweiten Tag gestohlen.\nMira: Oh nein! Und dann?\nBen: Zum Glück war er zwei Tage später im Fundbüro. Nur meine Sonnenbrille war weg.\nLeon: Und unser Zug von München hatte 25 Minuten Verspätung. Halb so schlimm.\nAnna: Ich habe schon wieder Fernweh. Nächstes Jahr habe ich vor, nach Japan zu fliegen.\nBen: Japan ist zu teuer. Da wir alle gern wandern, fahren wir lieber zusammen in die Berge.\nMira: Gute Idee! Oh, es klingelt.\nFrau Weber: Guten Abend, ihr Lieben! Na, wie war's?\nLeon: Hallo, Frau Weber! Toll! Möchten Sie ein Stück Almkäse probieren?\nFrau Weber: Sehr gern. Meine Katze hat euch vermisst. Willkommen zurück!",
     "questions": [
      {
       "type": "choice",
@@ -20881,13 +20877,13 @@
       "type": "choice",
       "prompt": "What does Leon want even more now?",
       "options": [
-       "to become a cook",
+       "to learn to cook",
        "to study more",
        "to live on an Alm"
       ],
       "answer": 0,
-      "hint": "Jetzt habe ich noch mehr Lust, … zu werden.",
-      "explanation": "Koch zu werden",
+      "hint": "Jetzt habe ich noch mehr Lust, … zu lernen.",
+      "explanation": "kochen zu lernen",
       "grammar": true
      },
      {
@@ -21057,7 +21053,7 @@
        "Mein Fazit: …"
       ],
       "answer": 2,
-      "hint": "Fazit = conclusion.",
+      "hint": "Which phrase did you learn for summing up?",
       "explanation": "Mein Fazit: …",
       "grammar": false
      },
