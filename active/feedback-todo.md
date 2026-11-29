@@ -28,27 +28,27 @@ Status key: ☐ to do · ☑ done
 
 ## Course scope (from the plan)
 17. ☑ **A 6-month plan, A1 → A2 → B1**, 6 days a week, about 2 hours a day, grammar first.
-18. ☐ **Write all 36 chapters** (A1 1 of 12 done in the old style; it gets redone with rules 1–3).
-19. ☐ **Listening** from Nicos Weg (linked per lesson) + Easy German; **practice links** from your Google Doc.
-20. ☐ **Goethe-style practice mocks** at the end of each level.
+18. ☑ **Write all 36 chapters** (done 2026-11-29: A1, A2, B1 = 36 chapters).
+19. ☑ **Listening** from Nicos Weg (linked per lesson) + Easy German; **practice links** from your Google Doc.
+20. ☑ **Goethe-style practice mocks** at the end of each level.
 
 ## Council decisions (adopted 2026-11-18)
 21. ☑ **Redesign = flow + teaching first.** Plain labels ("New sentence on your own", "Practice", "Review"); heavy animation later.
-22. ☐ **German check pass** on every chapter after it is written.
-23. ☐ **Whole website in one week** (KEPT by you 2026-11-19, final) (your goal, replaces "one chapter per week"): all 36 chapters + checks by about 2026-11-25. You learn alongside.
+22. ☑ **German check pass** on every chapter after it is written.
+23. ☑ **Whole website in one week** (KEPT by you 2026-11-19, final) (your goal, replaces "one chapter per week"): all 36 chapters + checks by about 2026-11-25. You learn alongside.
 24. ☐ **Weekly real speaking** (tandem or tutor) from week 6.
-25. ☐ **Real voices for listening** (Nicos Weg, Easy German); text-to-speech only for slow drills.
+25. ☑ **Real voices for listening** (Nicos Weg, Easy German); text-to-speech only for slow drills.
 26. ☐ **Stop rule:** after ch01 + ch02 work, app changes only if something blocks learning.
 27. ☑ **Redo any lesson** whenever you want: a "Redo lesson" button on finished lessons and in the Chapters page. Your first score and progress are kept; the redo is practice.
 
-28. ☐ **Colour-coded sentences everywhere** (16 roles now, A1). For A2/B1 add roles for the later grammar when those chapters are written: passive (werden + participle), subordinate-clause verb at the end, relative pronoun, reflexive pronoun, genitive, Konjunktiv II, zu + infinitive, modal + infinitive.
+28. ☑ **Colour-coded sentences everywhere** (16 roles now, A1). For A2/B1 add roles for the later grammar when those chapters are written: passive (werden + participle), subordinate-clause verb at the end, relative pronoun, reflexive pronoun, genitive, Konjunktiv II, zu + infinitive, modal + infinitive.
 
-29. ☐ **New colour theme for the whole site** (it looks awkward / without taste), guided by Instagram design reels you share. **Do NOT touch the grammar colours** (subject, verb, … chips and der/die/das): they are perfect.
-30. ☐ **Liquid glass effect** on the site (the liquid-glass-react look), rebuilt in plain JS/CSS/SVG since the site has no React. Full effect in Chrome/Brave; frosted fallback elsewhere.
+29. ☑ **New colour theme for the whole site** (it looks awkward / without taste), guided by Instagram design reels you share. **Do NOT touch the grammar colours** (subject, verb, … chips and der/die/das): they are perfect.
+30. ☑ **Liquid glass effect** on the site (the liquid-glass-react look), rebuilt in plain JS/CSS/SVG since the site has no React. Full effect in Chrome/Brave; frosted fallback elsewhere.
 
-31. ☐ **German accuracy safeguards**: automatic grammar check (LanguageTool) + noun gender/plural check (Wiktionary data) in the compiler, a "Report this" flag on questions, and a tutor spot-check when possible.
-32. ☐ **Study timer**: counts only teaching time (cards, video, Explain more), not drills/quiz; shows today's minutes vs your 2 h minimum.
-33. ☐ **Checkpoints**: every ~14 study days + end of each level, write/speak without help, scored against a model answer.
+31. ☑ **German accuracy safeguards**: automatic grammar check (LanguageTool) + noun gender/plural check (Wiktionary data) in the compiler, a "Report this" flag on questions, and a tutor spot-check when possible.
+32. ☑ **Study timer**: counts only teaching time (cards, video, Explain more), not drills/quiz; shows today's minutes vs your 2 h minimum.
+33. ☑ **Checkpoints**: every ~14 study days + end of each level, write/speak without help, scored against a model answer.
 Note: 2 h/day is your MINIMUM, every day.
 
 ## Order after the 21:00 reset
