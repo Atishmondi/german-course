@@ -1641,7 +1641,7 @@
      },
      "more": "Think of a relay race. The food is the baton. First the bakery gives it (gespendet), then Leon takes it (abgeholt), then the volunteers sort it (sortiert), then Herr Ali cooks it (gekocht). In every sentence the baton is the subject at the front, and the runner appears after von. You do not need to say 'the runner' in front. The baton is the star, the runner is a small extra.",
      "steps": [
-      "Mira erzählt, wie das Essen zum Fest kommt:",
+      "Leon erzählt, wie das Essen zum Fest kommt:",
       "Das Brot wird von der Bäckerei an der Ecke gespendet.",
       "Das Gemüse wird von einem Supermarkt gespendet.",
       "Die Kisten werden von Leon abgeholt.",
@@ -1651,7 +1651,7 @@
     },
     {
      "title": "Adding the doer: von + Dativ",
-     "body": "The subject of the active sentence becomes von + Dativ. The rest is as in lesson 1: the object becomes the subject, werden in position 2, the participle at the end. After von: der → von der, der/das → vom, die (plural) → von den + -n.",
+     "body": "The subject of the active sentence becomes von + Dativ. The rest is as in lesson 1: the object becomes the subject, werden in position 2, the participle at the end. After von: die (f) → von der, der/das → vom, die (plural) → von den + -n.",
      "lead": "Now you build it yourself. You start with an active sentence and move the doer behind von, in the dative.",
      "examples": [
       {
@@ -2208,8 +2208,8 @@
     },
     {
      "title": "Who does what?",
-     "body": "Mira does not understand the notice yet. Leon explains in six short lines. Read it as a dialogue and spot all the passive sentences. How many have a von group, and how many have none?",
-     "lead": "Now see everything in a real conversation. Mira asks, Leon answers with passive sentences, with and without von.",
+     "body": "Mira does not understand the notice yet. Mira asks and Leon explains in six short lines. Read it as a dialogue and find the four passive sentences. After each von, who is named: a company, a person or a group?",
+     "lead": "Now see everything in a real conversation. Mira asks, Leon answers, and every passive sentence names its doer with von.",
      "examples": [
       {
        "de": "Das Brot wird von der Bäckerei gespendet.",
@@ -2461,7 +2461,7 @@
        [
         "die Sachspende",
         "donation in kind",
-        "Die Sachspenden werden vom Transporter geliefert."
+        "Die Sachspenden werden mit dem Transporter geliefert."
        ]
       ]
      }
@@ -2889,7 +2889,7 @@
      "examples": [
       {
        "de": "Die Sachspenden werden im Hof abgegeben.",
-       "en": "The donations in kind are handed in in the courtyard."
+       "en": "The donations in kind are dropped off in the courtyard."
       },
       {
        "de": "Eine Sachspende kann Kleidung oder Essen sein.",
@@ -2914,7 +2914,7 @@
    "retrieval": [
     {
      "type": "type",
-     "prompt": "Mira geht nach der Arbeit zu ___ Supermarkt. (zu + der, short form)",
+     "prompt": "Mira geht nach der Arbeit zu ___ Supermarkt. (zu + dem, short form)",
      "answers": [
       "zum"
      ],
@@ -2944,12 +2944,12 @@
     },
     {
      "type": "type",
-     "prompt": "Frau Weber ___ früher Lehrerin. (sein, Präteritum)",
+     "prompt": "Frau Weber ___ gestern sehr müde. (sein, Präteritum)",
      "answers": [
       "war"
      ],
      "hint": "Präteritum of sein.",
-     "explanation": "Frau Weber war früher Lehrerin.",
+     "explanation": "Frau Weber war gestern sehr müde.",
      "grammar": true
     }
    ]
@@ -3073,7 +3073,7 @@
     {
      "title": "Four voices",
      "body": "For the club newsletter, four neighbours answer one question: Warum engagieren Sie sich? Read the answers. What do they have in common? Notice the words that name values, and the passive sentence in one of the answers.",
-     "lead": "First listen to real voices. You will see how a person talks about volunteering before you learn the words one by one.",
+     "lead": "First read real voices. You will see how a person talks about volunteering before you learn the words one by one.",
      "examples": [
       {
        "de": "Mir ist Zusammenhalt wichtig.",
@@ -4137,7 +4137,7 @@
       "Gleichberechtigung"
      ],
      "answer": 0,
-     "hint": "Think of the card with the four voices.",
+     "hint": "Think of the card with the words for values.",
      "explanation": "Toleranz = accepting others.",
      "grammar": true
     },
@@ -4193,7 +4193,7 @@
     "answers": [
      "Der Hof wird von allen geputzt."
     ],
-    "hint": "von + dative plural: von allen.",
+    "hint": "Name the doer with von + dative.",
     "explanation": "Der Hof wird von allen geputzt.",
     "grammar": true
    },
@@ -4327,7 +4327,7 @@
        "en": "Solidarity means: we stick together."
       },
       {
-       "de": "Bei dem Fest wird Solidarität gelebt.",
+       "de": "Beim Fest wird Solidarität gelebt.",
        "en": "Solidarity is lived at the party."
       }
      ]
@@ -4613,12 +4613,12 @@
     },
     {
      "type": "type",
-     "prompt": "Wenn ich mehr Zeit ___, würde ich öfter helfen. (haben, Konjunktiv II)",
+     "prompt": "Wenn wir mehr Helfer ___, könnten wir mehr Tische aufbauen. (haben, Konjunktiv II)",
      "answers": [
-      "hätte"
+      "hätten"
      ],
      "hint": "Konjunktiv II of haben.",
-     "explanation": "Wenn ich mehr Zeit hätte.",
+     "explanation": "Wenn wir mehr Helfer hätten.",
      "grammar": true
     },
     {
@@ -4966,7 +4966,7 @@
     },
     {
      "title": "The same sentence, three times",
-     "body": "Newspapers, reports and history texts tell the past in the Präteritum, so you read wurde very often there. In a chat people usually prefer the Perfekt of the passive: that is the next lesson. First compare three versions of one sentence.",
+     "body": "Newspapers, reports and history texts tell the past in the Präteritum, so you read wurde very often there. In a chat, or when a result matters now, people often use the Perfekt of the passive: that is the next lesson. First compare three versions of one sentence.",
      "lead": "Three sentences say almost the same thing. The first is active, the second is passive now, the third is passive in the past. Compare them line by line and find the one word that changes between the last two.",
      "examples": [
       {
@@ -5044,7 +5044,7 @@
       }
      ],
      "deeper": {
-      "text": "The Perfekt of the passive exists too, but it belongs mostly to speaking. A written report almost always stays in the Präteritum from the first line to the last, so a history text is easy to read: one tense, one pattern. In the next lesson you learn the spoken version for talking about what has been done so far.",
+      "text": "The Perfekt of the passive exists too, but it belongs more to speaking and to results that matter now. A written report almost always stays in the Präteritum from the first line to the last, so a history text is easy to read: one tense, one pattern. In the next lesson you learn the spoken version for talking about what has been done so far.",
       "example": {
        "de": "Das Café wurde im Frühling eröffnet.",
        "en": "The café was opened in spring.",
@@ -5405,7 +5405,7 @@
        [
         "time word",
         "gestern, im Herbst, dann",
-        "schon, damals, am Morgen"
+        "schon, bereits, inzwischen"
        ],
        [
         "example",
@@ -5440,7 +5440,7 @@
       },
       {
        "de": "Seitdem werden dort Geräte repariert.",
-       "en": "Since then devices are repaired there.",
+       "en": "Since then, devices have been repaired there.",
        "parts": [
         [
          "Seitdem",
@@ -5850,7 +5850,7 @@
       },
       {
        "de": "Im nächsten Jahr wurde die Werkstatt ausgebaut.",
-       "en": "The next year the workshop was extended."
+       "en": "The following year the workshop was extended."
       }
      ],
      "forms": "baut aus, hat ausgebaut"
@@ -6100,7 +6100,7 @@
     {
      "title": "Bilanz im Hausflur",
      "body": "Frau Weber looks back at the Treffen. Read her short report in the steps. In every sentence you find ist or sind in position 2 and two participles at the end. Notice that nobody says who did the work: the report is about the results.",
-     "lead": "A Bilanz tells what has been achieved up to today. First you hear a real one, before any rule. Look at the end of every sentence: which two words stand there? The next cards explain how they are built.",
+     "lead": "A Bilanz tells what has been achieved up to today. First you read a real one, before any rule. Look at the end of every sentence: which two words stand there? The next cards explain how they are built.",
      "examples": [
       {
        "de": "Bis heute ist viel gemacht worden.",
@@ -6290,7 +6290,7 @@
       }
      ],
      "deeper": {
-      "text": "There is no hat … worden in the passive. The helper is always sein, even for verbs that take haben in the active. Wir haben das Plakat gedruckt, but Das Plakat ist gedruckt worden. The reason: the passive describes a change of the thing, and a change takes sein. So you do not have to decide between haben and sein: it is always sein.",
+      "text": "There is no hat … worden in the passive. The helper is always sein, even for verbs that take haben in the active. Wir haben das Plakat gedruckt, but Das Plakat ist gedruckt worden. The reason: the helper werden takes sein in the Perfekt. So you do not have to decide between haben and sein: it is always sein.",
       "example": {
        "de": "Das Plakat ist gedruckt worden.",
        "en": "The poster has been printed.",
@@ -6492,7 +6492,7 @@
     },
     {
      "title": "Spoken report, written text",
-     "body": "The same event can be told in two voices. A newspaper or a written history uses wurde and a participle. At a meeting or on the phone people usually use ist or sind and worden. Look at the helper: in the passive Perfekt it is always sein.",
+     "body": "The same event can be told in two voices. A newspaper or a written history uses wurde and a participle. At a meeting or on the phone people often use ist or sind and worden. Look at the helper: in the passive Perfekt it is always sein.",
      "lead": "You now know two ways to put the passive into the past. This card shows which one belongs to which situation, using one event told twice, and it explains why haben never appears in the passive.",
      "examples": [
       {
@@ -7095,7 +7095,7 @@
     },
     {
      "type": "build",
-     "prompt": "Put in order: The invitations have been sent yesterday.",
+     "prompt": "Put in order: The invitations were sent yesterday.",
      "tokens": [
       "geschickt",
       "worden.",
@@ -7396,7 +7396,7 @@
      "examples": [
       {
        "de": "Die Helfer bewältigen die viele Arbeit gemeinsam.",
-       "en": "The helpers cope with the lot of work together."
+       "en": "The helpers cope with the large amount of work together."
       },
       {
        "de": "Die Arbeit ist gemeinsam bewältigt worden.",
@@ -8427,7 +8427,7 @@
        ]
       }
      },
-     "more": "A flyer is a very small newspaper. It has a title, a short story and a last line that says: come! Mira's title tells the day and the place. Her story has three tenses in four sentences. Her last line uses the polite imperative and the Wer-phrase. Because the text is short, every word has to do a job. Delete a word if it does not help the reader.",
+     "more": "A flyer is a very small newspaper. It has a title, a short story and a last line that says: come! Mira's title tells the day and the place. Her story has three tenses in three sentences. Her last line uses the polite imperative and the Wer-phrase. Because the text is short, every word has to do a job. Delete a word if it does not help the reader.",
      "steps": [
       "Fest der Nachbarn: Samstag im Hof. Eintritt frei.",
       "„Viertel hilft“ wurde vor einigen Jahren von Nachbarn gegründet.",
@@ -8491,8 +8491,7 @@
      "type": "type",
      "prompt": "Write the quote first: Frau Weber sagt: „Wir sind froh.“",
      "answers": [
-      "„Wir sind froh“, sagt Frau Weber.",
-      "Wir sind froh, sagt Frau Weber."
+      "„Wir sind froh“, sagt Frau Weber."
      ],
      "hint": "The verb of speaking stays before the name when the quote comes first.",
      "explanation": "„Wir sind froh“, sagt Frau Weber.",
@@ -9003,7 +9002,7 @@
    "cards": [
     {
      "intro": true,
-     "title": "Before we start: from \"Die Straße wird gesperrt\" to \"Die Straße muss gesperrt werden\"",
+     "title": "Before we start: from 'Die Straße wird gesperrt' to 'Die Straße muss gesperrt werden'",
      "body": "Frau Weber and Mira have the sheet from the Ordnungsamt for the Fest. It does not only say what happens. It says what must happen, what can happen and what is allowed. You know the passive from the last lessons, and you know müssen, können, dürfen and sollen from A1. Today you put the two together.",
      "steps": [
       "You already know: Die Straße wird gesperrt. and Mira muss heute arbeiten.",
@@ -9081,7 +9080,7 @@
     },
     {
      "title": "The sheet from the Ordnungsamt",
-     "body": "Frau Weber gives Mira the sheet from the Ordnungsamt for the Fest. It is a list of rules: what must be done, what can be done and what is allowed. Read it once for meaning. Then look at the end of each line. After the modal there are always two words together at the very end: the participle and werden.",
+     "body": "Frau Weber gives Mira the sheet from the Ordnungsamt for the Fest. It is a list of rules: what must, can and may be done. Read it once for meaning. Then look at the end of each line: in most lines the participle and werden stand together there.",
      "lead": "Rules are a perfect place for the modal passive, because a rule says what has to happen and does not care who does it. Read the sheet once and watch the two words at the end of each line.",
      "examples": [
       {
@@ -9109,7 +9108,7 @@
          "verb2"
         ]
        ],
-       "why": "Rule 1: müssen = it is a duty."
+       "why": "müssen = it is a duty."
       },
       {
        "de": "Musik darf nur bis 22 Uhr gespielt werden.",
@@ -9140,7 +9139,7 @@
          "verb2"
         ]
        ],
-       "why": "Rule 2: dürfen = it is allowed."
+       "why": "dürfen = it is allowed."
       },
       {
        "de": "Pfandflaschen können zurückgegeben werden.",
@@ -9163,7 +9162,7 @@
          "verb2"
         ]
        ],
-       "why": "Rule 3: können = it is possible."
+       "why": "können = it is possible."
       }
      ],
      "deeper": {
@@ -9622,7 +9621,7 @@
     },
     {
      "title": "Questions with the modal passive",
-     "body": "A yes/no question starts with the modal. After it comes the subject, then the rest, and at the end participle and werden. With a question word, the question word comes first and the modal is second: Was muss noch erledigt werden? Here the question is always about a thing that is done.",
+     "body": "A yes/no question starts with the modal. After it comes the subject, then the rest, and at the end participle and werden. With a question word, the question word comes first and the modal is second: Was muss noch erledigt werden? Here the questions are about things that are done.",
      "lead": "Frau Weber and Mira need to check many details. To ask about a rule, you only move the modal to the front and keep the two small words at the end.",
      "examples": [
       {
@@ -9793,7 +9792,7 @@
        "why": "Many tables: müssen, werden stays."
       },
       {
-       "de": "Die Flyer müssen bis Freitag in dem Hof verteilt werden.",
+       "de": "Die Flyer müssen bis Freitag im Hof verteilt werden.",
        "en": "The flyers must be handed out in the courtyard by Friday.",
        "parts": [
         [
@@ -9813,11 +9812,11 @@
          "time"
         ],
         [
-         "in",
+         "im",
          "preposition"
         ],
         [
-         "dem Hof",
+         "Hof",
          "dative"
         ],
         [
@@ -10169,7 +10168,7 @@
     },
     {
      "type": "type",
-     "prompt": "Das Programm soll noch heute ___ werden. (erledigen)",
+     "prompt": "Die Einkäufe sollen noch heute ___ werden. (erledigen)",
      "answers": [
       "erledigt"
      ],
@@ -10589,7 +10588,7 @@
    "cards": [
     {
      "intro": true,
-     "title": "Before we start: from \"Der Antrag wird geprüft\" to \"…, wenn der Antrag geprüft wird\"",
+     "title": "Before we start: from 'Der Antrag wird geprüft' to '…, wenn der Antrag geprüft wird'",
      "body": "To get the permit for the Fest, Mira has to understand a whole process: what happens first, what comes next, and when you get an answer. In real life people explain a process with several steps and with side clauses: you get post when the application is checked. That needs the passive at the end of a side clause.",
      "steps": [
       "You already know: Der Antrag wird geprüft. and side clauses with the verb at the end (weil, dass, wenn).",
@@ -11509,7 +11508,7 @@
       }
      ],
      "deeper": {
-      "text": "Not every step is passive. Verbs like beginnen, kommen, anfangen and enden have no object, so they cannot be passive. In a good text you mix them in: Um 15 Uhr beginnt das Programm. A text where every sentence has werden sounds heavy. Use the passive for the things people do, and the active for things that simply happen.",
+      "text": "Not every step is passive. Verbs like kommen and enden have no object, and beginnen or anfangen have none when something simply starts (Das Programm beginnt), so they cannot be passive. In a good text you mix them in: Um 15 Uhr beginnt das Programm. A text where every sentence has werden sounds heavy. Use the passive for the things people do, and the active for things that simply happen.",
       "example": {
        "de": "Um 15 Uhr beginnt das Programm.",
        "en": "At 3 pm the programme begins.",
@@ -11546,7 +11545,7 @@
     {
      "title": "Frau Weber at the Ordnungsamt: Wie läuft das ab?",
      "body": "Frau Weber goes to the Ordnungsamt and asks how the permit works. The employee explains the process with the passive. Notice the polite Sie, the sequence words and the side clause at the end of the answer. Wie läuft das ab? is a very useful question for any process.",
-     "lead": "Here you hear a real conversation in an office. Frau Weber asks how the process works, and the answer uses everything of this lesson together: sequence words, the modal passive and a side clause with the passive.",
+     "lead": "Here you read a real conversation in an office. Frau Weber asks how the process works, and the answer uses everything of this lesson together: sequence words, the modal passive and a side clause with the passive.",
      "examples": [
       {
        "de": "Wie läuft das ab?",
@@ -11596,7 +11595,7 @@
          "verb2"
         ]
        ],
-       "why": "L7 and L8 together: sequence word + modal passive."
+       "why": "Lessons 7 and 8 together: sequence word + modal passive."
       },
       {
        "de": "Sie bekommen Post, wenn der Antrag genehmigt wird.",
@@ -12222,7 +12221,7 @@
     },
     {
      "type": "type",
-     "prompt": "Leon kocht, ___ die Gäste kommen.",
+     "prompt": "Herr Ali kocht, ___ die Gäste kommen.",
      "answers": [
       "bevor"
      ],
@@ -12867,7 +12866,7 @@
       }
      ],
      "deeper": {
-      "text": "Standard German has a melody that is typical of oder-questions, but speakers from different regions sound different. Some voices rise more, some less. What stays the same in almost all regions is the stress on the two alternatives. So you can copy the melody of the people around you, and you will still be understood. The word meistens is important: it is a tendency, not a law.",
+      "text": "Standard German has a melody that is typical of oder-questions, but speakers from different regions sound different. Some voices rise more, some less. What stays the same in almost all regions is the stress on the two alternatives. So you can copy the melody of the people around you, and you will still be understood. The melody is a tendency, not a law.",
       "example": {
        "de": "Soll die Musik am FREITAG oder am SAMSTAG gespielt werden?",
        "en": "Should the music be played on FRIDAY or on SATURDAY?",
@@ -13081,7 +13080,7 @@
          "verb2"
         ]
        ],
-       "why": "Step 1: talk about it."
+       "why": "The discussion: talk about it."
       },
       {
        "de": "Danach werden die Stimmen gezählt.",
@@ -13104,7 +13103,7 @@
          "verb2"
         ]
        ],
-       "why": "Step 2: the vote."
+       "why": "The vote: count the votes."
       },
       {
        "de": "Zum Schluss wird das Ergebnis protokolliert.",
@@ -13127,7 +13126,7 @@
          "verb2"
         ]
        ],
-       "why": "Step 3: the Protokoll."
+       "why": "The Protokoll: write down the result."
       }
      ],
      "deeper": {
@@ -13601,8 +13600,8 @@
        "en": "We make an arrangement for Saturday."
       },
       {
-       "de": "Nach der Absprache bringt Herr Ali das Essen.",
-       "en": "According to the agreement Herr Ali brings the food."
+       "de": "Nach der Absprache kocht Herr Ali das Essen.",
+       "en": "According to the agreement Herr Ali cooks the food."
       }
      ],
      "forms": "die Absprachen"
@@ -13631,8 +13630,8 @@
        "en": "Hot is the opposite of cold."
       },
       {
-       "de": "Im Gegensatz zu Leon mag Mira Kaffee.",
-       "en": "Unlike Leon, Mira likes coffee."
+       "de": "Im Gegensatz zu gestern ist es heute kalt.",
+       "en": "Unlike yesterday, it is cold today."
       }
      ],
      "forms": "die Gegensätze"
@@ -14683,7 +14682,7 @@
         "Könnten Sie mir erklären, wie das geht?"
        ],
        [
-        "hear what is missing",
+        "hear what still has to be done",
         "Das muss noch geprüft werden."
        ],
        [
@@ -14811,7 +14810,7 @@
       "Mitarbeiterin: Nummer 57, bitte zu Schalter vier! Guten Morgen, wie kann ich Ihnen helfen?",
       "Leon: Guten Morgen. Ich hätte gern eine Meldebescheinigung für die Uni.",
       "Mitarbeiterin: Dafür brauche ich Ihren Pass. Sind Sie unter dieser Adresse schon gemeldet?",
-      "Leon: Ja, seit Jahren. Hier ist mein Pass.",
+      "Leon: Ja, seit dem Einzug in die WG. Hier ist mein Pass.",
       "Mitarbeiterin: Danke. Die Bescheinigung wird gleich ausgestellt. Einen Moment, bitte.",
       "Leon: Vielen Dank für Ihre Hilfe."
      ]
@@ -15003,7 +15002,7 @@
     },
     {
      "type": "type",
-     "prompt": "Dafür ist das Ordnungsamt ___ .",
+     "prompt": "Dafür ist das Ordnungsamt ___.",
      "answers": [
       "zuständig"
      ],
@@ -15027,7 +15026,7 @@
     },
     {
      "type": "type",
-     "prompt": "Das Formular muss noch ausgefüllt ___ .",
+     "prompt": "Das Formular muss noch ausgefüllt ___.",
      "answers": [
       "werden"
      ],
@@ -15053,7 +15052,7 @@
    "retrieval": [
     {
      "type": "type",
-     "prompt": "Die Straße muss für das Fest gesperrt ___ .",
+     "prompt": "Die Straße muss für das Fest gesperrt ___.",
      "answers": [
       "werden"
      ],
@@ -15073,7 +15072,7 @@
     },
     {
      "type": "type",
-     "prompt": "Es sind viele Geräte repariert ___ .",
+     "prompt": "Es sind viele Geräte repariert ___.",
      "answers": [
       "worden"
      ],
@@ -15496,7 +15495,7 @@
       }
      ],
      "deeper": {
-      "text": "Mitgliedstaat and Mitgliedsland mean the same: a country that belongs to the EU. Staat is more formal, Land is more everyday. The plurals differ: die Mitgliedstaaten, die Mitgliedsländer (with an Umlaut in the second). Pay attention to the s in Mitglieds- and to the article: both words are masculine and neuter, so der Mitgliedstaat but das Mitgliedsland.",
+      "text": "Mitgliedstaat and Mitgliedsland mean the same: a country that belongs to the EU. Staat is more formal, Land is more everyday. The plurals differ: die Mitgliedstaaten, die Mitgliedsländer (with an Umlaut in the second). Pay attention to the s in Mitglieds- and to the article: der Mitgliedstaat but das Mitgliedsland.",
       "example": {
        "de": "Spanien ist seit vielen Jahren ein Mitgliedsland.",
        "en": "Spain has been a member country for many years.",
@@ -15694,7 +15693,7 @@
       },
       {
        "de": "Die Sitzungen werden in alle Amtssprachen gedolmetscht.",
-       "en": "The meetings are interpreted (gedolmetscht = translated aloud) into all official languages.",
+       "en": "The meetings are interpreted into all official languages.",
        "parts": [
         [
          "Die Sitzungen",
@@ -15718,20 +15717,28 @@
      "deeper": {
       "text": "Notice the dative plural after von: von den Bürgern, von den Bürgerinnen und Bürgern. The article is den and the noun adds an -n: Bürger becomes Bürgern. Dolmetschen means to interpret speech aloud, übersetzen means to translate text. In a meeting people dolmetschen.",
       "example": {
-       "de": "Die Kommission arbeitet in Brüssel.",
-       "en": "The commission works in Brussels.",
+       "de": "Die Reden werden von Dolmetschern gedolmetscht.",
+       "en": "The speeches are interpreted by interpreters.",
        "parts": [
         [
-         "Die Kommission",
+         "Die Reden",
          "subject"
         ],
         [
-         "arbeitet",
+         "werden",
          "verb"
         ],
         [
-         "in Brüssel.",
-         "other"
+         "von",
+         "preposition"
+        ],
+        [
+         "Dolmetschern",
+         "dative"
+        ],
+        [
+         "gedolmetscht.",
+         "verb2"
         ]
        ]
       }
@@ -16099,7 +16106,7 @@
      "steps": [
       "1. Suche Zahlen und Jahre: 1957, 1993, 2002, 27, 24.",
       "2. Achte auf seit und bis.",
-      "3. Finde den Täter nach von.",
+      "3. Finde nach von, wer etwas tut.",
       "4. Markiere die Schlüsselwörter."
      ]
     },
@@ -16188,7 +16195,7 @@
        ]
       }
      },
-     "more": "A talk about home and Europe has a simple shape. First you name your country. Then you say one fact. Then you tell what that means for your life. Ben says that in Spain the Euro is used, and for him that is practical because he travels a lot. Leon says that Italy was a founding member, and he is proud of that. You can copy the shape: country, fact, personal comment. Try it with your own country and one fact you know today.",
+     "more": "A talk about home and Europe has a simple shape. First you name your country. Then you say one fact. Then you tell what that means for your life. Ben says that in his country the Euro is used, and for him that is practical. Leon adds that he can mostly drive home without a border control. You can copy the shape: country, fact, personal comment. Try it with your own country and one fact you know today.",
      "steps": [
       "Ben: In meinem Land wird der Euro benutzt. Das ist sehr praktisch.",
       "Leon: Bei mir auch. Ich kann meistens ohne Grenzkontrolle nach Hause fahren.",
@@ -16306,7 +16313,7 @@
      "answers": [
       "werden"
      ],
-     "hint": "Sitzungen: one meeting or many? (gedolmetscht = translated aloud)",
+     "hint": "Sitzungen: one meeting or many? (gedolmetscht = interpreted)",
      "explanation": "Die Sitzungen werden in alle Amtssprachen gedolmetscht.",
      "grammar": true
     },
@@ -16394,7 +16401,7 @@
     },
     {
      "type": "type",
-     "prompt": "Seit 2002 wird der Euro als Bargeld ___ . (benutzen)",
+     "prompt": "Seit 2002 wird der Euro als Bargeld ___. (benutzen)",
      "answers": [
       "benutzt"
      ],
@@ -16440,7 +16447,7 @@
     },
     {
      "type": "type",
-     "prompt": "Die Straße muss gesperrt ___ .",
+     "prompt": "Die Straße muss gesperrt ___.",
      "answers": [
       "werden"
      ],
@@ -16460,7 +16467,7 @@
     },
     {
      "type": "type",
-     "prompt": "Das Repair-Café wurde vor Jahren gegründet. Heute sind schon viele Geräte repariert ___ .",
+     "prompt": "Das Repair-Café wurde vor Jahren gegründet. Heute sind schon viele Geräte repariert ___.",
      "answers": [
       "worden"
      ],
@@ -16728,7 +16735,7 @@
    "speaking": {
     "prompts": [
      "Tell three facts about the EU. Use the passive: wurde, wird, ist … worden.",
-     "Say who elects the Europäisches Parlament and how often. Use von + Dativ.",
+     "Say who elects the Europäische Parlament and how often. Use von + Dativ.",
      "Tell what the EU changes in daily life for you or for a neighbour from another country."
     ],
     "examples": [
@@ -16939,7 +16946,8 @@
       "Anna: Sie spielen Bürger einer kleinen Stadt. Sie arbeiten, verdienen Spielgeld und bezahlen Dinge.",
       "Mira: Und wer entscheidet in der Stadt?",
       "Anna: Der Stadtrat wird von den Kindern gewählt. Ein Bürgermeister wird auch gewählt.",
-      "Leon: Das ist eine tolle Idee! Warst du auch dabei? – Anna: Ja, als Kind."
+      "Leon: Das ist eine tolle Idee! Warst du auch dabei?",
+      "Anna: Ja, als Kind."
      ]
     },
     {
@@ -17107,7 +17115,7 @@
       },
       {
        "de": "Bei der Bundestagswahl dürfen nur Deutsche ab 18 Jahren wählen.",
-       "en": "Only Germans from 18 years may vote in the Bundestag election.",
+       "en": "Only Germans aged 18 or over may vote in the Bundestag election.",
        "parts": [
         [
          "Bei der Bundestagswahl",
@@ -17569,7 +17577,7 @@
     },
     {
      "type": "type",
-     "prompt": "Der Stadtrat wird von den Kindern ___ . (wählen)",
+     "prompt": "Der Stadtrat wird von den Kindern ___. (wählen)",
      "answers": [
       "gewählt"
      ],
@@ -17614,7 +17622,7 @@
     },
     {
      "type": "type",
-     "prompt": "Wer nicht ins Wahllokal gehen kann, wählt per ___ .",
+     "prompt": "Wer nicht ins Wahllokal gehen kann, wählt per ___.",
      "answers": [
       "Briefwahl"
      ],
@@ -17728,7 +17736,7 @@
     },
     {
      "type": "type",
-     "prompt": "Jeder Wähler hat eine ___ .",
+     "prompt": "Jeder Wähler hat eine ___.",
      "answers": [
       "Stimme"
      ],
@@ -17738,7 +17746,7 @@
     },
     {
      "type": "type",
-     "prompt": "Der Stadtrat muss alle paar Jahre gewählt ___ .",
+     "prompt": "Der Stadtrat muss alle paar Jahre gewählt ___.",
      "answers": [
       "werden"
      ],
@@ -17778,7 +17786,7 @@
    "retrieval": [
     {
      "type": "type",
-     "prompt": "Wir hoffen, dass die Straße gesperrt ___ .",
+     "prompt": "Wir hoffen, dass die Straße gesperrt ___.",
      "answers": [
       "wird"
      ],
@@ -17788,7 +17796,7 @@
     },
     {
      "type": "type",
-     "prompt": "Die Unterlagen müssen mitgebracht ___ .",
+     "prompt": "Die Unterlagen müssen mitgebracht ___.",
      "answers": [
       "werden"
      ],
@@ -18139,7 +18147,7 @@
      "examples": [
       {
        "de": "Hier werden Ausweise ausgestellt.",
-       "en": "Passports are issued here.",
+       "en": "ID cards are issued here.",
        "parts": [
         [
          "Hier",
@@ -18848,8 +18856,8 @@
     },
     {
      "title": "A short interpreting dialogue",
-     "body": "Here is a short scene: Ben interprets between the doctor and the neighbour. The lines marked with the language show who speaks what. Notice the sentences that do not name a person: Es wird viel gefragt. Das Medikament wird dreimal am Tag genommen.",
-     "lead": "A full scene brings it all together. The words of this lesson and the new passive appear in a real situation. Read it twice: first for the story, then for the passive sentences without a subject.",
+     "body": "Here is a short scene: Ben interprets between the doctor and the neighbour. The lines marked with the language show who speaks what. Notice the passive sentence about the medicine: Das Medikament wird dreimal am Tag genommen. It tells what is done, and does not name a person.",
+     "lead": "A full scene brings it all together. The words of this lesson and the new passive appear in a real situation. Read it twice: first for the story, then for the passive sentences.",
      "examples": [
       {
        "de": "Das Medikament wird dreimal am Tag genommen.",
@@ -19265,7 +19273,7 @@
     },
     {
      "type": "type",
-     "prompt": "Hier ist viel getanzt ___ . (Perfekt)",
+     "prompt": "Hier ist viel getanzt ___. (Perfekt)",
      "answers": [
       "worden"
      ],
@@ -19307,7 +19315,7 @@
     },
     {
      "type": "type",
-     "prompt": "Ben erklärt, dass beim Arzt gesiezt ___ .",
+     "prompt": "Ben erklärt, dass beim Arzt gesiezt ___.",
      "answers": [
       "wird"
      ],
@@ -19330,7 +19338,7 @@
     },
     {
      "type": "type",
-     "prompt": "Ein Sprachmittler hat Schweigepflicht. Alles bleibt ___ . (confidential)",
+     "prompt": "Ein Sprachmittler hat Schweigepflicht. Alles bleibt ___. (confidential)",
      "answers": [
       "vertraulich"
      ],
@@ -19365,7 +19373,7 @@
     },
     {
      "type": "type",
-     "prompt": "Der Antrag ist geprüft ___ .",
+     "prompt": "Der Antrag ist geprüft ___.",
      "answers": [
       "worden"
      ],
@@ -19375,7 +19383,7 @@
     },
     {
      "type": "type",
-     "prompt": "Die Straße muss gesperrt ___ .",
+     "prompt": "Die Straße muss gesperrt ___.",
      "answers": [
       "werden"
      ],
@@ -20188,7 +20196,7 @@
        [
         "große Schrift",
         "kleine Schrift",
-        "the last row must see it"
+        "the people in the last row must see it"
        ],
        [
         "frei sprechen mit Stichwörtern",
@@ -20845,7 +20853,7 @@
     },
     {
      "type": "type",
-     "prompt": "Könnten Sie die Frage bitte ___ ? (say again)",
+     "prompt": "Könnten Sie die Frage bitte ___? (say again)",
      "answers": [
       "wiederholen"
      ],
@@ -20855,7 +20863,7 @@
     },
     {
      "type": "type",
-     "prompt": "Das kann ich so ___ . (answer a question)",
+     "prompt": "Das kann ich so ___. (answer a question)",
      "answers": [
       "beantworten"
      ],
@@ -20981,7 +20989,7 @@
     },
     {
      "type": "type",
-     "prompt": "Wer frei spricht, braucht Stichwörter auf ___ . (cards for notes)",
+     "prompt": "Wer frei spricht, braucht Stichwörter auf ___. (cards for notes)",
      "answers": [
       "Moderationskarten",
       "Karten",
@@ -21018,7 +21026,7 @@
     },
     {
      "type": "type",
-     "prompt": "Das Fest ist von den Nachbarn organisiert ___ .",
+     "prompt": "Das Fest ist von den Nachbarn organisiert ___.",
      "answers": [
       "worden"
      ],
@@ -21028,7 +21036,7 @@
     },
     {
      "type": "type",
-     "prompt": "Das Zelt muss aufgebaut ___ .",
+     "prompt": "Das Zelt muss aufgebaut ___.",
      "answers": [
       "werden"
      ],
@@ -22534,7 +22542,7 @@
     },
     {
      "type": "type",
-     "prompt": "Das Fest ist von Nachbarn organisiert ___ .",
+     "prompt": "Das Fest ist von Nachbarn organisiert ___.",
      "answers": [
       "worden"
      ],
@@ -22563,7 +22571,7 @@
     },
     {
      "type": "type",
-     "prompt": "Mira weiß, dass der Preis um 15 Uhr überreicht ___ . (Präsens)",
+     "prompt": "Mira weiß, dass der Preis um 15 Uhr überreicht ___. (Präsens)",
      "answers": [
       "wird"
      ],
@@ -22586,7 +22594,7 @@
     },
     {
      "type": "type",
-     "prompt": "Der Müll muss getrennt ___ .",
+     "prompt": "Der Müll muss getrennt ___.",
      "answers": [
       "werden"
      ],
@@ -22655,7 +22663,7 @@
     },
     {
      "type": "choice",
-     "prompt": "Der Antrag ist geprüft ___ .",
+     "prompt": "Der Antrag ist geprüft ___.",
      "options": [
       "geworden",
       "werden",
@@ -22668,7 +22676,7 @@
     },
     {
      "type": "type",
-     "prompt": "Bis 22 Uhr darf Musik gespielt ___ .",
+     "prompt": "Bis 22 Uhr darf Musik gespielt ___.",
      "answers": [
       "werden"
      ],
@@ -22691,7 +22699,7 @@
     },
     {
      "type": "type",
-     "prompt": "Wir freuen uns, dass das Fest so gut organisiert ___ .",
+     "prompt": "Wir freuen uns, dass das Fest so gut organisiert ___.",
      "answers": [
       "wird"
      ],
@@ -22762,7 +22770,7 @@
     },
     {
      "type": "type",
-     "prompt": "Mehr als zweihundert Geräte sind repariert ___ .",
+     "prompt": "Mehr als zweihundert Geräte sind repariert ___.",
      "answers": [
       "worden"
      ],
@@ -22772,7 +22780,7 @@
     },
     {
      "type": "type",
-     "prompt": "Die Unterlagen müssen mitgebracht ___ .",
+     "prompt": "Die Unterlagen müssen mitgebracht ___.",
      "answers": [
       "werden"
      ],
@@ -23541,7 +23549,7 @@
       ],
       "answer": 1,
       "hint": "Read the title and the first paragraph.",
-      "explanation": "Der Verein feiert Geburtstag, and the article tells his history.",
+      "explanation": "Der Verein feiert Geburtstag, and the article tells its history.",
       "grammar": false
      },
      {
@@ -24620,7 +24628,7 @@
    },
    "listening": {
     "title": "Beim Bürgeramt und am Telefon",
-    "script": "Mitarbeiterin: Guten Tag, Herr Rossi. Sie haben einen Termin um zehn Uhr, richtig?\nLeon: Ja, genau. Ich möchte eine Meldebescheinigung für die Uni.\nMitarbeiterin: Haben Sie Ihren Pass dabei?\nLeon: Ja, hier. Und das Formular habe ich schon ausgefüllt.\nMitarbeiterin: Sehr gut. Ich prüfe das kurz. Sind Sie unter dieser Adresse schon gemeldet?\nLeon: Ja, seit Jahren. Muss ich noch etwas beantragen? Eine Aufenthaltserlaubnis zum Beispiel?\nMitarbeiterin: Nein, als EU-Bürger brauchen Sie nur die Meldebescheinigung. Sie wird gleich ausgestellt.\nLeon: Vielen Dank für Ihre Hilfe.\nMitarbeiterin: Gern geschehen. Einen schönen Tag noch!\nAnna: Hallo Mira! Wie war dein Tag?\nMira: Gut. Ich war mit Leon im Bürgeramt. Der Termin war online gebucht worden, das ist wichtig, sonst wartet man lange.\nAnna: Gut zu wissen. Ich habe heute an Mini-München gedacht.\nMira: An die Kinderstadt in München?\nAnna: Genau. Sie findet in den Sommerferien statt, aber nicht jedes Jahr. Die Kinder arbeiten, verdienen Spielgeld und wählen ihren Stadtrat.\nMira: Wir wählen auch bald: das Motto für das Fest.\nAnna: Ich stimme per Video ab!\nMira: Gute Idee. Die Stimmen werden am Samstag gezählt.",
+    "script": "Mitarbeiterin: Guten Tag, Herr Rossi. Sie haben einen Termin um zehn Uhr, richtig?\nLeon: Ja, genau. Ich möchte eine Meldebescheinigung für die Uni.\nMitarbeiterin: Haben Sie Ihren Pass dabei?\nLeon: Ja, hier. Und das Formular habe ich schon ausgefüllt.\nMitarbeiterin: Sehr gut. Ich prüfe das kurz. Sind Sie unter dieser Adresse schon gemeldet?\nLeon: Ja, seit dem Einzug in die WG. Muss ich noch etwas beantragen? Eine Aufenthaltserlaubnis zum Beispiel?\nMitarbeiterin: Nein, als EU-Bürger brauchen Sie nur die Meldebescheinigung. Sie wird gleich ausgestellt.\nLeon: Vielen Dank für Ihre Hilfe.\nMitarbeiterin: Gern geschehen. Einen schönen Tag noch!\nAnna: Hallo Mira! Wie war dein Tag?\nMira: Gut. Ich war mit Leon im Bürgeramt. Der Termin ist online gebucht worden, das ist wichtig, sonst wartet man lange.\nAnna: Gut zu wissen. Ich habe heute an Mini-München gedacht.\nMira: An die Kinderstadt in München?\nAnna: Genau. Sie findet in den Sommerferien statt, aber nicht jedes Jahr. Die Kinder arbeiten, verdienen Spielgeld und wählen ihren Stadtrat.\nMira: Wir wählen auch bald: das Motto für das Fest.\nAnna: Ich stimme per Video ab!\nMira: Gute Idee. Die Stimmen werden am Samstag gezählt.",
     "glossary": [
      {
       "de": "gern geschehen",
@@ -24683,7 +24691,7 @@
       "type": "choice",
       "prompt": "Why does Leon need no Aufenthaltserlaubnis?",
       "options": [
-       "He has lived here for many years.",
+       "He has a German passport.",
        "He has no appointment.",
        "He is an EU citizen.",
        "He is a student."
@@ -24717,8 +24725,8 @@
        "It was free."
       ],
       "answer": 2,
-      "hint": "The passive in the past: gebucht worden.",
-      "explanation": "Der Termin war online gebucht worden.",
+      "hint": "The passive in the Perfekt: gebucht worden.",
+      "explanation": "Der Termin ist online gebucht worden.",
       "grammar": false
      },
      {
@@ -24737,7 +24745,7 @@
      },
      {
       "type": "type",
-      "prompt": "Mini-München takes place in the ___ . (German word)",
+      "prompt": "Mini-München takes place in the ___. (German word)",
       "answers": [
        "Sommerferien",
        "den Sommerferien"
@@ -24790,7 +24798,7 @@
      },
      {
       "type": "type",
-      "prompt": "Das Parlament wird alle fünf Jahre ___ . (wählen)",
+      "prompt": "Das Parlament wird alle fünf Jahre ___. (wählen)",
       "answers": [
        "gewählt"
       ],
@@ -24839,7 +24847,7 @@
      },
      {
       "type": "type",
-      "prompt": "Der Euro ist in vielen Staaten eingeführt ___ .",
+      "prompt": "Der Euro ist in vielen Staaten eingeführt ___.",
       "answers": [
        "worden"
       ],
@@ -24863,7 +24871,7 @@
      },
      {
       "type": "type",
-      "prompt": "Wir hoffen, dass das Motto bald gewählt ___ .",
+      "prompt": "Wir hoffen, dass das Motto bald gewählt ___.",
       "answers": [
        "wird"
       ],
@@ -25280,7 +25288,7 @@
      },
      {
       "type": "type",
-      "prompt": "Der Verein ist vor einigen Jahren gegründet ___ .",
+      "prompt": "Der Verein ist vor einigen Jahren gegründet ___.",
       "answers": [
        "worden"
       ],
@@ -25309,7 +25317,7 @@
      },
      {
       "type": "type",
-      "prompt": "Frau Weber sagt, dass hier nicht geraucht ___ .",
+      "prompt": "Frau Weber sagt, dass hier nicht geraucht ___.",
       "answers": [
        "wird"
       ],
@@ -25332,7 +25340,7 @@
      },
      {
       "type": "type",
-      "prompt": "Die Regeln müssen beachtet ___ .",
+      "prompt": "Die Regeln müssen beachtet ___.",
       "answers": [
        "werden"
       ],
@@ -25374,7 +25382,7 @@
      },
      {
       "type": "type",
-      "prompt": "Ich möchte Ihnen heute unser Projekt ___ . (to present)",
+      "prompt": "Ich möchte Ihnen heute unser Projekt ___. (to present)",
       "answers": [
        "vorstellen"
       ],
