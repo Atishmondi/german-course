@@ -1919,7 +1919,7 @@
       }
      ],
      "deeper": {
-      "text": "Two nouns carry their own -n in the dative. Masculine n-nouns like der Nachbar take -n (mit dem Nachbarn), and plural nouns take -n (mit Kindern). This -n belongs to the noun, not to the article. When the noun is gone, only the ending of the article word is left.",
+      "text": "Two kinds of nouns carry their own -n in the dative. Masculine n-nouns like der Nachbar take -n (mit dem Nachbarn), and plural nouns take -n (mit Kindern). This -n belongs to the noun, not to the article. When the noun is gone, only the ending of the article word is left.",
       "example": {
        "de": "Ich helfe meinen Nachbarn.",
        "en": "I help my neighbours.",
@@ -2441,7 +2441,7 @@
       }
      ],
      "deeper": {
-      "text": "Wem? asks for a person in the dative. In speech people often correct a mistake by stressing the ending: Gehört das deinem Bruder? – Nein, meiner Schwester! The stress falls on the new ending, and the pronoun alone does the job.",
+      "text": "Wem? asks for a person in the dative. In speech people often correct a mistake by stressing the ending: Gehört das deinem Bruder? – Nein, meiner Schwester! The stress falls on the new ending, and the short answer does the job.",
       "example": {
        "de": "Gehört das Fahrrad deinem Bruder? Nein, meiner Schwester.",
        "en": "Does the bike belong to your brother? No, to my sister.",
@@ -3957,7 +3957,7 @@
       "text": "Was mir gefällt, … is a chunk you can use now. Why it is was and not der, die or das, and why the verb is at the end of the first part, you will understand in lesson 10. For now: say it as one block, comma included, and follow it with ist or sind.",
       "example": {
        "de": "Was mir gefällt, sind die vielen Seen.",
-       "en": "What I like is the many lakes.",
+       "en": "What I like is the many lakes. (Literally: What I like are the many lakes.)",
        "parts": [
         [
          "Was",
@@ -4131,8 +4131,8 @@
        ]
       },
       {
-       "de": "Die Mieten sind hoch, deshalb suchen viele eine Wohnung.",
-       "en": "Rents are high, therefore many look for a flat.",
+       "de": "Die Mieten sind hoch, deshalb ziehen viele an den Stadtrand.",
+       "en": "Rents are high, therefore many move to the edge of town.",
        "parts": [
         [
          "Die",
@@ -4155,7 +4155,7 @@
          "other"
         ],
         [
-         "suchen",
+         "ziehen",
          "verb"
         ],
         [
@@ -4163,11 +4163,15 @@
          "subject"
         ],
         [
-         "eine",
+         "an",
+         "preposition"
+        ],
+        [
+         "den",
          "article"
         ],
         [
-         "Wohnung.",
+         "Stadtrand.",
          "noun"
         ]
        ]
@@ -4910,7 +4914,7 @@
     {
      "intro": true,
      "title": "Before we start: 'Gibt es irgendeine Kneipe?'",
-     "body": "On Sunday the WG wants to go out, but nobody knows exactly where. They ask Herr Ali, who has lived in Berlin since 2001. You already say jemand and etwas. Today you add irgend-: a small prefix that means 'I do not know which' or 'I do not mind which'. It makes you sound relaxed.",
+     "body": "On Sunday the WG wants to go out, but nobody knows exactly where. They ask Herr Ali, who knows Berlin well. You already say jemand and etwas. Today you add irgend-: a small prefix that means 'I do not know which' or 'I do not mind which'. It makes you sound relaxed.",
      "steps": [
       "You already know: Hat jemand eine Idee? (Does anyone have an idea?)",
       "New today: Hat irgendjemand eine Idee? Gibt es irgendwo einen Biergarten?",
@@ -5528,7 +5532,7 @@
       },
       {
        "de": "Er hat irgendwas gesagt, aber ich habe es nicht verstanden.",
-       "en": "They said something or other, but I did not understand it.",
+       "en": "He said something or other, but I did not understand it.",
        "parts": [
         [
          "Er",
@@ -5626,7 +5630,7 @@
     },
     {
      "title": "irgendwo and irgendwohin",
-     "body": "Irgendwo answers the question wo?: where something is. Irgendwohin answers wohin?: where you go. You know this pair from A1, chapter 11. Wir sind irgendwo means we are in some place. Wir gehen irgendwohin means we are going to some place. The verb tells you which one you need.",
+     "body": "Irgendwo answers the question wo?: where something is. Irgendwohin answers wohin?: where you go. You know this pair from A1, chapters 7 and 9. Wir sind irgendwo means we are in some place. Wir gehen irgendwohin means we are going to some place. The verb tells you which one you need.",
      "lead": "Place words come with a pair: wo for a place and wohin for a direction. Irgend- does not change that rule, so this card checks it and shows the pair in use.",
      "examples": [
       {
@@ -6742,7 +6746,7 @@
       }
      ],
      "deeper": {
-      "text": "Masculine and feminine are two different words: ein Angestellter (man) and eine Angestellte (woman). In the plural they are the same: die Angestellten, or Angestellte without article. So the article or the verb tells you who is meant. In the singular you can always see the sex in the ending: -er for a man, -e for a woman.",
+      "text": "Masculine and feminine are two different words: ein Angestellter (man) and eine Angestellte (woman). In the plural they are the same: die Angestellten, or Angestellte without article. So the article or the verb tells you who is meant. In the singular the article and the ending show the sex: der Angestellte or ein Angestellter for a man, die or eine Angestellte for a woman.",
       "example": {
        "de": "Eine Angestellte hat gekündigt.",
        "en": "An employee (woman) has resigned.",
@@ -8945,8 +8949,8 @@
      "deeper": {
       "text": "A good report separates facts from opinion. Facts come with zeigen and folgen: Die Umfrage zeigt … The opinion comes with finde ich or Mein Vorschlag, in a separate sentence or paragraph. A reader must always see what is measured and what is your idea. Mixing them makes a report look weak.",
       "example": {
-       "de": "Die Umfrage zeigt viel, aber das ist nur meine Meinung.",
-       "en": "The survey shows a lot, but that is only my opinion.",
+       "de": "Die Umfrage zeigt, dass 22 von 40 Befragten die Bahn nehmen. Ich finde, wir brauchen mehr Züge.",
+       "en": "The survey shows that 22 of 40 respondents take the train. I think we need more trains.",
        "parts": [
         [
          "Die",
@@ -8957,35 +8961,63 @@
          "subject"
         ],
         [
-         "zeigt",
+         "zeigt,",
          "verb"
         ],
         [
-         "viel,",
-         "object"
-        ],
-        [
-         "aber",
+         "dass",
          "conjunction"
         ],
         [
-         "das",
-         "article"
-        ],
-        [
-         "ist",
-         "verb"
-        ],
-        [
-         "nur",
+         "22",
          "other"
         ],
         [
-         "meine",
+         "von",
+         "preposition"
+        ],
+        [
+         "40",
+         "other"
+        ],
+        [
+         "Befragten",
+         "noun"
+        ],
+        [
+         "die",
          "article"
         ],
         [
-         "Meinung.",
+         "Bahn",
+         "object"
+        ],
+        [
+         "nehmen.",
+         "verbend"
+        ],
+        [
+         "Ich",
+         "subject"
+        ],
+        [
+         "finde,",
+         "verb"
+        ],
+        [
+         "wir",
+         "subject"
+        ],
+        [
+         "brauchen",
+         "verb"
+        ],
+        [
+         "mehr",
+         "other"
+        ],
+        [
+         "Züge.",
          "object"
         ]
        ]
@@ -9000,7 +9032,7 @@
     },
     {
      "title": "Put it together: Mira's Bericht",
-     "body": "Here is Mira's finished report, about 80 words. Read it once for the content. Read it a second time and find the four parts: topic, people, results, conclusion. Then find three linking words or number words. The report uses everything from this lesson and from lessons 4 and 5.",
+     "body": "Here is Mira's finished report, about 70 words. Read it once for the content. Read it a second time and find the four parts: topic, people, results, conclusion. Then find three linking words or number words. The report uses everything from this lesson and from lessons 4 and 5.",
      "lead": "You have all the pieces. This card shows them together in one finished text that you can use as a model for your own reports.",
      "examples": [
       {
@@ -9814,7 +9846,7 @@
     {
      "title": "Etwas Neues: the rule",
      "body": "After etwas, nichts, viel, wenig and mehr an adjective can stand alone. Write it with a capital letter and add -es. Etwas already means \"a thing\", so you do not need a noun. The word is neuter, and nominative and accusative look the same.",
-     "lead": "Last chapter you met adjectives that stand for people. Now the same trick works for things: after etwas, nichts or viel the adjective stands alone and takes a capital letter plus -es.",
+     "lead": "In lesson 5 you met adjectives that stand for people. Now the same trick works for things: after etwas, nichts or viel the adjective stands alone and takes a capital letter plus -es.",
      "examples": [
       {
        "de": "Es gibt heute etwas Neues.",
@@ -11510,7 +11542,7 @@
      "examples": [
       {
        "de": "In Zürich nimmt man das Tram, in Berlin die Straßenbahn.",
-       "en": "In Zürich you take the Tram, in Berlin the Straßenbahn.",
+       "en": "In Zürich people say das Tram, in Berlin die Straßenbahn.",
        "parts": [
         [
          "In",
@@ -12558,7 +12590,7 @@
       "Leon: Und nach dem Punkt geht die Stimme nach unten?",
       "Herr Ali: Genau. Bei einer Frage wie „Fahren wir mit dem Tram?“ geht sie nach oben.",
       "Leon: Wie sagt man in Zürich Fahrrad?",
-      "Herr Ali: Dort sagt man Velo. Und die Fahrkarte heisst Billett.",
+      "Herr Ali: Dort sagt man Velo. Und die Fahrkarte heißt Billett.",
       "Leon: Und was war für Sie das Schönste in Zürich?",
       "Herr Ali: Das Schönste war für mich der See, und die Badi im Sommer."
      ]
@@ -15516,7 +15548,7 @@
       }
      ],
      "deeper": {
-      "text": "The was-clause is a comment, and it never changes: was stays was with any gender or number, and it is never mein or dein. In English which also starts a new thought, and the same is true here. The comma and the verb at the end show that the clause still belongs to the sentence before it, so you cannot start it with a capital letter.",
+      "text": "The was-clause is a comment, and it never changes: was stays was, whatever the gender or number of the sentence before it. In English which also starts a new thought, and the same is true here. The comma and the verb at the end show that the clause still belongs to the sentence before it, so you never write it as a separate sentence.",
       "example": {
        "de": "Die Stadt wächst stark, was nicht alle freut.",
        "en": "The city grows fast, which does not please everyone.",
@@ -16796,7 +16828,7 @@
       }
      ],
      "deeper": {
-      "text": "With da and dort the first word is stressed and the comma follows: Da, wo ich arbeite, gibt es einen Park. The whole wo-clause is the subject of the sentence for the verb gibt. In very casual speech you hear wo also for time: In dem Moment, wo er kam. It is common in speaking, but you should avoid it in writing and use als instead.",
+      "text": "With da and dort the first word is stressed and the comma follows: Da, wo ich arbeite, gibt es einen Park. The whole phrase da, wo ich arbeite stands in position 1, so the verb gibt follows right after the second comma. In very casual speech you hear wo also for time: In dem Moment, wo er kam. It is common in speaking, but you should avoid it in writing and use als instead.",
       "example": {
        "de": "Da, wo ich wohne, ist es ruhig.",
        "en": "Where I live it is quiet.",
@@ -17859,7 +17891,7 @@
     },
     {
      "type": "choice",
-     "prompt": "What is a Ortsschild?",
+     "prompt": "What is das Ortsschild?",
      "options": [
       "a map of the region",
       "a sign with the name of the town",
@@ -20508,7 +20540,7 @@
      },
      {
       "type": "choice",
-      "prompt": "How is the connection of the company by train and bus?",
+      "prompt": "How is the company's connection by train and bus?",
       "options": [
        "bad",
        "unknown",
@@ -21021,7 +21053,7 @@
    },
    "listening": {
     "title": "Anruf im Hostel",
-    "script": "Hotelmitarbeiter: Hostel Leipzig, guten Tag. Was kann ich für Sie tun?\nLeon: Guten Tag, hier spricht Leon Rossi. Ich habe vor zwei Tagen eine E-Mail geschrieben. Wir möchten im Oktober zwei Nächte bleiben.\nHotelmitarbeiter: Ja, ich habe Ihre Anfrage hier. Wie viele Personen sind Sie?\nLeon: Wir sind vier Personen. Gibt es noch ein Zimmer mit vier Betten?\nHotelmitarbeiter: Ja, aber nur am zweiten Wochenende. Am ersten Wochenende ist leider nichts mehr frei.\nLeon: Das ist gut, das zweite Wochenende passt uns. Haben Sie auch etwas Ruhiges? Wir möchten nicht an der lauten Straße schlafen.\nHotelmitarbeiter: Das Zimmer geht auf den Hof, da ist es ruhig. Und das Beste ist: Der Hauptbahnhof ist ganz nah.\nLeon: Das klingt wunderbar. Kann man das Frühstück dazu buchen?\nHotelmitarbeiter: Ja, das können Sie. Möchten Sie das?\nLeon: Nein, danke. Wir frühstücken lieber in der Stadt. Aber wir suchen etwas Typisches zum Abendessen. Haben Sie einen Tipp?\nHotelmitarbeiter: Gehen Sie doch in Auerbachs Keller, den kennt man aus Goethes Faust.\nLeon: Danke, das machen wir. Wie bestätige ich die Buchung?\nHotelmitarbeiter: Schicken Sie uns bitte eine kurze Nachricht mit Ihrem Namen, dann ist alles in Ordnung.\nLeon: Ich schreibe gleich. Auf Wiederhören!\nHotelmitarbeiter: Auf Wiederhören, Herr Rossi, und alles Gute für die Reise!",
+    "script": "Hostelmitarbeiter: Hostel Leipzig, guten Tag. Was kann ich für Sie tun?\nLeon: Guten Tag, hier spricht Leon Rossi. Ich habe vor zwei Tagen eine E-Mail geschrieben. Wir möchten im Oktober zwei Nächte bleiben.\nHostelmitarbeiter: Ja, ich habe Ihre Anfrage hier. Wie viele Personen sind Sie?\nLeon: Wir sind vier Personen. Gibt es noch ein Zimmer mit vier Betten?\nHostelmitarbeiter: Ja, aber nur am zweiten Wochenende. Am ersten Wochenende ist leider nichts mehr frei.\nLeon: Das ist gut, das zweite Wochenende passt uns. Haben Sie auch etwas Ruhiges? Wir möchten nicht an der lauten Straße schlafen.\nHostelmitarbeiter: Das Zimmer geht auf den Hof, da ist es ruhig. Und das Beste ist: Der Hauptbahnhof ist ganz nah.\nLeon: Das klingt wunderbar. Kann man das Frühstück dazu buchen?\nHostelmitarbeiter: Ja, das können Sie. Möchten Sie das?\nLeon: Nein, danke. Wir frühstücken lieber in der Stadt. Aber wir suchen etwas Typisches zum Abendessen. Haben Sie einen Tipp?\nHostelmitarbeiter: Gehen Sie doch in Auerbachs Keller, den kennt man aus Goethes Faust.\nLeon: Danke, das machen wir. Wie bestätige ich die Buchung?\nHostelmitarbeiter: Schicken Sie uns bitte eine kurze Nachricht mit Ihrem Namen, dann ist alles in Ordnung.\nLeon: Ich schreibe gleich. Auf Wiederhören!\nHostelmitarbeiter: Auf Wiederhören, Herr Rossi, und alles Gute für die Reise!",
     "glossary": [
      {
       "de": "buchen",
@@ -21169,7 +21201,7 @@
      },
      {
       "type": "type",
-      "prompt": "Der Hotelmitarbeiter wünscht Leon alles ___ für die Reise.",
+      "prompt": "Der Hostelmitarbeiter wünscht Leon alles ___ für die Reise.",
       "answers": [
        "Gute"
       ],
