@@ -1320,8 +1320,8 @@
      "en": "hip",
      "examples": [
       {
-       "de": "Frau Weber hat Schmerzen an der Hüfte.",
-       "en": "Frau Weber has pain in the hip."
+       "de": "Der alte Mann hat Schmerzen an der Hüfte.",
+       "en": "The old man has pain in his hip."
       },
       {
        "de": "Die Hüfte tut weh.",
@@ -1534,7 +1534,7 @@
    ],
    "grammar": {
     "topic": "Offering help and hospital rules (use of lesson 1, no new rule)",
-    "point": "Offer help with Soll ich …?, Kann ich … helfen?, Ich könnte … or Darf ich …?. Helfen takes the dative: Kann ich Ihnen helfen? Hospital rules use Sie commands with the reflexive pronoun and a body part: Desinfizieren Sie sich bitte die Hände.",
+    "point": "Offer help with Soll ich …?, Kann ich … helfen?, Ich könnte … or Darf ich …? Helfen takes the dative: Kann ich Ihnen helfen? Hospital rules use Sie commands with the reflexive pronoun and a body part: Desinfizieren Sie sich bitte die Hände.",
     "oneLine": "Kann ich Ihnen helfen?",
     "mistake": {
      "wrong": "Kann ich Sie helfen?",
@@ -1900,7 +1900,7 @@
       }
      ],
      "deeper": {
-      "text": "The rules are a tendency and differ between hospitals. The visiting times hang at the entrance and on the ward, so read them there. Some wards have shorter times, some allow more guests. When you are unsure, ask the nurse: Darf ich noch bleiben? That question is polite and shows that you respect the ward.",
+      "text": "The rules differ between hospitals. The visiting times hang at the entrance and on the ward, so read them there. Some wards have shorter times, some allow more guests. When you are unsure, ask the nurse: Darf ich noch bleiben? That question is polite and shows that you respect the ward.",
       "example": {
        "de": "Die Besuchszeiten hängen am Eingang.",
        "en": "The visiting times hang at the entrance.",
@@ -2023,7 +2023,7 @@
       }
      ],
      "deeper": {
-      "text": "Der Patient belongs to the n-declension, which you know from B1 chapter 1: den Patienten, dem Patienten. Der Pfleger is not an n-noun: der Pfleger, dem Pfleger. Both end in -er or -ent, so look at each word separately. Because you often talk about patients in hospital stories, this is a useful detail to remember.",
+      "text": "Der Patient belongs to the n-declension, which you know from B1 chapter 1: den Patienten, dem Patienten. Der Pfleger is not an n-noun: der Pfleger, dem Pfleger. Nouns ending in -ent (der Student, der Patient) are usually n-nouns, nouns in -er usually are not, so check each word separately. Because you often talk about patients in hospital stories, this is a useful detail to remember.",
       "example": {
        "de": "Die Ärztin spricht mit dem Patienten.",
        "en": "The doctor speaks with the patient.",
@@ -2104,7 +2104,7 @@
     },
     {
      "title": "Offering help: Soll ich …? Kann ich Ihnen helfen?",
-     "body": "To offer help, use Soll ich …?, Kann ich … helfen?, Ich könnte … or Darf ich …?. Helfen takes the dative: Kann ich Ihnen helfen? The infinitive stands at the end, as with every modal verb.",
+     "body": "To offer help, use Soll ich …?, Kann ich … helfen?, Ich könnte … or Darf ich …? Helfen takes the dative: Kann ich Ihnen helfen? The infinitive stands at the end, as with every modal verb.",
      "lead": "Mira and Leon want to do something for Frau Weber. This card gives four ways to offer help, from direct to very polite, and shows the dative with helfen.",
      "examples": [
       {
@@ -2446,7 +2446,7 @@
       }
      ],
      "deeper": {
-      "text": "Notice Sie haben Besuch. The word Besuch means both the visit and the visitors, and it has no plural. You say Frau Weber hat Besuch, not Besuche. In German you also say Besuch bekommen (to get visitors). This is a small phrase that you will hear very often on a ward.",
+      "text": "Notice Sie haben Besuch. The word Besuch means both the visit and the visitors. When it means visitors it stays singular: Frau Weber hat Besuch, not Besuche. In German you also say Besuch bekommen (to get visitors). This is a small phrase that you will hear very often on a ward.",
       "example": {
        "de": "Frau Weber hat heute viel Besuch.",
        "en": "Frau Weber has a lot of visitors today.",
@@ -2563,7 +2563,7 @@
       "Ruhe"
      ],
      "answer": 1,
-     "hint": "Which word contains the word visit?",
+     "hint": "Read the three headings and ask which one is about times.",
      "explanation": "Besuchszeiten tells you the visiting hours.",
      "grammar": false
     },
@@ -3102,7 +3102,7 @@
     },
     {
      "title": "What to bring Frau Weber",
-     "body": "Mira and Leon visit Frau Weber and ask what she wants. She answers with wishes. Read the dialogue in the steps and look for mir and sich. They stand next to things she wants: a Hörbuch, a Kreuzworträtsel, Hausschuhe, Pralinen.",
+     "body": "Mira and Leon visit Frau Weber and ask what she wants. She answers with wishes. Read the dialogue in the steps and look for mir. It stands next to things she wants: a Hörbuch, a Kreuzworträtsel, Hausschuhe, Pralinen.",
      "lead": "First the scene in the hospital room. Listen to Frau Weber and look for the little word mir and its friends, in a place where there is no body part at all.",
      "examples": [
       {
@@ -3894,7 +3894,7 @@
     },
     {
      "title": "Gute Besserung! Wishes",
-     "body": "To wish something to another person use the dative: Ich wünsche dir gute Besserung! To wish something for yourself, use mir: Ich wünsche mir ein Hörbuch. After wünschen you can also use a dass-clause: Ich wünsche mir, dass du bald kommst.",
+     "body": "To wish another person something, use the dative: Ich wünsche dir gute Besserung! To wish something for yourself, use mir: Ich wünsche mir ein Hörbuch. After wünschen you can also use a dass-clause: Ich wünsche mir, dass du bald kommst.",
      "lead": "The last card brings the lesson back to the hospital. It shows how to wish something to another person and to yourself, and the fixed phrase for sick people.",
      "examples": [
       {
@@ -3921,7 +3921,7 @@
       },
       {
        "de": "Ich wünsche mir, dass du bald kommst.",
-       "en": "I wish that you come soon.",
+       "en": "I would like you to come soon.",
        "parts": [
         [
          "Ich",
@@ -3969,7 +3969,7 @@
       }
      ],
      "deeper": {
-      "text": "Gute Besserung is only for sick or hurt people. For other occasions you say Alles Gute, for example before an exam or for a birthday. A warmer, informal wish to a friend is Werde bald wieder gesund! You can also write it on a card. The word Besserung means improvement, and gute is the adjective without an article, just as in Gute Nacht.",
+      "text": "Gute Besserung is only for sick or hurt people. For other occasions you say Alles Gute, for example for a birthday, or Viel Erfolg before an exam. A warmer, informal wish to a friend is Werde bald wieder gesund! You can also write it on a card. The word Besserung means improvement, and gute is the adjective without an article, just as in Gute Nacht.",
       "example": {
        "de": "Werde bald wieder gesund!",
        "en": "Get well again soon!",
@@ -4050,11 +4050,11 @@
      "type": "build",
      "prompt": "Put in order: Today I treat myself to a break. (Start with Heute.)",
      "tokens": [
-      "Heute",
-      "gönne",
       "ich",
+      "gönne",
+      "eine Pause.",
       "mir",
-      "eine Pause."
+      "Heute"
      ],
      "answer": [
       "Heute",
@@ -4894,7 +4894,7 @@
        ]
       }
      },
-     "more": "Picture a traffic light with three colours. Müssen is red: you have to. Dürfen is green: you may. When you add nicht, the lights change differently. Nicht müssen turns into a free choice: you can, but you do not have to. Brauchen + nicht + zu says exactly that, only with a more written feel. Nicht dürfen, however, is a wall: it is not allowed. If you only keep one thing, keep this: no need is brauchen, no permission is dürfen.",
+     "more": "Picture a traffic light. Müssen is red: you have to. Dürfen is green: you may. When you add nicht, the lights change differently. Nicht müssen turns into a free choice: you can, but you do not have to. Brauchen + nicht + zu says exactly that, only with a more written feel. Nicht dürfen, however, is a wall: it is not allowed. If you only keep one thing, keep this: no need is brauchen, no permission is dürfen.",
      "table": {
       "headers": [
        "With müssen",
@@ -5184,7 +5184,7 @@
        ]
       }
      },
-     "more": "Imagine a short bridge. Without nur, brauchen needs a nicht or a kein. That is the rule most people learn, and it is a good safe one. Nur is the little exception that opens a second door: you only have to do this one thing. Because the meaning is not negative, nothing is taken away, you just say that very little is needed. When you hear nur next to brauchen, think of the word only: only call, only ask, only ring.",
+     "more": "Imagine a rule with one small exception. Without nur, brauchen needs a nicht or a kein. That is the rule most people learn, and it is a good safe one. Nur is the little exception that opens a second door: you only have to do this one thing. Because the meaning is not negative, nothing is taken away, you just say that very little is needed. When you hear nur next to brauchen, think of the word only: only call, only ask, only ring.",
      "table": {
       "headers": [
        "Meaning",
@@ -5200,7 +5200,7 @@
         "Ihr braucht nur anzurufen."
        ],
        [
-        "no object needed",
+        "no need, with kein + noun",
         "Ihr braucht keinen Anruf zu machen."
        ]
       ]
@@ -5506,7 +5506,7 @@
        ]
       }
      },
-     "more": "Picture a small train again. In a normal sentence the engine, brauchst, is in the front and the carriage, kommen, is at the back. Inside a dass clause the whole train turns around: the engine now sits at the very back, and the carriage with its zu comes before it. Nothing else changes: the same words, only reversed at the end. Practise it by saying the short sentence first and then adding dass in front.",
+     "more": "Picture a small train. In a normal sentence the engine, brauchst, is in the front and the carriage, kommen, is at the back. Inside a dass clause the whole train turns around: the engine now sits at the very back, and the carriage with its zu comes before it. Nothing else changes: the same words, only reversed at the end. Practise it by saying the short sentence first and then adding dass in front.",
      "table": {
       "headers": [
        "Main clause",
@@ -6178,7 +6178,7 @@
     {
      "intro": true,
      "title": "Before we start: from 'Mach das nicht!' to 'Pass auf, dass du dich nicht verbrennst!'",
-     "body": "Leon cooks for Frau Weber, and the pan is hot. A good warning is short and clear, but it can also explain what you want to avoid. Today you warn someone politely and say what happened after a small accident, with the dative pronouns from lesson 1 and 3.",
+     "body": "Leon cooks for Frau Weber, and the pan is hot. A good warning is short and clear, but it can also explain what you want to avoid. Today you warn someone politely and say what happened after a small accident, with the dative pronouns from lessons 1 and 3.",
      "steps": [
       "You already know: Sei vorsichtig! and Mach das nicht! (short commands)",
       "New today: Pass auf, dass du dir nicht den Finger verbrennst! (a warning with a reason)",
@@ -6298,7 +6298,7 @@
        "why": "New today: warnen vor + dative."
       }
      ],
-     "more": "A warning has two jobs: it must be fast, and it must be clear. For that, German has short words like Vorsicht or Achtung. When you have a second more, you add the danger: Pass auf, dass du nicht rutschst. That sentence is a command plus a reason, like a small safety rule. In a kitchen, on stairs or in a lab, friends say it all the time. You use it to care for people, not to scare them."
+     "more": "A warning has two jobs: it must be fast, and it must be clear. For that, German has short words like Vorsicht or Achtung. When you have a little more time, you add the danger: Pass auf, dass du nicht rutschst. That sentence is a command plus a reason, like a small safety rule. In a kitchen, on stairs or in a lab, friends say it all the time. You use it to care for people, not to scare them."
     },
     {
      "title": "Leon cooks for Frau Weber",
@@ -7095,7 +7095,7 @@
      "examples": [
       {
        "de": "Du brauchst nicht zu erschrecken, aber die Pfanne ist heiß.",
-       "en": "You do not need to be afraid, but the pan is hot.",
+       "en": "You do not need to be alarmed, but the pan is hot.",
        "parts": [
         [
          "Du",
@@ -7205,9 +7205,9 @@
       }
      ],
      "deeper": {
-      "text": "Aber after the calming phrase is the key: the first half calms and the second half gives the information. Keine Angst, aber … is friendly because it respects the other person. In the Kochkurs, the Kursleiter says to a learner with a small burn: Keine Angst, aber zeigen Sie die Hand bitte der Ärztin.",
+      "text": "Aber after the calming phrase is the key: the first half calms and the second half gives the information. Keine Angst, aber … is friendly because it respects the other person. In the Kochkurs, the Kursleiter says to a learner with a small burn: Keine Angst, aber zeigen Sie bitte der Ärztin die Hand.",
       "example": {
-       "de": "Keine Angst, aber zeigen Sie die Hand bitte der Ärztin.",
+       "de": "Keine Angst, aber zeigen Sie bitte der Ärztin die Hand.",
        "en": "No fear, but please show your hand to the doctor.",
        "parts": [
         [
@@ -7231,14 +7231,6 @@
          "subject"
         ],
         [
-         "die",
-         "article"
-        ],
-        [
-         "Hand",
-         "object"
-        ],
-        [
          "bitte",
          "other"
         ],
@@ -7247,8 +7239,16 @@
          "article"
         ],
         [
-         "Ärztin.",
+         "Ärztin",
          "dative"
+        ],
+        [
+         "die",
+         "article"
+        ],
+        [
+         "Hand.",
+         "object"
         ]
        ]
       }
@@ -7442,7 +7442,7 @@
       "mir"
      ],
      "hint": "Dative reflexive pronoun with ich.",
-     "explanation": "Mir: ich, with an accusative object after it.",
+     "explanation": "Mir: sich in den Finger schneiden takes the dative pronoun, like the body-part verbs of lesson 1.",
      "grammar": true
     },
     {
@@ -8474,7 +8474,7 @@
        ]
       }
      },
-     "more": "Think of the two dative and accusative pronouns as a small test. If the sentence has an extra thing that you do something to, like die Zähne or den Finger, use mir. If you only do something to yourself, like move or eat in a certain way, there is no extra thing, so use mich. Sich bewegen and sich ernähren are the second kind. They talk about you, not about a body part, which is why the pronoun is accusative.",
+     "more": "Think of the choice between mir and mich as a small test. If the sentence has an extra thing that you do something to, like die Zähne or den Finger, use mir. If you only do something to yourself, like move or eat in a certain way, there is no extra thing, so use mich. Sich bewegen and sich ernähren are the second kind. They talk about you, not about a body part, which is why the pronoun is accusative.",
      "table": {
       "headers": [
        "Verb",
@@ -8498,8 +8498,8 @@
     },
     {
      "title": "An info text",
-     "body": "Info texts speak to everyone, so they often use man and the Sie-form: Man sollte sich bewegen. Sie brauchen nicht … zu …. Read a short text like a detective: first look at the title and headings, then look for the three tips. Underline the verbs, they show what to do.",
-     "lead": "Here you practise finding information. The text is short, but the strategy is general: skim for the main points before you read every word.",
+     "body": "Info texts speak to everyone, so they often use man and the Sie-form: Man sollte sich bewegen. Sie brauchen nicht … zu …. Read a leaflet like a detective: first the title and headings, then the advice. Underline the verbs, they show what to do. The three examples below are the tips of a short health leaflet.",
+     "lead": "Here you practise finding information. The three examples are the tips of a short leaflet, and the strategy is general: skim for the main points before you read every word.",
      "examples": [
       {
        "de": "Man sollte sich jeden Tag bewegen.",
@@ -8998,7 +8998,7 @@
      ],
      "answer": 2,
      "hint": "Ich-form of the verb.",
-     "explanation": "Bewege: ich-form of sich bewegen.",
+     "explanation": "Bewege: the ich-form ends in -e.",
      "grammar": true
     },
     {
@@ -9218,8 +9218,8 @@
        "en": "I got into the habit of getting up early."
       },
       {
-       "de": "Leon gewöhnt sich an, mehr Wasser zu trinken.",
-       "en": "Leon is getting into the habit of drinking more water."
+       "de": "Leon hat sich angewöhnt, mehr Wasser zu trinken.",
+       "en": "Leon has got into the habit of drinking more water."
       }
      ],
      "forms": "gewöhnt sich an, hat sich angewöhnt"
@@ -9550,7 +9550,7 @@
       },
       {
        "de": "Ich habe weder Zeit noch Lust.",
-       "en": "I have neither time nor desire.",
+       "en": "I have neither time nor inclination.",
        "parts": [
         [
          "Ich",
@@ -9589,11 +9589,11 @@
      "steps": [
       "Ben: Ich bin unentschlossen. Entweder ich lerne weiter, oder ich gehe eine Stunde laufen.",
       "Mira: Laufen? Ich habe weder Zeit noch Kraft. Meine Präsentation ist am Montag.",
-      "Ben: Du hast heute auch weder gefrühstückt noch zu Mittag gegessen.",
+      "Ben: Du hast heute weder gefrühstückt noch zu Mittag gegessen.",
       "Mira: Stimmt, ich habe keinen Appetit. Das ist die Prüfungsphase!",
       "Leon: Dann machen wir es so: Entweder koche ich schnell Nudeln, oder wir bestellen etwas.",
       "Ben: Ich nehme gern die Nudeln.",
-      "Mira: Ich weiß nicht … Ich bin gerade weder hungrig noch müde, nur nervös.",
+      "Mira: Ich weiß nicht … Ich bin gerade weder hungrig noch entspannt, nur nervös.",
       "Leon: Dann essen wir zusammen und machen danach eine Lernpause."
      ],
      "examples": [
@@ -9856,7 +9856,7 @@
       }
      ],
      "deeper": {
-      "text": "Entweder … oder says that exactly one of the two is possible. Plain oder is softer: Wir lernen heute oder morgen leaves room for both days. So entweder is a small signal: choose one, not both. Compare the English either … or, which works the same way, and note that the German pair never needs a comma.",
+      "text": "Entweder … oder says that exactly one of the two is possible. Plain oder is softer: Wir lernen heute oder morgen leaves room for both days. So entweder is a small signal: choose one, not both. Compare the English either … or, which works the same way, and note that the German pair needs no comma when it joins words or phrases.",
       "example": {
        "de": "Wir nehmen entweder den Bus oder die Bahn.",
        "en": "We take either the bus or the train.",
@@ -10104,7 +10104,7 @@
      "examples": [
       {
        "de": "Ich habe weder Zeit noch Lust.",
-       "en": "I have neither time nor desire.",
+       "en": "I have neither time nor inclination.",
        "parts": [
         [
          "Ich",
@@ -10194,7 +10194,7 @@
       }
      ],
      "deeper": {
-      "text": "Weder … noch connects equal parts: two nouns, two adjectives or two verbs. With two subjects the verb usually stays singular if you want to say the sentence quickly: Weder Mira noch Ben hat Zeit. You may also hear the plural haben. Treat this as something to recognise, not to produce yet. Just remember that weder and noch always come as a pair.",
+      "text": "Weder … noch connects equal parts: two nouns, two adjectives or two verbs. With two subjects the verb is usually singular: Weder Mira noch Ben hat Zeit. You may also hear the plural haben. Treat this as something to recognise, not to produce yet. Just remember that weder and noch always come as a pair.",
       "example": {
        "de": "Weder Mira noch Ben hat heute Zeit.",
        "en": "Neither Mira nor Ben has time today.",
@@ -10323,7 +10323,7 @@
       },
       {
        "de": "Sie will weder lernen noch schlafen.",
-       "en": "She wants to neither study nor sleep.",
+       "en": "She wants neither to study nor to sleep.",
        "parts": [
         [
          "Sie",
@@ -10356,7 +10356,7 @@
       "text": "There is also a formal order that starts with weder: Weder habe ich heute Zeit, noch habe ich Lust. Here weder and noch each open a whole sentence and the verb follows right after them. It sounds more formal than the simple version. Recognise it when you read it, but use the simple order in your own sentences.",
       "example": {
        "de": "Weder habe ich heute Zeit, noch habe ich Lust.",
-       "en": "I have neither time today, nor do I have desire.",
+       "en": "I have neither time today, nor do I feel like it.",
        "parts": [
         [
          "Weder",
@@ -10742,7 +10742,7 @@
        ]
       }
      },
-     "more": "Four little helpers stand at the door of your sentence. Und says: both, please. Oder says: one or maybe both, you decide. Entweder … oder says: exactly one, no more. Weder … noch says: neither. Ask yourself one thing before you choose: how many of the two things can be true? Two, maybe two, one, or none. The number picks the helper, and the helper picks the sentence.",
+     "more": "Four little helpers stand at the door of your sentence. Und says: both, please. Oder says: one or maybe both, you decide. Entweder … oder says: exactly one, no more. Weder … noch says: neither. Ask yourself one thing before you choose: how many of the two things can be true? Both, one or both, exactly one, or none. The number picks the helper, and the helper picks the sentence.",
      "table": {
       "headers": [
        "You mean",
@@ -10800,7 +10800,7 @@
     },
     {
      "type": "type",
-     "prompt": "Say in German: I have neither time nor desire.",
+     "prompt": "Say in German: I have neither time nor inclination.",
      "answers": [
       "Ich habe weder Zeit noch Lust."
      ],
@@ -11122,7 +11122,7 @@
      "examples": [
       {
        "de": "Sport ist für mich ein guter Ausgleich.",
-       "en": "Sport is a good balance for me."
+       "en": "Exercise is a good counterbalance for me."
       },
       {
        "de": "Als Ausgleich zum Lernen gehe ich laufen.",
@@ -11390,7 +11390,7 @@
     },
     {
      "title": "Ben learns with music",
-     "body": "Read the chat between Mira and Ben. It is about music while studying. Listen for two new pairs of words. Both are used to say that two things are true at the same time. Notice that no verb changes its place.",
+     "body": "Read the chat between Mira and Ben. It is about music while studying. Look for two new pairs of words. Both are used to say that two things are true at the same time. Notice that no verb changes its place.",
      "lead": "Before the rules, a short real chat. Mira hears music through the wall and asks Ben about it. Read once, underline the two new pairs, and see which things they connect. The next cards take them apart.",
      "steps": [
       "Mira: Ben, was hörst du eigentlich beim Lernen? Ich höre dich durch die Wand.",
@@ -11523,7 +11523,7 @@
        ]
       }
      },
-     "more": "Imagine the chat as a tiny stage. Ben says the two words that make up the pairs, and Mira just listens. Notice how natural both sound: sowohl … als auch sounds a little calm and factual, while nicht nur … sondern auch sounds lively. Notice also that you do not need any new verb form to use them. Your normal sentence stays exactly as it is."
+     "more": "Imagine the chat as a tiny stage. Ben uses both pairs, and Mira picks up sowohl … als auch in her answer. Notice how natural both sound: sowohl … als auch sounds a little calm and factual, while nicht nur … sondern auch sounds lively. Notice also that you do not need any new verb form to use them. Your normal sentence stays exactly as it is."
     },
     {
      "title": "sowohl … als auch: both count",
@@ -12123,7 +12123,7 @@
       }
      ],
      "deeper": {
-      "text": "Repeating the subject makes the second half stand out a little more. Leon kocht nicht nur gern, sondern er isst auch gern is a bit more lively than the shorter version without er. In both versions the verb stays in second place in the second half.",
+      "text": "Repeating the subject makes the second half stand out a little more. Leon kocht nicht nur gern, sondern er isst auch gern is a bit more lively than the shorter version without er. In the long version the verb stays in second place, right after er.",
       "example": {
        "de": "Leon kocht nicht nur gern, sondern er isst auch gern.",
        "en": "Leon not only likes cooking, he also likes eating.",
@@ -12257,7 +12257,7 @@
       }
      ],
      "deeper": {
-      "text": "Komponist is an n-noun: der Komponist, den Komponisten, dem Komponisten, des Komponisten, and the plural die Komponisten. Nouns ending in -ist belong to this family, just like Student. Mira says Ich spreche mit dem Komponisten, never mit dem Komponist. That small -en is the whole trick.",
+      "text": "Komponist is an n-noun: der Komponist, den Komponisten, dem Komponisten, des Komponisten, and the plural die Komponisten. Many nouns ending in -ist or -ent belong to this family, for example der Pianist and der Student. Mira says Ich spreche mit dem Komponisten, never mit dem Komponist. That small -en is the whole trick.",
       "example": {
        "de": "Wir sprechen mit dem Komponisten.",
        "en": "We speak with the composer.",
@@ -12281,7 +12281,7 @@
        ]
       }
      },
-     "more": "Imagine a concert programme. At the top is the Orchester, which plays together. Behind the notes stands the Komponist, the person who invented the music, and the verb for his work is komponieren. The sound itself is the Klang, the voices make the Gesang, and the many styles together are the Vielfalt. Ordered like this, the words stick together as a little story, which is much easier to remember than a plain list.",
+     "more": "Imagine a concert programme. At the top is the Orchester, which plays together. Behind the notes stands the Komponist, the person who invented the music, and the verb for this work is komponieren. The sound itself is the Klang, the voices make the Gesang, and the many styles together are the Vielfalt. Ordered like this, the words stick together as a little story, which is much easier to remember than a plain list.",
      "table": {
       "headers": [
        "Word",
@@ -12425,7 +12425,7 @@
       }
      ],
      "deeper": {
-      "text": "The second half of nicht nur … sondern auch is often the more interesting one, so put your best information there. He is not only a musician, but also a composer sounds better than the other way round, because composer is the bigger job. Er ist nicht nur Musiker, sondern auch Komponist.",
+      "text": "The second half of nicht nur … sondern auch is often the more interesting one, so put your best information there. Er ist nicht nur Musiker, sondern auch Komponist sounds better than the reverse order, because composer is the bigger job.",
       "example": {
        "de": "Er ist nicht nur Musiker, sondern auch Komponist.",
        "en": "He is not only a musician but also a composer.",
@@ -13077,7 +13077,7 @@
     },
     {
      "title": "Herr Ali's Tanzabend",
-     "body": "Herr Ali plans a dance evening at the Löwen right after the exams. Read the dialogue: Anna comes from Wien, Ben does not like dancing, Mira wants to learn a waltz. Look for the little chunks about plans and feelings.",
+     "body": "Herr Ali plans a dance evening at his restaurant „Zum Löwen“ right after the exams. Read the dialogue: Anna comes from Wien, Ben does not like dancing, Mira wants to learn a waltz. Look for the little chunks about plans and feelings.",
      "lead": "Before the new words, the situation. A dance evening is coming, and each person has a different feeling about it. Read once and notice who wants what. The next cards give you the words for it.",
      "steps": [
       "Leon: Herr Ali macht einen Tanzabend im Löwen, gleich nach den Prüfungen!",
@@ -13973,7 +13973,7 @@
       },
       {
        "de": "Ich tanze weder gern noch gut.",
-       "en": "I neither like dancing nor am I good at it.",
+       "en": "I neither enjoy dancing nor dance well.",
        "parts": [
         [
          "Ich",
@@ -14511,7 +14511,7 @@
    ],
    "grammar": {
     "topic": "Memory and learning tips (use of the dative reflexive, brauchen + zu and tip patterns)",
-    "point": "No new grammar. Sich (Dat) etwas merken, einprägen and abfragen take mir or dir because the thing is the accusative object. Tips: Du solltest …, Ich rate dir, … zu …, Es hilft, wenn …, Du brauchst nicht … zu ….",
+    "point": "No new grammar. Sich (Dat) etwas merken and einprägen take mir or dir because the thing is the accusative object; sich abfragen stays with mich. Tips: Du solltest …, Ich rate dir, … zu …, Es hilft, wenn …, Du brauchst nicht … zu ….",
     "oneLine": "Ich präge mir die Wörter mit einem Bild ein.",
     "mistake": {
      "wrong": "Ich merke mich die Wörter.",
@@ -14538,7 +14538,7 @@
     {
      "intro": true,
      "title": "Before we start: from 'Ich lerne Vokabeln' to 'Ich präge mir neue Wörter mit Bildern ein'",
-     "body": "The Praktikant from the Datenhafen project learns German in the evening and has forgotten half of the words by the next morning. Mira knows that feeling. Today you learn how memory works, how to make new words stay, and how to give a friend good learning tips. The reflexive verbs with mir and dir help you a lot.",
+     "body": "The new Praktikant at Datenhafen, where Mira works, learns German in the evening and has forgotten half of the words by the next morning. Mira knows that feeling. Today you learn how memory works, how to make new words stay, and how to give a friend good learning tips. The reflexive verbs with mir and dir help you a lot.",
      "steps": [
       "You already know: Ich wiederhole die Wörter. (A2) and sich (Dat) etwas wünschen (lesson 3).",
       "New today: Ich präge mir die Wörter mit einem Bild ein. Du solltest in Abständen wiederholen.",
@@ -14633,7 +14633,7 @@
     },
     {
      "title": "Wie merkst du dir neue Wörter?",
-     "body": "Two people talk in the office kitchen. The Praktikant forgets his words quickly, Mira shows how she works. Spot the memory words: behalten, verknüpfen, in Abständen, sich abfragen. Notice that the pronouns after the verb are mir.",
+     "body": "Two people talk in the office kitchen, and Leon joins in. The Praktikant forgets his words quickly, Mira shows how she works. Spot the memory words: behalten, verknüpfen, in Abständen, sich abfragen. Notice the pronoun after the verb: dir or mir with merken, but mich with abfragen.",
      "lead": "First a real talk. The Praktikant complains, Mira gives her method, and Leon asks one question. Listen for the words that describe memory and for the pronoun mir.",
      "examples": [
       {
@@ -14720,7 +14720,7 @@
       }
      ],
      "deeper": {
-      "text": "Notice that Mira says Wie merkst du dir neue Wörter? and not Wie merkst du neue Wörter? In German you use the dative pronoun to say that you keep the word for yourself, in your own head. The sentence without dir is understandable, but it sounds like a stranger's question, as if the words were somebody else's job. Native speakers nearly always add the pronoun.",
+      "text": "Notice that Mira says Wie merkst du dir neue Wörter? and not Wie merkst du neue Wörter? Without the pronoun the verb means something else: Ich merke den Fehler means I notice the mistake. With dir the verb means to remember, to keep the word in your own head. So here the dative pronoun carries the meaning.",
       "example": {
        "de": "Ich habe mir das Wort sofort gemerkt.",
        "en": "I remembered the word at once.",
@@ -15259,7 +15259,7 @@
       }
      ],
      "deeper": {
-      "text": "Auffrischen is for a word that you know only halfway: you have seen it, you feel that you know it, but you cannot say it. Then you do not learn it again from the start, you just refresh it. German also uses the verb for other things: Ich frische mein Englisch auf means that you did it at school and now take a short course. The prefix auf means up, as in new colour on old walls.",
+      "text": "Auffrischen is for a word that you know only halfway: you have seen it, you feel that you know it, but you cannot say it. Then you do not learn it again from the start, you just refresh it. German also uses the verb for other things: Ich frische mein Englisch auf means that you learned it earlier and now brush it up, for example in a short course. The prefix auf means up, as in new colour on old walls.",
       "example": {
        "de": "Dieses Wort kenne ich halb, ich frische es schnell auf.",
        "en": "I only half know this word, so I refresh it quickly.",
@@ -15310,7 +15310,7 @@
      "more": "Picture a garden. If you water a new plant every day for a week and then stop, it dies. If you water it a lot at first and later less and less, the roots grow deep and the plant survives. Words work like plants. The first days they need water often, then you can wait longer. The Abstand grows, but you never stop completely. A card box is just the watering plan: boxes close to the start get water more often.",
      "steps": [
       "Tag 1: Du lernst zehn neue Wörter, kurz und mit Bildern.",
-      "Tag 2: Du frischt sie auf (morgen).",
+      "Tag 2: Du frischst sie auf (morgen).",
       "Tag 4: Du wiederholst noch einmal (nach drei Tagen).",
       "Tag 8: Letzte Wiederholung (nach einer Woche). Wörter, die du weißt, gehen im Karteikasten ein Fach weiter."
      ]
@@ -15390,7 +15390,7 @@
       },
       {
        "de": "Ich lerne Wörter nicht einzeln, sondern im Satz.",
-       "en": "I learn words not singly but in a sentence.",
+       "en": "I learn words not one by one but in a sentence.",
        "parts": [
         [
          "Ich",
@@ -15593,7 +15593,7 @@
       }
      ],
      "deeper": {
-      "text": "Du brauchst nicht … zu … is not only a rule, it is also kindness. When a friend wants to learn everything at once, you say Du brauchst nicht alles auf einmal zu lernen, and the friend breathes out. It means: you are allowed to do less. Compare Du musst nicht alles lernen, which is almost the same. With brauchen the sentence sounds a little warmer and more spoken, and it needs the small word zu.",
+      "text": "Du brauchst nicht … zu … is not only a rule, it is also kindness. When a friend wants to learn everything at once, you say Du brauchst nicht alles auf einmal zu lernen, and the friend breathes out. It means: you are allowed to do less. Compare Du musst nicht alles lernen, which is almost the same. With brauchen the sentence sounds a little softer, and it needs the small word zu.",
       "example": {
        "de": "Du brauchst nicht alles auf einmal zu lernen.",
        "en": "You do not need to learn everything at once.",
@@ -15666,7 +15666,7 @@
     },
     {
      "title": "Miras fünf Tipps",
-     "body": "Now put it all together. Mira writes five tips for the Praktikant. Each tip uses a different pattern from this lesson. Read them, then say which one fits you best. A tip is easier to follow when you give a reason, so add Es hilft, wenn … or weil.",
+     "body": "Now put it all together. Mira writes five tips for the Praktikant. Read them, then say which one fits you best, and turn one into a sentence with a pattern from this lesson. A tip is easier to follow when you give a reason, so add Es hilft, wenn … or weil.",
      "lead": "The last card collects everything: memory words, the dative pronoun and the tip patterns. It is also your model for your own five tips in the quiz and in the speaking task.",
      "examples": [
       {
@@ -15821,12 +15821,12 @@
        ]
       }
      },
-     "more": "Imagine you are a coach and your friend is a runner who wants to run a marathon tomorrow. You would not say: run more. You would say: today only a short run, tomorrow a little longer, and drink water. Mira does the same with words. Her five tips are short training plans: one picture, one sentence, one repetition, one break. Small steps repeated in gaps are the secret, and a coach always sounds friendly, not strict.",
+     "more": "Imagine you are a coach and your friend is a runner who wants to run a marathon tomorrow. You would not say: run more. You would say: today only a short run, tomorrow a little longer, and drink water. Mira does the same with words. Her five tips are short training plans: one picture, one sentence, one repetition, one self-test, one break. Small steps repeated in gaps are the secret, and a coach always sounds friendly, not strict.",
      "steps": [
       "1. Verknüpfe jedes Wort mit einem Bild.",
       "2. Lerne Wörter im Satz, nicht einzeln.",
       "3. Wiederhole in Abständen, nicht alles in einer Nacht.",
-      "4. Prüfe dich selbst: Frag dir die Vokabeln ab.",
+      "4. Prüfe dich selbst: Frag dich die Vokabeln ab.",
       "5. Mach Pausen, denn Pausen helfen dem Gehirn."
      ]
     }
@@ -15874,7 +15874,7 @@
       "das Gehirn"
      ],
      "answer": 0,
-     "hint": "Lang means long.",
+     "hint": "Look at the first part of each compound word.",
      "explanation": "Das Langzeitgedächtnis speichert lange.",
      "grammar": false
     },
@@ -16494,7 +16494,7 @@
     },
     {
      "title": "Schlafen und Lernen: der Artikel",
-     "body": "Mira reads a short invented article from a Berliner Zeitung. It has a headline and six short paragraphs. Read it once without a dictionary. Look for the things that every article has: topic, who did what, result, and a closing sentence.",
+     "body": "Mira reads a short article from a Berlin newspaper. It has a headline and six short paragraphs. Read it once without a dictionary. Look for the things that every article has: topic, who did what, result, and a closing sentence.",
      "lead": "Here is the text that the whole lesson uses. It is short and written in easy German on purpose, so that you can find the structure: topic, method, result and Fazit.",
      "examples": [
       {
@@ -16609,7 +16609,7 @@
       }
      ],
      "deeper": {
-      "text": "The headline is written in newspaper style: Schlaf hilft beim Lernen. It drops the article and keeps only the key words. That is why headlines are short and sometimes hard to read at first. Do not try to translate every word of a headline: ask yourself what the topic is, and then read the first paragraph, which usually repeats the topic in full sentences.",
+      "text": "The headline is written in newspaper style: Schlaf hilft beim Lernen. It is short and keeps only the key words. That is why headlines are sometimes hard to read at first. Do not try to translate every word of a headline: ask yourself what the topic is, and then read the first paragraph, which usually repeats the topic in full sentences.",
       "example": {
        "de": "Schlaf hilft beim Lernen.",
        "en": "Sleep helps with learning.",
@@ -17115,7 +17115,7 @@
       }
      ],
      "deeper": {
-      "text": "Headline style is a different language from summary style. A headline drops articles and often the verb: Schlaf hilft beim Lernen, or only Schlaf und Gedächtnis. In your summary you write full sentences with articles and verbs. Do not copy a headline into your text. Turn it into a sentence: from Schlaf und Gedächtnis to Der Artikel berichtet über Schlaf und Gedächtnis.",
+      "text": "Headline style is a different language from summary style. A headline is very short and often has no verb at all: Schlaf und Gedächtnis. In your summary you write full sentences with articles and verbs. Do not copy a headline into your text. Turn it into a sentence: from Schlaf und Gedächtnis to Der Artikel berichtet über Schlaf und Gedächtnis.",
       "example": {
        "de": "Schlaf und Gedächtnis: Der Artikel berichtet darüber.",
        "en": "Sleep and memory: the article reports on it.",
@@ -17320,7 +17320,7 @@
        ]
       }
      },
-     "more": "Think of words like durchschnittlich and sich auswirken as the tools of a mechanic. Each has its place. Durchschnittlich is the ruler that measures the middle. Sich auswirken auf is the arrow that shows what pushes what: sleep pushes the memory. Fördern is the oil that makes the machine run better. Ausreichend is the fuel gauge: enough or not enough. And die Quelle is the label that says who built the machine. With these tools you can fix any article.",
+     "more": "Think of words like durchschnittlich and sich auswirken as the tools of a mechanic. Each has its place. Durchschnittlich is the ruler that measures the middle. Sich auswirken auf is the arrow that shows what pushes what: sleep pushes the memory. Fördern is the oil that makes the machine run better. Ausreichend is the fuel gauge: enough or not enough. And die Quelle is the label that says who built the machine. With these tools you can take apart any article.",
      "table": {
       "headers": [
        "Word",
@@ -17768,15 +17768,15 @@
      "type": "build",
      "prompt": "The researchers found that sleep helps with learning.",
      "tokens": [
+      "Lernen",
+      "dass",
       "Die",
-      "Forscher",
+      "hilft.",
+      "Schlaf",
       "haben",
       "herausgefunden,",
-      "dass",
-      "Schlaf",
-      "beim",
-      "Lernen",
-      "hilft."
+      "Forscher",
+      "beim"
      ],
      "answer": [
       "Die",
@@ -17880,13 +17880,13 @@
      "type": "build",
      "prompt": "The article reports on a new study.",
      "tokens": [
-      "Der",
-      "Artikel",
+      "Studie.",
       "berichtet",
-      "über",
-      "eine",
+      "Der",
       "neue",
-      "Studie."
+      "über",
+      "Artikel",
+      "eine"
      ],
      "answer": [
       "Der",
@@ -18118,7 +18118,7 @@
        "en": "We read the study results together."
       }
      ],
-     "forms": "(nur Plural)"
+     "forms": "plural only"
     },
     {
      "de": "sich herausstellen (dass)",
@@ -19684,11 +19684,11 @@
      "type": "build",
      "prompt": "You only need to bring hunger.",
      "tokens": [
-      "Du",
+      "mitzubringen.",
       "brauchst",
-      "nur",
       "Hunger",
-      "mitzubringen."
+      "Du",
+      "nur"
      ],
      "answer": [
       "Du",
@@ -19827,13 +19827,13 @@
      "type": "build",
      "prompt": "I advise you to visit the museum.",
      "tokens": [
-      "Ich",
+      "das",
       "rate",
       "dir,",
-      "das",
+      "besuchen.",
+      "Ich",
       "Museum",
-      "zu",
-      "besuchen."
+      "zu"
      ],
      "answer": [
       "Ich",
@@ -19916,7 +19916,7 @@
        "en": "In the dark the senses work differently."
       }
      ],
-     "forms": "(nur Plural)"
+     "forms": "plural only"
     },
     {
      "de": "der Geschmack",
@@ -20773,7 +20773,7 @@
       ],
       "answer": 0,
       "hint": "Listen to the first lines.",
-      "explanation": "Ich habe mir den Finger verbrannt.",
+      "explanation": "Ich habe mir im Kochkurs den Finger verbrannt.",
       "grammar": false
      },
      {
@@ -21035,7 +21035,7 @@
        "pattern": "brauch\\w*[^.!?]*\\bzu\\b[\\s\\S]*brauch\\w*[^.!?]*\\bzu\\b"
       },
       {
-       "label": "uses nur … zu or kurz with brauchen",
+       "label": "uses brauchen + nur … zu",
        "pattern": "brauch\\w*\\s+nur\\b"
       },
       {
@@ -21069,7 +21069,7 @@
    "day": 3,
    "reading": {
     "title": "Tanzabend im Löwen",
-    "text": "Tanzabend im Löwen\n\nLiebe Gäste und Freunde,\n\nam ersten Samstag nach den Prüfungen gibt es bei uns im „Zum Löwen“ zum ersten Mal einen Tanzabend! Wir spielen sowohl Pop als auch Salsa, und zum Schluss gibt es für alle, die möchten, einen Walzer. Die Tanzfläche ist groß, und Anfänger sind herzlich willkommen. Es gibt Getränke und kleine Gerichte aus unserer Küche. Wer nicht tanzen möchte, kann einfach zuhören und mit uns feiern. Bitte kommt pünktlich, denn die Musik beginnt um acht Uhr.\nHerr Ali\n\nKommentare der WG\n\nMira: Endlich! Meine Präsentation ist am Donnerstag, danach habe ich weder Termine noch Stress. Ich möchte entweder einen Walzer oder Salsa lernen. Ich habe schon eine Tanzschule gefunden, aber der Kurs beginnt erst im Herbst. Deshalb ist der Abend im Löwen meine Chance. Leon, du musst mir helfen!\n\nBen: Meine letzte Prüfung ist am Freitag. Ich tanze weder gern noch gut, aber ich höre sowohl Pop als auch Salsa sehr gern. Ich komme auf jeden Fall mit und stehe am Rand.\n\nLeon: Ich helfe Herrn Ali in der Küche. Es gibt nicht nur Getränke, sondern auch kleine Gerichte. Ich koche nicht nur für die Gäste, sondern probiere auch neue Rezepte aus.\n\nAnna: Ich komme am Freitag aus Wien! Ich habe sowohl Zeit als auch Lust, und ich freue mich schon sehr. In Wien tanzt man den Walzer nicht nur beim Opernball, sondern auch in vielen Tanzschulen. Vielleicht zeige ich euch ein paar Schritte.\n\nFrau Weber: Ich komme auch, aber ich tanze nicht. Mit meinem Fuß kann ich weder tanzen noch lange stehen. Ich sitze am Rand und höre zu. Das hört sich gut an!\n\nHerr Ali: Dann bis Samstag! Ich freue mich auf einen ausgelassenen Abend mit euch allen.",
+    "text": "Tanzabend im Löwen\n\nLiebe Gäste und Freunde,\n\nam ersten Samstag nach den Prüfungen gibt es bei uns im Restaurant „Zum Löwen“ zum ersten Mal einen Tanzabend! Wir spielen sowohl Pop als auch Salsa, und zum Schluss gibt es für alle, die möchten, einen Walzer. Die Tanzfläche ist groß, und Anfänger sind herzlich willkommen. Es gibt Getränke und kleine Gerichte aus unserer Küche. Wer nicht tanzen möchte, kann einfach zuhören und mit uns feiern. Bitte kommt pünktlich, denn die Musik beginnt um acht Uhr.\nHerr Ali\n\nKommentare der WG\n\nMira: Endlich! Meine Präsentation ist am Donnerstag, danach habe ich weder Termine noch Stress. Ich möchte entweder einen Walzer oder Salsa lernen. Ich habe schon eine Tanzschule gefunden, aber der Kurs beginnt erst im Herbst. Deshalb ist der Abend im Löwen meine Chance. Leon, du musst mir helfen!\n\nBen: Meine letzte Prüfung ist am Freitag. Ich tanze weder gern noch gut, aber ich höre sowohl Pop als auch Salsa sehr gern. Ich komme auf jeden Fall mit und stehe am Rand.\n\nLeon: Ich helfe Herrn Ali im Restaurant. Es gibt nicht nur Getränke, sondern auch kleine Gerichte. Ich bediene nicht nur die Gäste, sondern probiere auch neue Rezepte aus.\n\nAnna: Ich komme am Freitag aus Wien! Ich habe sowohl Zeit als auch Lust, und ich freue mich schon sehr. In Wien tanzt man den Walzer nicht nur beim Opernball, sondern auch in vielen Tanzschulen. Vielleicht zeige ich euch ein paar Schritte.\n\nFrau Weber: Ich komme auch, aber ich tanze nicht. Mit meinem Fuß kann ich weder tanzen noch lange stehen. Ich sitze am Rand und höre zu. Das hört sich gut an!\n\nHerr Ali: Dann bis Samstag! Ich freue mich auf einen ausgelassenen Abend mit euch allen.",
     "glossary": [
      {
       "de": "der Anfänger",
@@ -21181,7 +21181,7 @@
      },
      {
       "type": "choice",
-      "prompt": "What does Leon do besides cooking for the guests?",
+      "prompt": "What does Leon do besides serving the guests?",
       "options": [
        "He tries new recipes",
        "He sings in the choir",
@@ -21189,7 +21189,7 @@
       ],
       "answer": 0,
       "hint": "Look for nicht nur … sondern auch in Leon's comment.",
-      "explanation": "Er kocht nicht nur für die Gäste, sondern probiert auch neue Rezepte aus.",
+      "explanation": "Ich bediene nicht nur die Gäste, sondern probiere auch neue Rezepte aus.",
       "grammar": true
      },
      {
@@ -21299,7 +21299,7 @@
       ],
       "answer": 1,
       "hint": "Listen for Meiner Meinung nach.",
-      "explanation": "Meiner Meinung nach ja: Musik beruhigt oder muntert auf.",
+      "explanation": "Meiner Meinung nach ja. Viele Menschen sagen, dass Musik sie beruhigt oder aufmuntert.",
       "grammar": true
      },
      {
@@ -21364,7 +21364,7 @@
       ],
       "answer": 2,
       "hint": "Listen for nicht nur … sondern auch.",
-      "explanation": "Musik macht nicht nur glücklich, sondern kann auch müde machen.",
+      "explanation": "Musik macht nicht nur glücklich, sondern sie kann auch müde machen.",
       "grammar": true
      },
      {
@@ -21412,7 +21412,7 @@
      },
      {
       "type": "type",
-      "prompt": "Say in German: I have neither time nor desire to dance.",
+      "prompt": "Say in German: I have neither time nor inclination to dance.",
       "answers": [
        "Ich habe weder Zeit noch Lust zu tanzen.",
        "Ich habe weder Zeit noch Lust, zu tanzen."
@@ -21573,7 +21573,7 @@
    "day": 4,
    "reading": {
     "title": "Meine Sinne-Tour",
-    "text": "Meine Sinne-Tour\n\nHallo zusammen! Seit März wohne ich in Wien, und im Sommer habe ich mir endlich Zeit für eine Sinne-Tour genommen. Normalerweise sehen wir viel, aber wir hören, riechen und fühlen zu wenig. Das wollte ich ändern. Hier sind meine Tipps und die Tipps von zwei Freundinnen.\n\nMein erster Tipp ist das Haus der Musik in Wien. Dort kann man sich nicht nur Klänge anhören, sondern auch selbst ausprobieren. Ich habe mir viele Instrumente angesehen und selbst Klänge gemacht. Das Museum ist einzigartig, weil man sowohl zuhören als auch mitmachen darf. Du brauchst nur Zeit mitzubringen.\n\nDanach bin ich über den Naschmarkt gegangen. Dort riecht es nach frischem Brot, nach Kaffee und nach vielen Gewürzen. Man darf oft probieren. Ich habe mir etwas Süßes gegönnt und mir den Duft der Gewürze eingeprägt.\n\nFrau Weber hat mir aus Berlin geschrieben: „Ich empfehle dir den Dialog im Dunkeln in Hamburg. Dort führen blinde Menschen die Gäste durch die Dunkelheit. Man hört und ertastet alles, und man sieht nichts. Du brauchst keine Angst zu haben, die Begleiter helfen dir. Nicht nur für Kinder, sondern auch für Erwachsene ist das ein besonderes Erlebnis.“\n\nMira hat mir aus Berlin diesen Tipp geschickt: „Fahr nach Köln ins Schokoladenmuseum! Dort kann man sowohl riechen als auch schmecken. Und wenn du lieber draußen bist, geh auf einen Barfußpfad. Pass auf, dass du dir auf dem Pfad nicht wehtust, und geh langsam. Du brauchst auch keine Schuhe anzuziehen.“\n\nIch fahre im Herbst nach Hamburg. Habt ihr noch andere Tipps für Orte mit allen Sinnen? Schreibt mir!\n\nInfokasten: Orte für alle Sinne\nHaus der Musik, Wien: ein Museum, in dem man Klänge selbst ausprobieren kann.\nNaschmarkt, Wien: ein Markt zum Riechen und Schmecken.\nDialog im Dunkeln, Hamburg: eine Führung in der Dunkelheit, geführt von blinden Menschen.\nSchokoladenmuseum, Köln: Geruch und Geschmack von Schokolade.\nBarfußpfade: gibt es in vielen Regionen; man geht barfuß über Sand, Holz, Steine und Gras.",
+    "text": "Meine Sinne-Tour\n\nHallo zusammen! Seit März wohne ich in Wien, und im Sommer habe ich mir endlich Zeit für eine Sinne-Tour genommen. Normalerweise sehen wir viel, aber wir hören, riechen und fühlen zu wenig. Das wollte ich ändern. Hier sind meine Tipps und die Tipps von zwei Freundinnen.\n\nMein erster Tipp ist das Haus der Musik in Wien. Dort kann man sich nicht nur Klänge anhören, sondern auch selbst ausprobieren. Ich habe mir viele Instrumente angesehen und selbst Klänge gemacht. Das Museum ist einzigartig, weil man sowohl zuhören als auch mitmachen darf. Du brauchst nur Zeit mitzubringen.\n\nDanach bin ich über den Naschmarkt gegangen. Dort riecht es nach frischem Brot, nach Kaffee und nach vielen Gewürzen. Man darf oft probieren. Ich habe mir etwas Süßes gegönnt und mir den Duft der Gewürze eingeprägt.\n\nFrau Weber hat mir aus Berlin geschrieben: „Ich empfehle dir den Dialog im Dunkeln in Hamburg. Dort führen blinde Menschen die Gäste durch die Dunkelheit. Man hört und ertastet alles, und man sieht nichts. Du brauchst keine Angst zu haben, die Begleiter helfen dir. Nicht nur für Kinder, sondern auch für Erwachsene ist das ein besonderes Erlebnis.“\n\nMira hat mir aus Berlin diesen Tipp geschickt: „Fahr nach Köln ins Schokoladenmuseum! Dort kann man sowohl riechen als auch schmecken. Und wenn du lieber draußen bist, geh auf einen Barfußpfad. Pass auf, dass du dir auf dem Pfad nicht wehtust, und geh langsam. Du brauchst auch keine Schuhe anzuziehen.“\n\nIch fahre im Herbst nach Hamburg. Habt ihr noch andere Tipps für Orte mit allen Sinnen? Schreibt mir!\nViele Grüße Anna\n\nInfokasten: Orte für alle Sinne\nHaus der Musik, Wien: ein Museum, in dem man Klänge selbst ausprobieren kann.\nNaschmarkt, Wien: ein Markt zum Riechen und Schmecken.\nDialog im Dunkeln, Hamburg: eine Führung in der Dunkelheit, geführt von blinden Menschen.\nSchokoladenmuseum, Köln: Geruch und Geschmack von Schokolade.\nBarfußpfade: gibt es in vielen Regionen; man geht barfuß über Sand, Holz, Steine und Gras.",
     "glossary": [
      {
       "de": "mitmachen",
@@ -21803,7 +21803,7 @@
       ],
       "answer": 1,
       "hint": "Zum Beispiel.",
-      "explanation": "Das Wort Knöchel habe ich mir mit Frau Weber eingeprägt.",
+      "explanation": "Das Wort Knöchel habe ich mir zum Beispiel mit Frau Weber eingeprägt.",
       "grammar": false
      },
      {
@@ -21816,7 +21816,7 @@
       ],
       "answer": 0,
       "hint": "Leon's first line.",
-      "explanation": "Nur zehn Minuten.",
+      "explanation": "Ich frage mich jeden Abend selbst ab, aber nur zehn Minuten.",
       "grammar": false
      },
      {
@@ -21829,7 +21829,7 @@
       ],
       "answer": 2,
       "hint": "Früher …",
-      "explanation": "Früher habe ich die ganze Nacht gelernt.",
+      "explanation": "Früher habe ich vor jeder Prüfung die ganze Nacht gelernt.",
       "grammar": false
      },
      {
@@ -21987,12 +21987,12 @@
       "type": "build",
       "prompt": "The article reports on a study.",
       "tokens": [
-       "Der",
-       "Artikel",
-       "berichtet",
-       "über",
+       "Studie.",
        "eine",
-       "Studie."
+       "Der",
+       "über",
+       "berichtet",
+       "Artikel"
       ],
       "answer": [
        "Der",
