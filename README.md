@@ -1,4 +1,6 @@
-# German A1
+# German course A1 → B1
+
+**Live site: https://atishmondi.github.io/german-course/**
 
 A black, distraction-light German A1 study companion. The 21-day intensive route follows the supplied Netzwerk neu A1 Kursbuch (176 PDF pages). Printed page numbers are one lower than PDF page numbers. The supplied HTML is the book's download landing page, not a second textbook.
 
