@@ -24,8 +24,8 @@
     "point": "Regular verbs build the Präteritum with stem + -te + person ending: ich lebte, du lebtest, er lebte, wir lebten, ihr lebtet, sie lebten. Stems ending in -t, -d, -chn or -ffn insert an e: arbeitete, gründete, eröffnete. Separable verbs split (er wanderte aus) and sich stays next to the verb.",
     "oneLine": "Herr Ali lebte in Zürich und arbeitete in einem Hotel.",
     "mistake": {
-     "wrong": "Er arbeitte in Basel.",
-     "right": "Er arbeitete in Basel.",
+     "wrong": "Er arbeitte in Zürich.",
+     "right": "Er arbeitete in Zürich.",
      "why": "After a stem that ends in -t (or -d, -chn, -ffn) the -te is hard to say, so German inserts an e: arbeit-e-te."
     },
     "tables": [
@@ -525,7 +525,7 @@
       }
      ],
      "deeper": {
-      "text": "The e only protects stems that are hard to pronounce: -t, -d, and a consonant plus n such as -chn, -ffn or -gn (regnen becomes regnete). Stems ending in l, r or n after a vowel need no help: lernen becomes lernte, wohnen becomes wohnte, wandern becomes wanderte. Ask yourself if the -te can be said easily, and trust your mouth.",
+      "text": "The e only protects stems that are hard to pronounce: stems ending in -t or -d, and some ending in -chn, -ffn or -gn (rechnen becomes rechnete, regnen becomes regnete). Other stems need no e: lernen becomes lernte, wohnen becomes wohnte, wandern becomes wanderte. Ask yourself if the -te can be said easily, and trust your mouth.",
       "example": {
        "de": "Es regnete den ganzen Tag.",
        "en": "It rained all day.",
@@ -549,7 +549,7 @@
     },
     {
      "title": "Separable and reflexive verbs: the pieces split",
-     "body": "Separable verbs split in the Präteritum like in the present. The changed verb stays in position 2, the prefix goes to the very end. The -te sits on the main verb only. Reflexive verbs keep sich close to the verb: Er verliebte sich. Sie trennten sich.",
+     "body": "Separable verbs split in the Präteritum like in the present. The conjugated verb stays in position 2, the prefix goes to the very end. The -te sits on the main verb only. Reflexive verbs keep sich close to the verb: Er verliebte sich. Sie trennten sich.",
      "lead": "You know split verbs and sich from the present. This card shows that the Präteritum uses the same frame, so you only add -te and keep the order you already know.",
      "table": {
       "headers": [
@@ -644,7 +644,7 @@
       }
      ],
      "deeper": {
-      "text": "In a weil-clause the two pieces of a separable verb join again and the whole verb goes to the end, now with -te: weil er auswanderte. This is the same rule as in the present (weil er auswandert). The Präteritum only changes the verb ending. The word order in main and side clauses stays exactly the same.",
+      "text": "In a weil-clause the two pieces of a separable verb join again and the whole verb goes to the end, now with -te: weil er auswanderte. This is the same rule as in the present (weil er auswandert). The Präteritum only changes the verb form. The word order in main and side clauses stays exactly the same.",
       "example": {
        "de": "Er war traurig, weil er aus der Schweiz auswanderte.",
        "en": "He was sad because he emigrated from Switzerland.",
@@ -684,14 +684,14 @@
     },
     {
      "title": "Herr Ali's Lebenslauf: a life in six sentences",
-     "body": "Here is the model story of this chapter: Herr Ali, from Zürich to Berlin. Read the timeline first, then the six sentences. Notice that every verb is regular and ends in -te. The years stay vague, in the way people tell it: mit 16, vor über 20 Jahren.",
+     "body": "Here is the model story of this chapter: Herr Ali, from Zürich to Berlin. Read the timeline first, then the six sentences. Notice that the verbs end in -te, except war, which you already know. The years stay vague, in the way people tell it: mit 16, vor über 20 Jahren.",
      "lead": "Now everything works together. You read a mini biography with regular -te verbs, one separable verb, and a time word at the start of most sentences.",
      "steps": [
       "Kindheit: Zürich",
       "Mit 16: Lehre als Koch",
-      "Dann: Hotel in Basel",
+      "Dann: Hotel in Zürich",
       "Mit 25: auswandern nach Berlin",
-      "2010: das Restaurant „Zum Löwen“"
+      "Zwei Jahre nach dem Umzug: das Restaurant „Zum Löwen“"
      ],
      "examples": [
       {
@@ -739,8 +739,8 @@
        ]
       },
       {
-       "de": "Dann arbeitete er in einem Hotel in Basel.",
-       "en": "Then he worked in a hotel in Basel.",
+       "de": "Dann arbeitete er in einem Hotel in Zürich.",
+       "en": "Then he worked in a hotel in Zürich.",
        "parts": [
         [
          "Dann",
@@ -755,7 +755,7 @@
          "subject"
         ],
         [
-         "in einem Hotel in Basel.",
+         "in einem Hotel in Zürich.",
          "place"
         ]
        ]
@@ -809,11 +809,11 @@
        ]
       },
       {
-       "de": "2010 eröffnete er das Restaurant „Zum Löwen“.",
-       "en": "In 2010 he opened the restaurant „Zum Löwen“.",
+       "de": "Zwei Jahre nach dem Umzug eröffnete er das Restaurant „Zum Löwen“.",
+       "en": "Two years after the move he opened the restaurant „Zum Löwen“.",
        "parts": [
         [
-         "2010",
+         "Zwei Jahre nach dem Umzug",
          "time"
         ],
         [
@@ -832,7 +832,7 @@
       }
      ],
      "deeper": {
-      "text": "A time word in first position pushes the subject behind the verb: Mit 16 machte er eine Lehre, never Mit 16 er machte. The verb stays in position 2. You know this from the present. A life story uses it all the time, because almost every sentence starts with when: dann, mit 25, nach der Lehre. It makes the story flow like a timeline.",
+      "text": "A time word in first position pushes the subject behind the verb: Mit 16 machte er eine Lehre, never Mit 16 er machte. The verb stays in position 2. You know this from the present. A life story uses it all the time, because almost every sentence starts with a time word: dann, mit 25, nach der Lehre. It makes the story flow like a timeline.",
       "example": {
        "de": "Nach der Lehre arbeitete er zwei Jahre in einem Hotel.",
        "en": "After the apprenticeship he worked in a hotel for two years.",
@@ -1115,15 +1115,15 @@
     },
     {
      "type": "choice",
-     "prompt": "Choose the correct form for Basel.",
+     "prompt": "Which sentence is correct?",
      "options": [
-      "Er arbeitete in Basel.",
-      "Er arbeitte in Basel.",
-      "Er arbeiteete in Basel."
+      "Er arbeitete in Zürich.",
+      "Er arbeitte in Zürich.",
+      "Er arbeiteete in Zürich."
      ],
      "answer": 0,
      "hint": "Cut -en, add -ete: arbeit-e-te.",
-     "explanation": "Er arbeitete in Basel.",
+     "explanation": "Er arbeitete in Zürich.",
      "grammar": true
     },
     {
@@ -1184,7 +1184,7 @@
       "aufhören"
      ],
      "answer": 1,
-     "hint": "aus = out, ein = in.",
+     "hint": "Think about the direction: leaving a country, or arriving in one?",
      "explanation": "auswandern = leave a country, einwandern = come into a country.",
      "grammar": false
     }
@@ -1302,8 +1302,8 @@
        "en": "Many people emigrate to Canada."
       },
       {
-       "de": "Herr Ali wanderte aus der Schweiz aus.",
-       "en": "Herr Ali emigrated from Switzerland."
+       "de": "Herr Ali wanderte mit 25 nach Berlin aus.",
+       "en": "Herr Ali emigrated to Berlin at 25."
       }
      ],
      "forms": "wandert aus, ist ausgewandert"
@@ -1403,8 +1403,8 @@
      "en": "stage (of life), station",
      "examples": [
       {
-       "de": "Das Hotel in Basel war eine Station in seinem Leben.",
-       "en": "The hotel in Basel was a stage in his life."
+       "de": "Das Hotel in Zürich war eine Station in seinem Leben.",
+       "en": "The hotel in Zürich was a stage in his life."
       },
       {
        "de": "Die nächste Station ist der Hauptbahnhof.",
@@ -1528,7 +1528,7 @@
     {
      "intro": true,
      "title": "Before we start: from 'ist gekommen' to 'kam'",
-     "body": "Last time Herr Ali lived in Zürich and worked in Basel, all with regular -te verbs. Today he leaves and arrives in Berlin. Many of the most common verbs, such as kommen, gehen and finden, do not take -te. They change the stem. The Perfekt participle you already know is a good hint.",
+     "body": "Last time Herr Ali lived in Zürich and worked in a hotel, all with regular -te verbs. Today he leaves and arrives in Berlin. Many of the most common verbs, such as kommen, gehen and finden, do not take -te. They change the stem. The Perfekt participle you already know is a good hint.",
      "steps": [
       "You already know: Er ist nach Berlin gekommen. And: Er lebte in Zürich. The participle gekommen shows the vowel o.",
       "New today: Er kam nach Berlin. A new stem, one word, no -te.",
@@ -1597,7 +1597,7 @@
        "why": "New today: kommen changes its stem to kam. No -te."
       }
      ],
-     "more": "Think of two groups of verbs. The first group is easy and polite: they only add -te, like leben, lebte. The second group is more independent: they change their vowel and add nothing. Kommen, kam. Fahren, fuhr. Finden, fand. These verbs are very common, so you will meet them in every story. Good news: you already know part of the secret. The vowel in the Perfekt participle often hints at the vowel in the Präteritum, for example gefahren, fuhr."
+     "more": "Think of two groups of verbs. The first group is easy and polite: they only add -te, like leben, lebte. The second group is more independent: they change their vowel and add nothing. Kommen, kam. Fahren, fuhr. Finden, fand. These verbs are very common, so you will meet them in every story. Good news: you already know part of the secret. The Perfekt participle often sounds close to the Präteritum, for example gefahren, fuhr."
     },
     {
      "title": "Irregular verbs have a new stem",
@@ -1750,7 +1750,7 @@
        ]
       }
      },
-     "more": "Imagine each verb as a small family photo with three faces: the infinitive, the Präteritum and the Perfekt. Gehen, ging, gegangen. If you look only at one face, you might forget the others. If you look at the whole photo, the three faces help each other, because the vowels often match. Make ten flash cards, one family photo per card. Say the three forms aloud and add ist or hat. After a week, the nine verbs in this table will feel like old friends."
+     "more": "Imagine each verb as a small family photo with three faces: the infinitive, the Präteritum and the Perfekt. Gehen, ging, gegangen. If you look only at one face, you might forget the others. If you look at the whole photo, the three faces help each other, because the vowels often match. Make nine flash cards, one family photo per card. Say the three forms aloud and add ist or hat. After a week, the nine verbs in this table will feel like old friends."
     },
     {
      "title": "The endings: ich kam, du kamst, wir kamen",
@@ -1884,8 +1884,8 @@
     },
     {
      "title": "Vowel families: a memory help",
-     "body": "You do not have to learn 25 single verbs. Many of them fall into vowel families, with the same change inside a group. Learn one family at a time and say the verbs in a row. The table groups the verbs of this chapter. A few verbs are loners, and you simply learn them by heart.",
-     "lead": "Twenty-five new stems sound like a lot. This card sorts them into small families by their vowel, so you learn patterns first and single verbs second.",
+     "body": "You do not have to learn 23 single verbs. Many of them fall into vowel families, with the same change inside a group. Learn one family at a time and say the verbs in a row. The table groups the verbs of this chapter. A few verbs are loners, and you simply learn them by heart.",
+     "lead": "Twenty-three new stems sound like a lot. This card sorts them into small families by their vowel, so you learn patterns first and single verbs second.",
      "table": {
       "headers": [
        "Family",
@@ -2007,7 +2007,7 @@
        ]
       }
      },
-     "more": "Imagine a class photo where the verbs stand in groups. In the first row all the ei-verbs hold hands and jump to ie: bleiben, blieb. In the second row the i-verbs all become a: finden, fand, trinken, trank. The e-verbs in the third row also become a: sprechen, sprach. The ear loves rhymes, so say each row like a poem. Do not learn all of them today: pick one row, say it five times, then use it in a sentence about your own day."
+     "more": "Imagine a class photo where the verbs stand in groups. In the first row all the ei-verbs hold hands and jump to ie: bleiben, blieb. In the second row the i-verbs all become a: finden, fand, trinken, trank. The e-verbs in the third row also become a: sprechen, sprach. Your ear loves rhythm, so say each row like a poem. Do not learn all of them today: pick one row, say it five times, then use it in a sentence about your own day."
     },
     {
      "title": "Separable irregular verbs: kam … an, fing … an",
@@ -2221,7 +2221,7 @@
       }
      ],
      "deeper": {
-      "text": "Es gab is the normal form in everyday speech, not only in writing. People say Es gab ein Problem, and they say it in a chat. The word es is a placeholder subject, not a person, so you cannot replace it with another subject. In the sentence Damals gab es kein Internet the verb stays in position 2 and es moves behind it.",
+      "text": "Es gab is the normal form in everyday speech, not only in writing. People say Es gab ein Problem, and they say it in a chat. The word es is a placeholder subject, not a person, so you cannot replace it with another subject. In the sentence Damals gab es kein Internet the verb stays in position 2, and es moves behind it.",
       "example": {
        "de": "Gab es damals schon Handys?",
        "en": "Were there mobile phones at that time already?",
@@ -2398,7 +2398,7 @@
       }
      ],
      "deeper": {
-      "text": "Berliner is not a noun here but an adjective made from a city name. Such adjectives end in -er and never change: der Berliner Dialekt, die Berliner Luft, Wiener Kaffeehäuser, Schweizer Käse. They are written with a capital letter. You can make them from almost every city, which is practical for describing where something comes from.",
+      "text": "Berliner is not a noun here but an adjective made from a city name. Such adjectives end in -er and never change: der Berliner Dialekt, die Berliner Luft, Wiener Kaffeehäuser, Schweizer Käse. They are written with a capital letter. You can make them from many cities, which is practical for describing where something comes from.",
       "example": {
        "de": "Er aß Schweizer Käse und trank Tee.",
        "en": "He ate Swiss cheese and drank tea.",
@@ -2745,7 +2745,7 @@
      "examples": [
       {
        "de": "In Berlin begann ein Neuanfang.",
-       "en": "In Berlin a fresh start began."
+       "en": "A fresh start began in Berlin."
       },
       {
        "de": "Ein Neuanfang ist nicht leicht.",
@@ -3179,7 +3179,7 @@
     },
     {
      "title": "Wissen in the Präteritum",
-     "body": "Wissen is the most useful mixed verb. Present: ich weiß. Past: ich wusste. After wusste, a dass-clause or a question word often follows, and the verb goes to the end. The questions are Wusstest du, dass …? and Ich wusste nicht, wann …. The endings are the regular ones.",
+     "body": "Wissen is the most useful mixed verb. Present: ich weiß. Past: ich wusste. After wusste, a dass-clause or a question word often follows, and the verb goes to the end. Typical patterns are Wusstest du, dass …? and Ich wusste nicht, wann …. The endings are the regular ones.",
      "lead": "Of the five mixed verbs, wissen is the one you will use most. This card shows the whole conjugation next to the present, and how it connects with a side sentence.",
      "table": {
       "headers": [
@@ -3514,7 +3514,7 @@
        ]
       }
      },
-     "more": "Picture the kitchen of „Zum Löwen“ twenty-five years ago. The new cook is quiet and works fast. The others do not use his name. They give him a nickname, and the verb for that is nennen: they called him Chef. Now picture the new cook at the station: he knew nobody in this city, kennen. He brought one thing from home, a recipe, and the verb is bringen, here with mit. Three little scenes, three little verbs, all with -te and a new vowel."
+     "more": "Picture a kitchen in Berlin twenty-five years ago. The new cook is quiet and works fast. The others do not use his name. They give him a nickname, and the verb for that is nennen: they called him Chef. Now picture the new cook at the station: he knew nobody in this city, kennen. He brought one thing from home, a recipe, and the verb is bringen, here with mit. Three little scenes, three little verbs, all with -te and a new vowel."
     },
     {
      "title": "Reading: „Vom Zürichsee an die Spree“",
@@ -3522,7 +3522,7 @@
      "lead": "Now everything from the last three lessons comes together. Read the full portrait of Herr Ali and check each verb: regular, irregular, mixed, or present for today.",
      "steps": [
       "Kindheit: Herr Ali wuchs in Zürich auf. Er lebte mit seiner Familie in der Nähe des Sees und kochte schon als Kind gern.",
-      "Lehre: Mit 16 machte er eine Lehre als Koch. Dann arbeitete er in einem Hotel in Basel. Er lernte viel, aber er dachte oft: Das ist nicht mein Leben.",
+      "Lehre: Mit 16 machte er eine Lehre als Koch. Dann arbeitete er in einem Hotel in Zürich. Er lernte viel, aber er dachte oft: Das ist nicht mein Leben.",
       "Wendepunkt: Mit 25 verließ er die Schweiz. Er brachte nur eine Tasche und ein Rezept von seiner Großmutter mit. Er kannte in Berlin niemanden.",
       "Neuanfang: Er fand ein kleines Zimmer und arbeitete in einer Küche. Die Kollegen nannten ihn bald „Chef“, denn er wusste immer, was die Gäste mochten.",
       "Heute: Heute hat Herr Ali das Restaurant „Zum Löwen“. Er kocht noch jeden Tag, und viele Gäste kennen ihn."
@@ -3716,7 +3716,7 @@
        ]
       },
       {
-       "de": "Damals dachte ich, dass Deutsch sehr schwer ist.",
+       "de": "Damals dachte ich, dass Deutsch sehr schwer war.",
        "en": "At that time I thought that German was very hard.",
        "parts": [
         [
@@ -3744,7 +3744,7 @@
          "adjective"
         ],
         [
-         "ist.",
+         "war.",
          "verbend"
         ]
        ]
@@ -4230,7 +4230,7 @@
      "Ask someone about a nickname they had and about a childhood friend."
     ],
     "examples": [
-     "Damals lebte Herr Ali in Zürich. Zunächst arbeitete er in einem Hotel in Basel. Später wanderte er nach Berlin aus. Heute hat er das Restaurant „Zum Löwen“.",
+     "Damals lebte Herr Ali in Zürich. Zunächst arbeitete er in einem Hotel in Zürich. Später wanderte er nach Berlin aus. Heute hat er das Restaurant „Zum Löwen“.",
      "Damals dachte ich, dass Deutsch sehr schwer ist. Heute weiß ich, dass es auch Spaß macht.",
      "Hattest du als Kind einen Spitznamen? Wie nannten dich deine Freunde?"
     ]
@@ -4268,12 +4268,12 @@
     },
     {
      "type": "type",
-     "prompt": "Kennst du den Koch, ___ in Basel arbeitete? (relative pronoun)",
+     "prompt": "Kennst du den Koch, ___ in Zürich arbeitete? (relative pronoun)",
      "answers": [
       "der"
      ],
      "hint": "Relative clause: masculine, nominative.",
-     "explanation": "Kennst du den Koch, der in Basel arbeitete?",
+     "explanation": "Kennst du den Koch, der in Zürich arbeitete?",
      "grammar": true
     }
    ]
@@ -4393,7 +4393,7 @@
     },
     {
      "title": "Two pasts, one meaning: Perfekt and Präteritum",
-     "body": "Unlike English, German does not use its two pasts for different times. Ich habe gelebt and ich lebte both mean I lived. Perfekt: haben or sein plus a participle at the end. Präteritum: one word. The meaning stays the same, only the style changes: who tells the story, and where.",
+     "body": "Unlike English, German does not use its two pasts for different times. Ich habe gelebt and ich lebte both mean I lived. Perfekt: haben or sein plus a participle at the end. Präteritum: one word. The meaning stays the same, only the style changes: whether you speak or write.",
      "lead": "You know two ways to say the past. This card shows that they match one to one, so today's choice is about style and not about meaning.",
      "examples": [
       {
@@ -4836,7 +4836,7 @@
       }
      ],
      "deeper": {
-      "text": "Some other short verbs are also very common in speech. You often hear dachte (Ich dachte, du kommst nicht), fand when it means think (Ich fand den Film gut) and ging in Es ging mir gut. These are not rules but habits. If you want a safe choice for any other verb in a chat, use the Perfekt and keep the six always-Präteritum verbs as they are.",
+      "text": "Some other short verbs are also very common in speech. You often hear dachte (Ich dachte, du kommst nicht), fand when it means think (Ich fand den Film gut) and ging in Es ging mir gut. These are not rules but habits. If you want a safe choice for any other verb in a chat, use the Perfekt and keep the always-Präteritum verbs from the card above as they are.",
       "example": {
        "de": "Ich dachte, du kommst nicht.",
        "en": "I thought you were not coming.",
@@ -4888,8 +4888,8 @@
         "Es wurde spät."
        ],
        [
-        "können, müssen, wollen, dürfen, sollen",
-        "konnte, musste, wollte, durfte, sollte",
+        "können, müssen, wollen, dürfen, sollen, mögen",
+        "konnte, musste, wollte, durfte, sollte, mochte",
         "Ich musste arbeiten."
        ],
        [
@@ -4994,7 +4994,7 @@
       }
      ],
      "deeper": {
-      "text": "The written language is the same in all of D-A-CH. A Swiss newspaper tells its stories in the Präteritum, and Swiss pupils learn to write it at school in Standard German. People simply switch when they switch from speaking to writing. Learners often notice the same switch in their own language, between how they talk to friends and how they write an essay.",
+      "text": "The written language is the same in all of D-A-CH. A Swiss newspaper tells its stories in the Präteritum, and Swiss pupils learn to write it at school in Standard German. People simply switch when they move from speaking to writing. Learners often notice the same switch in their own language, between how they talk to friends and how they write an essay.",
       "example": {
        "de": "Die Zeitung schrieb gestern über das Restaurant.",
        "en": "The newspaper wrote about the restaurant yesterday.",
@@ -5130,7 +5130,7 @@
       },
       {
        "de": "Herr Ali gab ihm eine Schürze.",
-       "en": "Written: Herr Ali gave them an apron.",
+       "en": "Written: Herr Ali gave him an apron.",
        "parts": [
         [
          "Herr Ali",
@@ -5394,7 +5394,7 @@
      "type": "choice",
      "prompt": "Leon sends Mira a voice message about yesterday. Which sentence sounds natural?",
      "options": [
-      "Ich kochte gestern für alle.",
+      "Ich habe gestern für alle gekochen.",
       "Ich habe gestern für alle kochen.",
       "Ich habe gestern für alle gekocht."
      ],
@@ -5480,7 +5480,7 @@
      "Gestern gab es viele Leute im Restaurant.",
      "Es gab gestern viele Leute im Restaurant."
     ],
-    "hint": "Use war (plural) or es gab.",
+    "hint": "Use waren (plural) or es gab.",
     "explanation": "Gestern waren viele Leute im Restaurant, or: Es gab gestern viele Leute im Restaurant.",
     "grammar": true
    },
@@ -5494,7 +5494,7 @@
       "Es war einmal eine Königin."
      ],
      "answer": 2,
-     "hint": "Think of Es war einmal ...",
+     "hint": "Märchen are written stories, so think of the Präteritum.",
      "explanation": "A Märchen is a written story: Präteritum, Es war einmal.",
      "grammar": true
     },
@@ -5867,7 +5867,7 @@
    ],
    "grammar": {
     "topic": "Talking about happiness: Glück haben or glücklich sein",
-    "point": "Glück haben means to be lucky, glücklich sein means to be happy. Three frames say what makes you happy: Mich macht … glücklich. Ich bin glücklich, wenn … Es macht mich glücklich, … zu …. A lucky moment is told with hatte or war and the Perfekt.",
+    "point": "Glück haben means to be lucky, glücklich sein means to be happy. Three frames say what makes you happy: Mich macht … glücklich. Ich bin glücklich, wenn … Es macht mich glücklich, … zu …. A lucky moment is told with hatte Glück in the Präteritum or with the Perfekt.",
     "oneLine": "Ich hatte Glück. Ich bin glücklich, wenn die Sonne scheint.",
     "mistake": {
      "wrong": "Ich bin Glück in der Prüfung.",
@@ -5926,7 +5926,7 @@
       },
       {
        "de": "Ich habe mich auf das Wochenende gefreut.",
-       "en": "I was happy about the weekend.",
+       "en": "I looked forward to the weekend.",
        "parts": [
         [
          "Ich",
@@ -6084,7 +6084,7 @@
        ]
       }
      },
-     "more": "Picture a lottery ticket and a sunny day. The ticket in your hand is chance: you have it or you do not, like Glück haben and Pech haben. The sunny feeling in your chest is mood: you are it, like glücklich sein. German uses the same stem because in old German the two ideas were one. You do not need history for this. Just remember: haben goes with the ticket, sein goes with the sun. And a Glückspilz is somebody who always wins the ticket.",
+     "more": "Picture a lottery ticket and a sunny day. The ticket in your hand is chance: you have it or you do not, like Glück haben and Pech haben. The sunny feeling in your chest is mood: you are it, like glücklich sein. German uses the same stem for both ideas, and the two ideas are close. You do not need history for this. Just remember: haben goes with the ticket, sein goes with the sun. And a Glückspilz is somebody who always wins the ticket.",
      "table": {
       "headers": [
        "Meaning",
@@ -6320,7 +6320,7 @@
     },
     {
      "title": "Glücksgefühl or Zufriedenheit?",
-     "body": "A Glücksgefühl is a short, strong feeling: good news, a great note, a surprise. Zufriedenheit is a long, quiet feeling: your life is good as it is. Two helpers belong here. Dankbar sein für means to be thankful for, and genießen means to enjoy. Both are verbs of a calm mind.",
+     "body": "A Glücksgefühl is a short, strong feeling: good news, a great note, a surprise. Zufriedenheit is a long, quiet feeling: your life is good as it is. Two helpers belong here. Dankbar sein für means to be thankful for, and genießen means to enjoy. Both suit a calm mind.",
      "lead": "Not all happiness is the same. This card separates the short flash from the long glow, and gives you words for the quiet kind.",
      "examples": [
       {
@@ -7776,7 +7776,7 @@
        "en": "Optimists see the good."
       }
      ],
-     "forms": "die Optimisten; die Optimistin"
+     "forms": "die Optimisten; die Optimistinnen"
     },
     {
      "de": "optimistisch",
@@ -8332,7 +8332,7 @@
      "lead": "Now the feelings. These words let you describe a big moment, and the examples are the ones that Ben, Leon and Mira would say on the radio.",
      "examples": [
       {
-       "de": "Der schönste Augenblick war, als ich Anna kennengelernt habe.",
+       "de": "Der schönste Augenblick war, als ich Anna kennenlernte.",
        "en": "The most beautiful moment was when I met Anna.",
        "parts": [
         [
@@ -8356,12 +8356,8 @@
          "object"
         ],
         [
-         "kennengelernt",
-         "verb2"
-        ],
-        [
-         "habe.",
-         "verb"
+         "kennenlernte.",
+         "verbend"
         ]
        ]
       },
@@ -9680,7 +9676,7 @@
     ],
     "examples": [
      "Früher wohnte ich bei meinen Eltern. Dann bin ich in eine andere Stadt gezogen. Inzwischen habe ich eine Wohnung und viele Freunde.",
-     "Der schönste Augenblick war, als ich meine Prüfung bestanden habe. Ich hatte Gänsehaut, und ich habe vor Freude geweint. Das war unvergesslich.",
+     "Der schönste Augenblick war, als ich meine Prüfung bestand. Ich hatte Gänsehaut, und ich habe vor Freude geweint. Das war unvergesslich.",
      "Ich war gestern allein zu Hause. Auf einmal hat es geklingelt, und meine Freunde sind gekommen. Wir haben zusammen gekocht."
     ]
    },
@@ -10512,7 +10508,7 @@
     },
     {
      "title": "statt + genitive: instead of",
-     "body": "statt (or anstatt) means instead of and also takes the genitive: statt eines Interviews eine Umfrage, statt der Musik ein Gespräch. Without an article it simply stands before the noun: statt Musik ein Gespräch. That is all for today, one short card.",
+     "body": "statt (or anstatt) means instead of and also takes the genitive: statt eines Interviews eine Umfrage, statt der Musik ein Gespräch. Without an article it simply stands before the noun: statt Musik ein Gespräch.",
      "lead": "The last word of the family is a small extra. statt does not talk about time, but it takes the same genitive you just practised.",
      "examples": [
       {
@@ -11532,8 +11528,8 @@
      "lead": "Now two words for the edges of a time span: zwischen marks both ends, bis zu marks only the end, the finish line.",
      "examples": [
       {
-       "de": "Zwischen der Lehre und dem Umzug nach Berlin arbeitete Herr Ali in Basel.",
-       "en": "Between the apprenticeship and the move to Berlin Herr Ali worked in Basel.",
+       "de": "Zwischen der Lehre und dem Umzug nach Berlin arbeitete Herr Ali in Zürich.",
+       "en": "Between the apprenticeship and the move to Berlin Herr Ali worked in Zürich.",
        "parts": [
         [
          "Zwischen",
@@ -11564,7 +11560,7 @@
          "subject"
         ],
         [
-         "in Basel.",
+         "in Zürich.",
          "place"
         ]
        ]
@@ -11802,7 +11798,7 @@
        ]
       }
      },
-     "more": "Treat von … an like a sandwich: von is the first slice, an is the last slice, and the time word is the filling between them. Ab is a single slice, which is why people say it more often. For the melting words, think of dem as glue: bei, von and zu stick to dem and become beim, vom and zum. Only zu stays alone with der and becomes zur, written as one word.",
+     "more": "Treat von … an like a sandwich: von is the first slice, an is the last slice, and the time word is the filling between them. Ab is a single slice, which is why people say it more often. For the melting words, think of dem as glue: bei, von and zu stick to dem and become beim, vom and zum. Zu with der becomes zur, also written as one word.",
      "table": {
       "headers": [
        "Long",
@@ -11950,7 +11946,7 @@
        ]
       }
      },
-     "more": "Make yourself a tiny map. Genitive: während, innerhalb, außerhalb, statt, wegen, trotz. Dative: seit, vor, nach, ab, bei, zwischen, bis zu, von … an. Memorise the genitive group as a family of six, since the others all follow the dative without any rule. If you are in doubt, the dative is a safe default for the time words in this lesson. In writing, choose the genitive where you can.",
+     "more": "Make yourself a tiny map. Genitive: während, innerhalb, außerhalb, statt, wegen, trotz. Dative: seit, vor, nach, ab, bei, zwischen, bis zu, von … an. Memorise the genitive group as a family of six, since the others all take the dative. If you are in doubt, the dative is a safe default for the time words in this lesson. In writing, choose the genitive where you can.",
      "table": {
       "headers": [
        "Dative or simple (spoken)",
@@ -11967,7 +11963,7 @@
        ],
        [
         "vor dem Umzug",
-        "vor dem Umzug (no change)"
+        "–"
        ],
        [
         "zwischen 8 und 9 Uhr",
@@ -11978,7 +11974,7 @@
     },
     {
      "title": "Herr Ali's story as a radio teaser",
-     "body": "A radio teaser introduces a guest in a few lines. Mira writes one for Herr Ali. Each line starts with a time phrase, and the verb follows in position 2. She uses only facts: Herr Ali lived in Zürich as a child, did an apprenticeship, worked in Basel and has cooked in Berlin for over 20 years.",
+     "body": "A radio teaser introduces a guest in a few lines. Mira writes one for Herr Ali. Each line starts with a time phrase, and the verb follows in position 2. She uses only facts: Herr Ali lived in Zürich as a child, did an apprenticeship, worked in Zürich and has cooked in Berlin for over 20 years.",
      "lead": "Everything comes together here: eight dative time words in one short text, the radio teaser for the guest in the next lesson.",
      "examples": [
       {
@@ -12067,8 +12063,8 @@
      "deeper": {
       "text": "Notice the tenses in the teaser. The story of the past is in the Präteritum: lebte, arbeitete. What is still true today is in the present: Seit über 20 Jahren kocht er in Berlin. That is the same rule as for seit in the first card. A radio host often mixes both, because the host tells a story and also says what is true now.",
       "example": {
-       "de": "Zwischen 1996 und 2001 arbeitete Herr Ali in Basel.",
-       "en": "Between 1996 and 2001 Herr Ali worked in Basel.",
+       "de": "Zwischen 1996 und 2001 arbeitete Herr Ali in Zürich.",
+       "en": "Between 1996 and 2001 Herr Ali worked in Zürich.",
        "parts": [
         [
          "Zwischen",
@@ -12087,7 +12083,7 @@
          "subject"
         ],
         [
-         "in Basel.",
+         "in Zürich.",
          "place"
         ]
        ]
@@ -12106,7 +12102,7 @@
        ],
        [
         "Zwischen der Lehre und dem Umzug",
-        "arbeitete er in einem Hotel in Basel."
+        "arbeitete er in einem Hotel in Zürich."
        ],
        [
         "Seit über 20 Jahren",
@@ -12247,12 +12243,12 @@
     },
     {
      "type": "type",
-     "prompt": "Zwischen ___ Lehre und dem Umzug arbeitete er in Basel. (article)",
+     "prompt": "Zwischen ___ Lehre und dem Umzug arbeitete er in Zürich. (article)",
      "answers": [
       "der"
      ],
      "hint": "zwischen + dative, feminine.",
-     "explanation": "Zwischen der Lehre und dem Umzug arbeitete er in Basel.",
+     "explanation": "Zwischen der Lehre und dem Umzug arbeitete er in Zürich.",
      "grammar": true
     },
     {
@@ -12848,7 +12844,7 @@
        ]
       },
       {
-       "de": "Ich hatte kaum Geld, und ich konnte nicht gut Deutsch.",
+       "de": "Ich hatte kaum Geld, und ich konnte nicht gut Deutsch sprechen.",
        "en": "I had hardly any money, and I could not speak German well.",
        "parts": [
         [
@@ -12876,7 +12872,7 @@
          "verb"
         ],
         [
-         "nicht gut Deutsch.",
+         "nicht gut Deutsch sprechen.",
          "object"
         ]
        ]
@@ -12940,7 +12936,7 @@
        ],
        [
         "Herr Ali",
-        "Schwer. Ich hatte kaum Geld, und ich konnte nicht gut Deutsch."
+        "Schwer. Ich hatte kaum Geld, und ich konnte nicht gut Deutsch sprechen."
        ],
        [
         "Mira",
@@ -15396,12 +15392,12 @@
        "why": "New today: how greetings change from country to country."
       }
      ],
-     "more": "Imagine the stairwell of the WG house. Frau Weber is carrying her shopping up, Mira holds the door. Frau Weber says Guten Tag, Mira answers Grüß Gott, and they both laugh. That small moment is today's topic. German is spoken in three countries, and good manners are similar but not the same. You do not need new grammar for it. You need a few new words, some true facts about greetings and the polite verb forms you learned in A2."
+     "more": "Imagine the stairwell of the WG house. Frau Weber is carrying her shopping up, Mira holds the door. Frau Weber says Guten Tag, Mira answers Grüß Gott, and they both laugh. That small moment is today's topic. In Germany, Austria and Switzerland good manners are similar but not the same. You do not need new grammar for it. You need a few new words, some true facts about greetings and the polite verb forms you learned in A2."
     },
     {
      "title": "Words for good manners: Höflichkeit, Benehmen, Rücksicht",
      "lead": "First the words you need to talk about manners at all. Frau Weber uses them in the stairwell, and they come back in every card today.",
-     "body": "höflich gives the noun die Höflichkeit. Good behaviour is das Benehmen, the verb is sich benehmen: Er benimmt sich gut. die Manieren is plural only: Er hat gute Manieren. If you think of other people's needs, you nehmen Rücksicht auf + accusative: Rücksicht auf die Nachbarn nehmen.",
+     "body": "höflich gives the noun die Höflichkeit. Good behaviour is das Benehmen, the verb is sich benehmen: Er benimmt sich gut. die Manieren is plural only: Er hat gute Manieren. If you think of other people's needs, the phrase is Rücksicht nehmen auf + accusative: man nimmt Rücksicht auf die Nachbarn.",
      "table": {
       "headers": [
        "Word",
@@ -15561,7 +15557,7 @@
        [
         "Schweiz",
         "Grüezi (Zürich) / Grüessech (Bern)",
-        "Herr/Frau + Nachname; Merci für danke"
+        "Herr/Frau + Nachname; Merci (statt danke)"
        ]
       ]
      },
@@ -17125,9 +17121,9 @@
        ],
        [
         "irregular",
-        "finden (statt)",
-        "fand (statt)",
-        "fanden (statt)"
+        "stattfinden",
+        "fand statt",
+        "fanden statt"
        ],
        [
         "irregular",
@@ -17967,7 +17963,7 @@
    "day": 1,
    "reading": {
     "title": "Ein Leben zwischen zwei Ländern",
-    "text": "Ein Leben zwischen zwei Ländern\n\nFrau Sommer ist 68 Jahre alt und wohnt heute wieder in Graz. Aber 40 Jahre lang lebte sie in Berlin. Wir besuchten sie in ihrem Garten, und sie erzählte uns ihre Geschichte.\n\nFrau Sommer wuchs in Graz auf. Ihr Vater arbeitete bei der Bahn, und ihre Mutter war Lehrerin. Nach der Schule studierte sie Deutsch und Geschichte. Mit 28 Jahren verließ sie Österreich, denn in Berlin fand sie eine Stelle an einer Schule. Das war der Wendepunkt in ihrem Leben.\n\nSie nahm den Zug und kam an einem kalten Tag im Januar in Berlin an. Sie kannte in der Stadt niemanden, und am Anfang verstand sie den Dialekt kaum. Abends saß sie oft allein in ihrer Küche und las Briefe aus Graz. Sie dachte oft: Ich möchte nach Hause. Aber sie blieb. In der Schule traf sie nette Kollegen. Die Kollegen nannten sie bald „Frau Graz“, weil sie immer von ihrer Heimatstadt sprach.\n\nSpäter heiratete Frau Sommer einen Berliner. Sie arbeitete viele Jahre an der Schule. Mit 64 ging sie in Rente, und die beiden fuhren zurück nach Graz. Heute fährt Frau Sommer jedes Jahr nach Berlin. Sie sagt: „Ich habe zwei Heimatstädte. Beide gehören zu meinem Leben.“",
+    "text": "Ein Leben zwischen zwei Ländern\n\nFrau Sommer ist 68 Jahre alt und wohnt heute wieder in Graz. Aber 36 Jahre lang lebte sie in Berlin. Wir besuchten sie in ihrem Garten, und sie erzählte uns ihre Geschichte.\n\nFrau Sommer wuchs in Graz auf. Ihr Vater arbeitete bei der Bahn, und ihre Mutter war Lehrerin. Nach der Schule studierte sie Deutsch und Geschichte. Mit 28 Jahren verließ sie Österreich, denn in Berlin fand sie eine Stelle an einer Schule. Das war der Wendepunkt in ihrem Leben.\n\nSie nahm den Zug und kam an einem kalten Tag im Januar in Berlin an. Sie kannte in der Stadt niemanden, und am Anfang verstand sie den Dialekt kaum. Abends saß sie oft allein in ihrer Küche und las Briefe aus Graz. Sie dachte oft: Ich möchte nach Hause. Aber sie blieb. In der Schule traf sie nette Kollegen. Die Kollegen nannten sie bald „Frau Graz“, weil sie immer von ihrer Heimatstadt sprach.\n\nSpäter heiratete Frau Sommer einen Berliner. Sie arbeitete viele Jahre an der Schule. Mit 64 ging sie in Rente, und die beiden fuhren zurück nach Graz. Heute fährt Frau Sommer jedes Jahr nach Berlin. Sie sagt: „Ich habe zwei Heimatstädte. Beide gehören zu meinem Leben.“",
     "glossary": [
      {
       "de": "die Bahn",
@@ -18013,12 +18009,12 @@
       "prompt": "How long did she live in Berlin?",
       "options": [
        "20 years",
-       "40 years",
+       "36 years",
        "68 years"
       ],
       "answer": 1,
       "hint": "A number in the first paragraph.",
-      "explanation": "40 Jahre lang lebte sie in Berlin.",
+      "explanation": "36 Jahre lang lebte sie in Berlin.",
       "grammar": false
      },
      {
@@ -19100,7 +19096,7 @@
    },
    "listening": {
     "title": "„Wendepunkte“, Folge 1",
-    "script": "Mira: Herzlich willkommen bei „Wendepunkte“, dem Magazin des Campusradios! Heute geht es um Veränderungen im Leben. Bei mir im Studio ist Herr Ali. Er wuchs in Zürich auf, machte mit 16 eine Lehre und kam mit 25 nach Berlin. Herr Ali, willkommen!\nHerr Ali: Danke für die Einladung, Mira.\nMira: Herr Ali, was war Ihr Wendepunkt?\nHerr Ali: Der Umzug nach Berlin. Zwischen der Lehre und dem Umzug habe ich zwei Jahre in einem Hotel in Basel gearbeitet. Dann wollte ich etwas Neues.\nMira: Und wie war der Anfang in Berlin?\nHerr Ali: Schwer. Ich hatte wenig Geld, und ich verstand den Dialekt nicht. Aber bei der Arbeit habe ich schnell Deutsch gelernt.\nMira: Seit wann haben Sie „Zum Löwen“?\nHerr Ali: Seit über 20 Jahren. Wir haben zwei Jahre nach dem Umzug aufgemacht.\nMira: Vielen Dank! Jetzt spielen wir Musik. Während der Musik nehmen wir Anrufe an. Bleiben Sie dran!\nMira: Wir haben eine Anruferin. Guten Abend, Sie sind auf Sendung!\nAnruferin: Guten Abend! Mein Wendepunkt war ein Sommer in Italien. Innerhalb von drei Monaten habe ich ein neues Leben angefangen. Seit dem Sommer wohne ich in Rom.\nMira: Das klingt spannend! Vielen Dank für Ihren Anruf. Das war „Wendepunkte“ für heute. Bis nächste Woche!",
+    "script": "Mira: Herzlich willkommen bei „Wendepunkte“, dem Magazin des Campusradios! Heute geht es um Veränderungen im Leben. Bei mir im Studio ist Herr Ali. Er wuchs in Zürich auf, machte mit 16 eine Lehre und kam mit 25 nach Berlin. Herr Ali, willkommen!\nHerr Ali: Danke für die Einladung, Mira.\nMira: Herr Ali, was war Ihr Wendepunkt?\nHerr Ali: Der Umzug nach Berlin. Zwischen der Lehre und dem Umzug habe ich zwei Jahre in einem Hotel in Zürich gearbeitet. Dann wollte ich etwas Neues.\nMira: Und wie war der Anfang in Berlin?\nHerr Ali: Schwer. Ich hatte wenig Geld, und ich verstand den Dialekt nicht. Aber bei der Arbeit habe ich schnell Deutsch gelernt.\nMira: Seit wann haben Sie „Zum Löwen“?\nHerr Ali: Seit über 20 Jahren. Wir haben zwei Jahre nach dem Umzug aufgemacht.\nMira: Vielen Dank! Jetzt spielen wir Musik. Während der Musik nehmen wir Anrufe an. Bleiben Sie dran!\nMira: Wir haben eine Anruferin. Guten Abend, Sie sind auf Sendung!\nAnruferin: Guten Abend! Mein Wendepunkt war ein Sommer in Italien. Innerhalb von drei Monaten habe ich ein neues Leben angefangen. Seit dem Sommer wohne ich in Rom.\nMira: Das klingt spannend! Vielen Dank für Ihren Anruf. Das war „Wendepunkte“ für heute. Bis nächste Woche!",
     "glossary": [
      {
       "de": "die Einladung",
@@ -19172,7 +19168,7 @@
       "prompt": "What was Herr Ali's turning point?",
       "options": [
        "the move to Berlin",
-       "the hotel job in Basel",
+       "the hotel job in Zürich",
        "the apprenticeship"
       ],
       "answer": 0,
@@ -19182,14 +19178,14 @@
      },
      {
       "type": "type",
-      "prompt": "How many years did Herr Ali work in a hotel in Basel? (number)",
+      "prompt": "How many years did Herr Ali work in a hotel in Zürich? (number)",
       "answers": [
        "2",
        "zwei",
        "two"
       ],
       "hint": "zwischen der Lehre und dem Umzug …",
-      "explanation": "Ich habe zwei Jahre in einem Hotel in Basel gearbeitet.",
+      "explanation": "Ich habe zwei Jahre in einem Hotel in Zürich gearbeitet.",
       "grammar": false
      },
      {
