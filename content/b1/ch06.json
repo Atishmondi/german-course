@@ -346,7 +346,7 @@
       }
      ],
      "deeper": {
-      "text": "Look at du wirst and er wird: the stem werd- loses its d. Nobody says werdst or werdt. This happens with only a few verbs, and werden is the most important one. The same shortening gives you the very useful sentence Ich werde dich vermissen, which people say when a friend moves away.",
+      "text": "Look at du wirst and er wird: the stem werd- loses its d. Nobody says werdst or werdt. This happens with only a few verbs, and werden is the most important one. Ich werde keeps its d, as in the very useful sentence Ich werde dich vermissen, which people say when a friend moves away.",
       "example": {
        "de": "Ich werde dich vermissen.",
        "en": "I will miss you.",
@@ -536,7 +536,7 @@
        ]
       }
      },
-     "more": "Imagine three little speech bubbles. The first one is a hand shake: Ich werde dir helfen, a promise. The second is a crystal ball: Es wird regnen, a prediction. The third is a thick line under your own name: Ich werde einen Kochkurs machen, a decision. The sentence looks the same in all three bubbles. What changes is what you want the other person to feel: trust, expectation, or my mind is made up.",
+     "more": "Imagine three little speech bubbles. The first one is a handshake: Ich werde dir helfen, a promise. The second is a crystal ball: Es wird regnen, a prediction. The third is a thick line under your own name: Ich werde einen Kochkurs machen, a decision. The sentence looks the same in all three bubbles. What changes is what you want the other person to feel: trust, expectation, or my mind is made up.",
      "table": {
       "headers": [
        "Job",
@@ -679,7 +679,7 @@
       }
      ],
      "deeper": {
-      "text": "With a separable verb the infinitive stays in one piece and still comes before werden: Ich verspreche, dass ich früh aufstehen werde. The prefix does not jump to the end of the clause the way it does in a main clause. Whole verb first, then werde. This is one place where Futur is easier than the present.",
+      "text": "With a separable verb the infinitive stays in one piece and still comes before werden: Ich verspreche, dass ich früh aufstehen werde. The prefix does not split off here: in a present-tense main clause it would (Ich stehe früh auf), but with werden the whole infinitive stays together. Whole verb first, then werde.",
       "example": {
        "de": "Ich verspreche, dass ich früh aufstehen werde.",
        "en": "I promise that I will get up early.",
@@ -958,7 +958,7 @@
       }
      ],
      "deeper": {
-      "text": "Es wird kalt werden is correct, but many speakers say only Es wird kalt, and the present already carries the future. Listen for this in weather forecasts: Morgen wird es kälter. German likes the short version when the time word, like morgen, is clear. Use the long one when you want to sound careful.",
+      "text": "Es wird kalt werden is correct, but speakers often drop the second werden and say Es wird kälter. With a time word like morgen, the present of werden already points to the future. Listen for this in weather forecasts: Morgen wird es kälter. Use the long version when you want to sound careful.",
       "example": {
        "de": "Morgen wird es kälter.",
        "en": "Tomorrow it will be colder.",
@@ -1326,7 +1326,7 @@
       },
       {
        "de": "Leon hat die Prüfung geschafft.",
-       "en": "Leon has managed the exam."
+       "en": "Leon has passed the exam."
       }
      ],
      "forms": "schafft, hat geschafft"
@@ -1518,7 +1518,7 @@
    "grammar": {
     "topic": "Futur for guesses; other ways to talk about the future",
     "point": "Futur I with wohl, sicher or wahrscheinlich is a guess about now: Er wird wohl noch arbeiten. Wird schon comforts: Das wird schon! Other ways to speak of the future are the present with a time word (Im Januar fange ich an), möchte, vorhaben or beschließen plus zu, and sich vornehmen plus zu. anfangen and aufhören also take zu plus infinitive. Ich will means I want, not I will.",
-    "oneLine": "Er wird wohl noch in der Küche sein.",
+    "oneLine": "Er wird wohl noch im Restaurant sein.",
     "mistake": {
      "wrong": "Ich will morgen anrufen dich.",
      "right": "Ich rufe dich morgen an. / Ich will dich morgen anrufen.",
@@ -1543,10 +1543,10 @@
     {
      "intro": true,
      "title": "Before we start: from 'Ich werde …' to 'Er wird wohl noch schlafen'",
-     "body": "Futur I is not only for promises. People also use it to guess what is going on right now: Where is Leon? He will probably still be in the kitchen. Today you also learn five ways to talk about the future, so you can pick the one that fits.",
+     "body": "Futur I is not only for promises. People also use it to guess what is going on right now: Where is Leon? He will probably still be at the restaurant. Today you also learn five ways to talk about the future, so you can pick the one that fits.",
      "steps": [
       "You already know: Ich habe vor, mehr zu lesen. vorhaben plus zu plus an infinitive says what you plan.",
-      "New today: Leon ist nicht da. Er wird wohl noch in der Küche sein. A guess about now, with werden and wohl.",
+      "New today: Leon ist nicht da. Er wird wohl noch im Restaurant sein. A guess about now, with werden and wohl.",
       "By the end you can: guess with wird wohl, and choose between the present, werden, möchte, vorhaben and sich vornehmen."
      ],
      "examples": [
@@ -1582,8 +1582,8 @@
        "why": "You know this: a plan with vorhaben."
       },
       {
-       "de": "Er wird wohl noch in der Küche sein.",
-       "en": "He is probably still in the kitchen.",
+       "de": "Er wird wohl noch im Restaurant sein.",
+       "en": "He is probably still at the restaurant.",
        "parts": [
         [
          "Er",
@@ -1602,7 +1602,7 @@
          "time"
         ],
         [
-         "in der Küche",
+         "im Restaurant",
          "place"
         ],
         [
@@ -1700,7 +1700,7 @@
       }
      ],
      "deeper": {
-      "text": "The present works for a guess too: Er ist wohl noch bei Herrn Ali. The meaning is the same. The Futur version sounds a little more careful and a bit more spoken in everyday talk. If you only remember wohl, you can already guess correctly. But then you also understand Futur guesses when you hear them.",
+      "text": "The present works for a guess too: Er ist wohl noch bei Herrn Ali. The meaning is the same. The Futur version sounds a little more careful. If you only remember wohl, you can already make guesses correctly, but knowing the Futur version helps you understand it when you hear it.",
       "example": {
        "de": "Er ist wohl noch bei Herrn Ali.",
        "en": "He is probably still at Herr Ali's.",
@@ -1947,8 +1947,8 @@
        "why": "möchten: a wish."
       },
       {
-       "de": "Ben hat vor, im Juli fertig zu werden.",
-       "en": "Ben plans to be finished in July.",
+       "de": "Ben hat vor, im Juli nach Lissabon zu fliegen.",
+       "en": "Ben plans to fly to Lisbon in July.",
        "parts": [
         [
          "Ben",
@@ -1967,15 +1967,15 @@
          "time"
         ],
         [
-         "fertig",
-         "adjective"
+         "nach Lissabon",
+         "place"
         ],
         [
          "zu",
          "zu"
         ],
         [
-         "werden.",
+         "fliegen.",
          "verb2"
         ]
        ],
@@ -2460,7 +2460,7 @@
        ]
       }
      },
-     "more": "Picture a small traffic light for your sentence. Green: the date is fixed, so you simply say the present with a time word. Yellow: you promise or predict, so you add werden. Blue: you wish something, so you use möchte. Purple: you plan, so you use vorhaben. White: you resolve, so you use sich vornehmen. You do not need to learn all five at once. Start with the question: how sure am I, and how big is my wish?",
+     "more": "Picture five coloured tags for your sentence. Green: the date is fixed, so you simply say the present with a time word. Yellow: you promise or predict, so you add werden. Blue: you wish something, so you use möchte. Purple: you plan, so you use vorhaben. White: you resolve, so you use sich vornehmen. You do not need to learn all five at once. Start with the question: how sure am I, and how big is my wish?",
      "table": {
       "headers": [
        "If you want to say …",
@@ -2601,7 +2601,7 @@
     "prompt": "Write in German with werden: Leon is probably still working.",
     "answers": [
      "Leon wird wohl noch arbeiten.",
-     "Leon wird noch wohl arbeiten."
+     "Leon wird wahrscheinlich noch arbeiten."
     ],
     "hint": "Leon + wird + wohl + noch + infinitive at the end.",
     "explanation": "Leon wird wohl noch arbeiten.",
@@ -2735,7 +2735,7 @@
       "when someone is ill"
      ],
      "answer": 1,
-     "hint": "It is a wish for the new year.",
+     "hint": "Think of the card about Silvester.",
      "explanation": "Guten Rutsch is a wish before 1 January.",
      "grammar": false
     }
@@ -2919,7 +2919,7 @@
      "examples": [
       {
        "de": "Zum Jahresanfang beginnt der Kochkurs.",
-       "en": "The cooking course starts at the start of the year."
+       "en": "The cooking course starts at the beginning of the year."
       },
       {
        "de": "Am Jahresanfang sind viele Leute motiviert.",
@@ -3096,7 +3096,7 @@
      "examples": [
       {
        "de": "Ich rate dir, schon jetzt eine Wohnung zu suchen.",
-       "en": "I advise you to look for a flat already now.",
+       "en": "I advise you to look for a flat now.",
        "parts": [
         [
          "Ich",
@@ -3325,7 +3325,7 @@
       }
      ],
      "deeper": {
-      "text": "Es lohnt sich is always used with es and sich: it is a fixed pair. You cannot leave out sich. The negative is common in everyday talk: Das lohnt sich nicht! means it is not worth it. You can also say Es lohnt sich für mich. Remember the two small words, es and sich, because learners often forget them.",
+      "text": "Lohnen always comes with sich: you cannot leave it out. With a zu-piece the subject is es: Es lohnt sich, … zu …. Other subjects are possible too, and the negative is common in everyday talk: Das lohnt sich nicht! means it is not worth it. Remember the small word sich, because learners often forget it.",
       "example": {
        "de": "Das lohnt sich nicht!",
        "en": "That is not worth it!",
@@ -3397,7 +3397,7 @@
     },
     {
      "title": "Warnings",
-     "body": "To warn someone, say warnen vor plus the dative: Ich warne dich vor zu viel Stress. Shorter warnings are Vorsicht mit …! and Lieber nicht …. After vor you always use the dative: vor dem Stress, vor der Kälte.",
+     "body": "To warn someone, say warnen vor plus the dative: Ich warne dich vor zu viel Stress. Shorter warnings are Vorsicht mit …! and Lieber nicht …. After warnen vor you always use the dative: vor dem Stress, vor der Kälte.",
      "lead": "Advice can also be a warning. This card shows three short ways to warn a person, and one case you must remember: warnen vor takes the dative.",
      "examples": [
       {
@@ -3484,7 +3484,7 @@
       }
      ],
      "deeper": {
-      "text": "After vor the dative is needed: vor dem Stress, vor der Kälte, vor dem Regen. Many learners use the accusative here because warnen has an accusative object, dich. Remember that the preposition vor decides: it takes the dative. A short test: ask wovor? and answer with the dative, vor dem Regen.",
+      "text": "After vor the dative is needed: vor dem Stress, vor der Kälte, vor dem Regen. Many learners use the accusative here because warnen has an accusative object, dich. Remember that in this phrase vor always takes the dative. A short test: ask wovor? and answer with the dative, vor dem Regen.",
       "example": {
        "de": "Ich warne dich vor dem Stress.",
        "en": "I warn you about the stress.",
@@ -3550,7 +3550,7 @@
      "examples": [
       {
        "de": "Ich rate Ihnen, schon jetzt die Sprache zu üben.",
-       "en": "I advise you to practise the language already now.",
+       "en": "I advise you to practise the language now.",
        "parts": [
         [
          "Ich",
@@ -3640,10 +3640,10 @@
       }
      ],
      "deeper": {
-      "text": "In an advice column the answer uses Sie, because the expert does not know the reader. So the imperative is Gehen Sie in einen Kurs, not Geh in einen Kurs. The letter begins with Liebe Frau Rat, and the answer with Liebe Leserin. A reader who writes to a column uses a name like Neu in der Fremde.",
+      "text": "In an advice column the answer uses Sie, because the expert does not know the reader. So the imperative is Gehen Sie in einen Kurs, not Geh in einen Kurs. The letter begins with Liebe Frau Rat, and the answer with Liebe Leserin. Many readers sign with a nickname like Neu in der Fremde; the reader here only writes Eine Leserin.",
       "example": {
        "de": "Gehen Sie in einen Kurs.",
-       "en": "Go to a course.",
+       "en": "Go to a class.",
        "parts": [
         [
          "Gehen",
@@ -3666,7 +3666,7 @@
       "im März fange ich in einem neuen Land eine neue Stelle an. Ich kenne dort niemanden. Was raten Sie mir?",
       "Eine Leserin",
       "Liebe Leserin,",
-      "ich rate Ihnen, schon jetzt die Sprache zu üben. Es lohnt sich, neue Leute kennenzulernen: Gehen Sie in einen Kurs oder in einen Verein. Vergessen Sie nicht, Ihre Familie anzurufen. Und geben Sie sich Zeit, dann wird es schon!"
+      "ich rate Ihnen, schon jetzt die Sprache zu üben. Es lohnt sich, neue Leute kennenzulernen: Gehen Sie in einen Kurs oder in einen Verein. Vergessen Sie nicht, Ihre Familie anzurufen. Und geben Sie sich Zeit, dann wird das schon!"
      ]
     },
     {
@@ -4182,7 +4182,7 @@
       "a train timetable"
      ],
      "answer": 1,
-     "hint": "Rat means advice and Kolumne is a newspaper column.",
+     "hint": "Think of the column „Frag Frau Rat“ in the lesson.",
      "explanation": "a Ratgeberkolumne = advice column.",
      "grammar": false
     },
@@ -4301,7 +4301,7 @@
       },
       {
        "de": "Nach langer Überlegung sagt Anna zu.",
-       "en": "After a long consideration Anna says yes."
+       "en": "After long consideration Anna says yes."
       }
      ],
      "forms": "die Überlegungen"
@@ -4477,7 +4477,7 @@
     {
      "intro": true,
      "title": "Before we start: from 'Herrn Ali' to 'den Kollegen'",
-     "body": "You have said Herrn Ali since A2, for example Ich danke Herrn Ali. That -n is not a trick for one name. A whole group of masculine nouns works this way. Today you learn the group: den Kollegen, dem Kunden, des Menschen. A regular customer in Herr Ali's restaurant helps us.",
+     "body": "You already say Herrn Ali, for example Ich danke Herrn Ali. That -n is not a trick for one name. A whole group of masculine nouns works this way. Today you learn the group: den Kollegen, dem Kunden, des Menschen. A regular customer in Herr Ali's restaurant helps us.",
      "steps": [
       "You already know: Ich danke Herrn Ali. and Der Kollege ist nett.",
       "New today: the same -n on many nouns: Ich frage den Kollegen. Ich helfe dem Kunden.",
@@ -4589,7 +4589,7 @@
     },
     {
      "title": "A regular customer in „Zum Löwen“",
-     "body": "A regular customer comes to Herr Ali's restaurant every week. Leon works there on Saturdays and asks about him. Look at the noun der Kunde: in Ich kenne den Kunden schon lange it grows an -n. Spot the -n each time the customer is not the one acting.",
+     "body": "A regular customer comes to Herr Ali's restaurant every week. Leon helps out there on Saturdays and asks about him. Look at the noun der Kunde: in Ich kenne den Kunden schon lange it grows an -n. Spot the -n each time the customer is not the one acting.",
      "lead": "A scene from Herr Ali's restaurant. Read it once and look at every Kunde. When does the word end in -n, and when not? The next cards explain the rule.",
      "examples": [
       {
@@ -5114,7 +5114,7 @@
     },
     {
      "title": "Three without -e: Mensch, Nachbar, Herr",
-     "body": "Three very common nouns do not end in -e but follow the pattern: der Mensch, der Nachbar, der Herr. After a consonant they add -en (Menschen), after r just -n (Nachbarn, Herrn). Only der Herr has a special plural: die Herren with -en.",
+     "body": "Three very common nouns do not end in -e but follow the pattern: der Mensch, der Nachbar, der Herr. After most consonants they add -en (Menschen), after r just -n (Nachbarn, Herrn). Only der Herr has a special plural: die Herren with -en.",
      "lead": "Not every n-noun ends in -e. Three very common ones do not, and you meet them every day: Mensch, Nachbar and Herr. Look at what is added to each one.",
      "examples": [
       {
@@ -5400,7 +5400,7 @@
       }
      ],
      "deeper": {
-      "text": "The dative singular dem Kunden and the dative plural den Kunden look almost the same. Only the article shows the number: dem means one customer, den means several. So the article, not the noun, tells you singular or plural here. Listen for dem versus den in speech, because the -n is silent in the plural anyway.",
+      "text": "The dative singular dem Kunden and the dative plural den Kunden look almost the same. Only the article shows the number: dem means one customer, den means several. So the article, not the noun, tells you singular or plural here. Listen for dem versus den in speech, because the noun sounds the same in both.",
       "example": {
        "de": "Ich helfe den Kunden.",
        "en": "I help the customers.",
@@ -5794,7 +5794,7 @@
       "der Neffe"
      ],
      "answer": 0,
-     "hint": "Stamm gives the idea of a core group that always comes back.",
+     "hint": "Remember the customer at the window in Herr Ali's restaurant.",
      "explanation": "der Stammkunde is the regular customer.",
      "grammar": false
     }
@@ -6208,7 +6208,7 @@
     },
     {
      "title": "A new intern at Datenhafen",
-     "body": "A new Praktikant starts at Datenhafen today. A colleague asks Mira to look after the intern. Read the short scene and underline every Praktikant. When he is the one doing something, the noun is plain. In all other places it ends in -en.",
+     "body": "A new Praktikant starts at Datenhafen today. A colleague asks Mira to look after the intern. Read the short scene and underline every Praktikant. When the intern is the one doing something, the noun is plain. In all other places it ends in -en.",
      "lead": "A scene from the office at Datenhafen. Read it once and watch the word Praktikant. It appears with and without an ending. The next cards explain why.",
      "examples": [
       {
@@ -6307,7 +6307,7 @@
       }
      ],
      "deeper": {
-      "text": "Do not mix up the two words: der Praktikant is the person, das Praktikum is the internship. Someone makes a Praktikum and is a Praktikant while he does it. Only the person word follows the n-declension: dem Praktikanten, but in dem Praktikum, a normal neuter noun.",
+      "text": "Do not mix up the two words: der Praktikant is the person, das Praktikum is the internship. Someone makes a Praktikum and is a Praktikant while doing it. Only the person word follows the n-declension: dem Praktikanten, but in dem Praktikum, a normal neuter noun.",
       "example": {
        "de": "Der Praktikant macht ein Praktikum bei Datenhafen.",
        "en": "The intern does an internship at Datenhafen.",
@@ -6343,7 +6343,7 @@
        ]
       }
      },
-     "more": "Play the scene as a film in your head. The colleague speaks to Mira, so the intern is only talked about: dem Praktikanten. Mira explains things, again to the intern: dem Praktikanten. But when the intern himself arrives, he is the one who acts: Der Praktikant fängt an. Each time he is on the receiving side the noun ends in -en. When he acts himself it stays plain.",
+     "more": "Play the scene as a film in your head. The colleague speaks to Mira, so the intern is only talked about: dem Praktikanten. Mira explains things, again to the intern: dem Praktikanten. But when the intern arrives, the intern is the one who acts: Der Praktikant fängt an. Each time the intern is on the receiving side the noun ends in -en. When the intern acts, it stays plain.",
      "steps": [
       "Kollegin: Mira, kannst du dem Praktikanten das System zeigen?",
       "Mira: Klar, ich erkläre dem Praktikanten alles.",
@@ -6611,7 +6611,7 @@
       }
      ],
      "deeper": {
-      "text": "der Automat is an n-noun, too. A ticket machine in a station is der Automat, and you buy a ticket am Automaten, never am Automat. The word fits the family because it is a thing with a Latin ending and a person-like job. You will use it often at stations and shops.",
+      "text": "der Automat is an n-noun, too. A ticket machine in a station is der Automat, and you buy a ticket am Automaten, never am Automat. It ends in -at, like der Kandidat, so it follows the rule even though it is a machine and not a person. You will use it often at stations and shops.",
       "example": {
        "de": "Ich kaufe die Fahrkarte am Automaten.",
        "en": "I buy the ticket at the machine.",
@@ -6799,7 +6799,7 @@
        ]
       }
      },
-     "more": "Use a two-box sorting game. Box one: the n-nouns, with a very small number of members, all with -e or a foreign ending: Kollege, Kunde, Student, Journalist. Box two: everything else, and it is huge. Lehrer, Mann, Chef, Vater, Bruder, Sohn, Freund all belong there. If a masculine person word does not fit box one, drop it into box two and leave it alone. When unsure, ask which box.",
+     "more": "Use a two-box sorting game. Box one: the n-nouns, a small family with -e or a foreign ending (plus Mensch, Nachbar and Herr): Kollege, Kunde, Student, Journalist. Box two: everything else, and it is huge. Lehrer, Mann, Chef, Vater, Bruder, Sohn, Freund all belong there. If a masculine person word does not fit box one, drop it into box two and leave it alone. When unsure, ask which box.",
      "table": {
       "headers": [
        "Noun",
@@ -6836,15 +6836,15 @@
      "lead": "A few nouns are n-nouns with one extra twist. The two you meet most often are der Name and der Gedanke. Look at the genitive column: it is the only different spot.",
      "examples": [
       {
-       "de": "Wie war Ihr Name?",
-       "en": "What was your name?",
+       "de": "Wie ist Ihr Name?",
+       "en": "What is your name?",
        "parts": [
         [
          "Wie",
          "question"
         ],
         [
-         "war",
+         "ist",
          "verb"
         ],
         [
@@ -7322,7 +7322,7 @@
       "des Names"
      ],
      "answer": 0,
-     "hint": "Name is a special n-noun: the genitive ends in -ns.",
+     "hint": "Name is one of the two special n-nouns of card five.",
      "explanation": "Des Namens: genitive of der Name.",
      "grammar": true
     },
@@ -7345,7 +7345,7 @@
       "politician"
      ],
      "answer": 1,
-     "hint": "A person who learns at work for a short time.",
+     "hint": "Think of Mira's scene at Datenhafen.",
      "explanation": "der Praktikant is the intern.",
      "grammar": false
     }
@@ -7566,12 +7566,12 @@
     "prompts": [
      "A colleague asks who will help the intern. Answer with three sentences using dem Praktikanten and one normal noun such as den Chef.",
      "Say what a journalist, a police officer and a photographer do. Use den or dem with an n-noun in each sentence.",
-     "Someone asks Wie war Ihr Name? Answer, and ask politely for the name of the other person."
+     "Someone asks Wie ist Ihr Name? Answer, and ask politely for the name of the other person."
     ],
     "examples": [
      "Ich helfe dem Praktikanten. Ich zeige dem Praktikanten das System. Danach fragen wir den Chef.",
      "Der Journalist fragt den Präsidenten. Der Polizist hilft dem Touristen. Der Fotograf zeigt dem Kunden die Bilder.",
-     "Mein Name ist Mira. Und wie war Ihr Name? Können Sie den Namen bitte buchstabieren?"
+     "Mein Name ist Mira. Und wie ist Ihr Name? Können Sie den Namen bitte buchstabieren?"
     ]
    },
    "retrieval": [
@@ -8227,7 +8227,7 @@
       }
      ],
      "deeper": {
-      "text": "laut is a newspaper word. It takes the dative or the genitive: laut einer Studie, laut Experten. In speech people say die Experten sagen, dass … or Nach Ansicht der Experten sounds formal. If you hear laut in a conversation, it probably comes from the news. You will read it very often, but speak more simply.",
+      "text": "laut is a newspaper word. It takes the dative or the genitive: laut einer Studie, laut Experten. In speech people prefer Die Experten sagen, dass …; Nach Ansicht der Experten sounds formal. If you hear laut in a conversation, it probably comes from the news. You will read it very often, but speak more simply.",
       "example": {
        "de": "Die Experten sagen, dass es heißer wird.",
        "en": "The experts say that it will get hotter.",
@@ -8302,7 +8302,7 @@
     {
      "title": "Long sentences unpacked",
      "body": "Newspaper sentences can be long, but they are built from chunks. Cut the sentence at the commas. Find the main verb first: here werden in position two and arbeiten at the end. Then ask what each chunk says. The four chunks below form one single sentence.",
-     "lead": "A long sentence from the article, cut into four pieces. Read each piece alone, then put them together. You did the same with reading chunks in chapter five.",
+     "lead": "A long sentence from the article, cut into four pieces. Read each piece alone, then put them together. You can do the same with any long text.",
      "examples": [
       {
        "de": "Laut Experten werden in Zukunft mehr Menschen,",
@@ -8571,7 +8571,7 @@
       }
      ],
      "deeper": {
-      "text": "immer mehr means more and more and never takes an ending, even in front of a noun: immer mehr Menschen, not immer mehrere Menschen. You learned in chapter five that mehr and weniger never change. The same is true for immer mehr and immer weniger. They stay short in every case.",
+      "text": "immer mehr means more and more and never takes an ending, even in front of a noun: immer mehr Menschen, not immer mehrere Menschen. Remember that mehr and weniger never change. The same is true for immer mehr and immer weniger. They stay short in every case.",
       "example": {
        "de": "Immer mehr Menschen arbeiten zu Hause.",
        "en": "More and more people work at home.",
@@ -8646,7 +8646,7 @@
     },
     {
      "title": "Talk about the article",
-     "body": "After reading you must be able to talk about the text. Use three chunks: Im Artikel geht es um … says what it is about. Der Autor meint, dass … gives his opinion. Überrascht hat mich, dass … says what surprised you. With dass the verb goes to the end.",
+     "body": "After reading you must be able to talk about the text. Use three chunks: Im Artikel geht es um … says what it is about. Der Autor meint, dass … gives the author's opinion. Überrascht hat mich, dass … says what surprised you. With dass the verb goes to the end.",
      "lead": "Last card: you have read the article, and now you speak about it. Three chunks do most of the work. Learn them as blocks and add your own content.",
      "examples": [
       {
@@ -9013,7 +9013,7 @@
       "the bold lead paragraph"
      ],
      "answer": 2,
-     "hint": "It comes first and gives the main facts.",
+     "hint": "Remember the shop-window example with only ten seconds.",
      "explanation": "The Vorspann is the bold lead paragraph.",
      "grammar": false
     },
@@ -9276,7 +9276,7 @@
       },
       {
        "de": "In der Zukunftsforschung arbeiten Wissenschaftler aus vielen Fächern.",
-       "en": "In future studies scientists from many subjects work."
+       "en": "Scientists from many fields work in future studies."
       }
      ],
      "forms": "no plural"
@@ -9352,7 +9352,7 @@
    "grammar": {
     "topic": "Relative clauses in the dative",
     "point": "The relative pronoun takes its case from its job inside the relative clause. If the verb needs a dative (helfen, danken, vertrauen, gehören, gefallen, begegnen, antworten, gratulieren) or the person receives something (geben, zeigen, erklären), the pronoun is dative: dem for masculine and neuter, der for feminine, denen for the plural. The verb stands at the end. English can drop the pronoun, German never does.",
-    "oneLine": "Frau Weber ist die Nachbarin, der ich meine Pflanzen gebe.",
+    "oneLine": "Frau Weber ist die Nachbarin, der ich meinen Schlüssel gebe.",
     "mistake": {
      "wrong": "Das sind die Freunde, den ich danke.",
      "right": "Das sind die Freunde, denen ich danke.",
@@ -9381,7 +9381,7 @@
      "body": "In A2 you learned relative clauses for people who do something (der, die, das) and people you see or like (den, die, das). Today a third group joins: people you help, thank or trust. Anna leaves for Wien in March, and three people help her. You need one new word to describe them.",
      "steps": [
       "You already know: Das ist die Malerin, die ich mag. A relative clause with die, verb at the end.",
-      "New today: Frau Weber ist die Nachbarin, der ich meine Pflanzen gebe. Das sind die Leute, denen ich danke.",
+      "New today: Frau Weber ist die Nachbarin, der ich meinen Schlüssel gebe. Das sind die Leute, denen ich danke.",
       "By the end you can: use dem, der, dem and denen as relative pronouns and choose between der, den and dem."
      ],
      "examples": [
@@ -9421,8 +9421,8 @@
        "why": "You know this: die is the accusative here, because I like her."
       },
       {
-       "de": "Frau Weber ist die Nachbarin, der ich meine Pflanzen gebe.",
-       "en": "Frau Weber is the neighbour I give my plants to.",
+       "de": "Frau Weber ist die Nachbarin, der ich meinen Schlüssel gebe.",
+       "en": "Frau Weber is the neighbour I give my key to.",
        "parts": [
         [
          "Frau",
@@ -9453,11 +9453,11 @@
          "subject"
         ],
         [
-         "meine",
+         "meinen",
          "article"
         ],
         [
-         "Pflanzen",
+         "Schlüssel",
          "object"
         ],
         [
@@ -9465,7 +9465,7 @@
          "verbend"
         ]
        ],
-       "why": "New today: der is the dative of die, because I give the plants TO her."
+       "why": "New today: der is the dative of die, because I give the key TO her."
       },
       {
        "de": "Das sind die Leute, denen ich danke.",
@@ -9688,7 +9688,7 @@
      },
      "more": "Imagine three portrait frames on a wall, one for each helper. Under every frame hangs a small caption that says who this person is to Anna: the neighbour I trust, the friend I ask, the person I thank. Each caption is a relative clause, and each starts with a little word that points back at the portrait above it. You could write captions like this for the people in your life too. Today you learn that little word.",
      "steps": [
-      "Leon: Anna, wer gießt deine Zimmerpflanzen, wenn du in Wien bist?",
+      "Leon: Anna, wer hat deinen Wohnungsschlüssel, wenn du in Wien bist?",
       "Anna: Frau Weber. Sie ist die Nachbarin, der ich am meisten vertraue.",
       "Leon: Und wer gibt dir Tipps für die Stadt?",
       "Anna: Mira kommt aus Wien. Sie ist die Freundin, der ich alle Fragen über Wien stelle.",
@@ -9703,7 +9703,7 @@
      "examples": [
       {
        "de": "Das ist der Freund, dem ich vertraue.",
-       "en": "This is the friend I trust.",
+       "en": "This is the male friend I trust.",
        "parts": [
         [
          "Das",
@@ -9737,7 +9737,7 @@
       },
       {
        "de": "Das ist die Freundin, der ich vertraue.",
-       "en": "This is the friend I trust.",
+       "en": "This is the female friend I trust.",
        "parts": [
         [
          "Das",
@@ -9891,8 +9891,8 @@
      "lead": "The last card showed the forms. This card shows how to choose between them. You do not look at the main clause, you look at the verb inside the relative clause.",
      "examples": [
       {
-       "de": "Frau Weber ist die Nachbarin, der ich meine Pflanzen gebe.",
-       "en": "Frau Weber is the neighbour I give my plants to.",
+       "de": "Frau Weber ist die Nachbarin, der ich meinen Schlüssel gebe.",
+       "en": "Frau Weber is the neighbour I give my key to.",
        "parts": [
         [
          "Frau",
@@ -9923,11 +9923,11 @@
          "subject"
         ],
         [
-         "meine",
+         "meinen",
          "article"
         ],
         [
-         "Pflanzen",
+         "Schlüssel",
          "object"
         ],
         [
@@ -10183,7 +10183,7 @@
       }
      ],
      "deeper": {
-      "text": "In a relative clause with a verb that takes two objects, the person is dative and the thing is accusative. You have one pronoun for the person, and the thing stays a normal noun with its article: die Kollegin, der ich das Buch gebe. Do not use die here, even though the colleague is feminine and you may think of her as the one you give.",
+      "text": "In a relative clause with a verb that takes two objects, the person is dative and the thing is accusative. You have one pronoun for the person, and the thing stays a normal noun with its article: die Kollegin, der ich das Buch gebe. Do not use die here just because the colleague is feminine: she receives the book, so the pronoun is dative: der.",
       "example": {
        "de": "Das ist die Kollegin, der Mira das Buch gibt.",
        "en": "This is the colleague Mira gives the book to.",
@@ -10699,12 +10699,12 @@
     },
     {
      "type": "type",
-     "prompt": "Frau Weber ist die Nachbarin, ___ Anna die Pflanzen gibt. (who)",
+     "prompt": "Frau Weber ist die Nachbarin, ___ Anna den Schlüssel gibt. (who)",
      "answers": [
       "der"
      ],
-     "hint": "Anna gives the plants TO her: dative feminine.",
-     "explanation": "Anna gibt der Nachbarin die Pflanzen: der.",
+     "hint": "Anna gives the key TO her: dative feminine.",
+     "explanation": "Anna gibt der Nachbarin den Schlüssel: der.",
      "grammar": true
     },
     {
@@ -10810,7 +10810,7 @@
       "to forget"
      ],
      "answer": 1,
-     "hint": "Think of meeting someone on the street.",
+     "hint": "It takes the dative, like helfen.",
      "explanation": "begegnen means to meet someone by chance.",
      "grammar": false
     },
@@ -10856,7 +10856,7 @@
       "a person who lives far away"
      ],
      "answer": 0,
-     "hint": "Think of a friend or teacher you can always ask.",
+     "hint": "Mira is one for Anna in the word list.",
      "explanation": "die Bezugsperson is a person you rely on.",
      "grammar": false
     }
@@ -10913,7 +10913,7 @@
      "examples": [
       {
        "de": "Ich verdanke Herrn Ali meine Stelle.",
-       "en": "I owe Herr Ali a lot."
+       "en": "I owe my job to Herr Ali."
       },
       {
        "de": "Leon verdankt seinem Chef die erste Stelle.",
@@ -11067,7 +11067,7 @@
     "examples": [
      "Meine Schwester ist die Person, der ich am meisten vertraue. Sie hört immer zu, und sie sagt mir die Wahrheit.",
      "Mira ist die Freundin, der ich Fragen stelle. Herr Ali ist der Chef, dem ich viel verdanke. Das sind die Menschen, denen ich danke.",
-     "Frau Weber ist die Nachbarin, der Anna ihre Pflanzen gibt. Sie ist auch die Lehrerin, der wir viel verdanken."
+     "Frau Weber ist die Nachbarin, der Anna ihren Schlüssel gibt. Sie ist auch die Lehrerin, der wir viel verdanken."
     ]
    },
    "retrieval": [
@@ -11414,7 +11414,7 @@
       }
      ],
      "deeper": {
-      "text": "In normal sentences German likes short forms: im Viertel, am Fluss, zum Bahnhof. In a relative clause the pronoun is a full word, so a short form is not possible: das Viertel, in dem ich wohne, never im ich wohne. Always write the long form, in dem, an dem, zu dem. Then you cannot go wrong.",
+      "text": "In normal sentences German likes short forms: im Viertel, am Fluss, zum Bahnhof. In a relative clause the pronoun is a full word, so a short form is not possible: das Viertel, in dem ich wohne, never das Viertel, im ich wohne. Always write the long form, in dem, an dem, zu dem. Then you cannot go wrong.",
       "example": {
        "de": "Das ist das Viertel, in dem ich wohne.",
        "en": "This is the neighbourhood I live in.",
@@ -11853,7 +11853,7 @@
        [
         "in, an, auf (wo?)",
         "in dem, in der, in denen",
-        "Das ist das Café, in dem Leon arbeitet."
+        "Das ist das Restaurant, in dem Leon samstags hilft."
        ]
       ]
      }
@@ -12113,8 +12113,8 @@
        ]
       },
       {
-       "de": "Das ist das Restaurant, wo Leon samstags kocht.",
-       "en": "This is the restaurant where Leon cooks on Saturdays.",
+       "de": "Das ist das Restaurant, wo Leon samstags hilft.",
+       "en": "This is the restaurant where Leon helps out on Saturdays.",
        "parts": [
         [
          "Das",
@@ -12145,7 +12145,7 @@
          "time"
         ],
         [
-         "kocht.",
+         "hilft.",
          "verbend"
         ]
        ]
@@ -12238,8 +12238,8 @@
         "das Viertel, wo ich aufgewachsen bin"
        ],
        [
-        "das Restaurant, in dem Leon kocht",
-        "das Restaurant, wo Leon kocht"
+        "das Restaurant, in dem Leon hilft",
+        "das Restaurant, wo Leon hilft"
        ],
        [
         "die Freundin, der ich vertraue",
@@ -12589,7 +12589,7 @@
      "options": [
       "Das ist die Stadt, wo ich wohne.",
       "Das ist die Freundin, wo ich vertraue.",
-      "Das ist das Café, wo Leon arbeitet."
+      "Das ist das Restaurant, wo Leon hilft."
      ],
      "answer": 1,
      "hint": "wo is only for places, never for people.",
@@ -12615,7 +12615,7 @@
       "a flat ad"
      ],
      "answer": 2,
-     "hint": "Think of what you read online when you look for a flat.",
+     "hint": "It is the first word in the vocabulary list.",
      "explanation": "die Wohnungsanzeige is a flat ad.",
      "grammar": false
     },
@@ -12651,7 +12651,7 @@
       "landlord"
      ],
      "answer": 0,
-     "hint": "Think of the bus or U-Bahn near a flat.",
+     "hint": "It is near the end of the vocabulary list.",
      "explanation": "die Anbindung is the transport connection.",
      "grammar": false
     }
@@ -13075,7 +13075,7 @@
        "why": "New today: the two pieces together, as a vision."
       }
      ],
-     "more": "Think of a vision as a postcard from the future. You are standing in the year 2046, and you write home about what you see: the city in which nobody drives, the people with whom you live, the work that you do. Every sentence on the postcard is a relative clause or a werden-sentence that you already know. The only new thing is the idea that you are the one who writes the postcard."
+     "more": "Think of a vision as a postcard from the future. You are standing twenty years in the future, and you write home about what you see: the city in which nobody drives, the people with whom you live, the work that you do. Every sentence on the postcard is a relative clause or a werden-sentence that you already know. The only new thing is the idea that you are the one who writes the postcard."
     },
     {
      "title": "Visions at the WG table",
@@ -13246,7 +13246,7 @@
       }
      ],
      "deeper": {
-      "text": "In 20 Jahren means 20 years from now: in plus the dative. 20 years ago is vor 20 Jahren. Both use the same noun in the dative plural, only the preposition changes. This is how you place a vision in time. You will often need both in one text: Vor 20 Jahren gab es noch keine Smartphones wie heute. In 20 Jahren ...",
+      "text": "In 20 Jahren means 20 years from now: in plus the dative. 20 years ago is vor 20 Jahren. Both use the same noun in the dative plural, only the preposition changes. This is how you place a vision in time. You will often need both in one text: Vor 20 Jahren gab es noch keine Smartphones wie heute. In 20 Jahren wird es vielleicht ganz andere Geräte geben.",
       "example": {
        "de": "Vor 20 Jahren gab es noch keine Smartphones wie heute.",
        "en": "20 years ago there were no smartphones like today.",
@@ -13885,7 +13885,7 @@
        ]
       }
      },
-     "more": "Say the sentences twice. First with an adjective alone: Die Welt ist gerecht. Then with a noun after it: eine gerechtere Welt. The first sentence is a statement, the second is a picture. In the picture, the adjective needs its ending, and the comparative takes one more -er in front of it. Wish lists are full of these: bessere, grünere, ruhigere, gerechtere. Make three of your own and check each ending against the article.",
+     "more": "Say the sentences twice. First with an adjective alone: Die Welt ist gerecht. Then with a noun after it: eine gerechtere Welt. The first sentence is a statement, the second is a picture. In the picture, the adjective needs an ending: gerecht plus -er for the comparative, plus -e after eine. Wish lists are full of these: bessere, grünere, ruhigere, gerechtere. Make three of your own and check each ending against the article.",
      "table": {
       "headers": [
        "Adjective",
@@ -14105,7 +14105,7 @@
        ]
       }
      },
-     "more": "Think of a vision text as a short film in three scenes. Scene one is the establishing shot: when and where are we? Scenes two, three and four are three close-ups: one at work, one at home, one with the people. The final shot is the hope, and the music swells. If you write one sentence for each scene, you already have six to eight sentences. Add one relative clause to every scene and the text feels like a story.",
+     "more": "Think of a vision text as a short film in three scenes. Scene one is the establishing shot: when and where are we? Scenes two, three and four are three close-ups: one at work, one at home, one with the people. The final shot is the hope, and the music swells. If you write one or two sentences for each scene, you already have five to eight sentences. Add one relative clause to every scene and the text feels like a story.",
      "steps": [
       "1  Opening: When and where? In 20 Jahren werde ich in … leben.",
       "2  Picture one, work: Ich arbeite in einer Firma, in der …",
@@ -14463,7 +14463,7 @@
       "worldwide"
      ],
      "answer": 0,
-     "hint": "Think of Gerechtigkeit, justice.",
+     "hint": "Anna wishes for a gerechtere Welt in this lesson.",
      "explanation": "gerecht means fair or just.",
      "grammar": false
     },
@@ -14486,7 +14486,7 @@
       "Alle haben genug Zeit."
      ],
      "answer": 1,
-     "hint": "Look for wäre and hätten.",
+     "hint": "A dream uses the Konjunktiv II.",
      "explanation": "Es wäre schön, wenn … hätten: Konjunktiv II for a dream.",
      "grammar": true
     },
@@ -14510,7 +14510,7 @@
      ],
      "answer": 2,
      "hint": "mit takes the dative; Menschen is plural.",
-     "explanation": "Mit den Menschen: relative denen.",
+     "explanation": "mit takes the dative, and Menschen is plural: mit denen.",
      "grammar": true
     },
     {
@@ -14532,7 +14532,7 @@
       "a weather forecast"
      ],
      "answer": 1,
-     "hint": "Dys- means bad: the dark twin of utopia.",
+     "hint": "The last card explains it with a book from 1516.",
      "explanation": "die Dystopie is an imagined future in which things go wrong.",
      "grammar": false
     },
@@ -15131,7 +15131,7 @@
     {
      "title": "Fünf Wege, Erwartungen auszudrücken",
      "lead": "You heard the openers in the scene. This card puts the five most useful ones side by side, so you can pick the right one for your own plans.",
-     "body": "Each pattern opens a clause. erwarten and rechnen mit are neutral, sich etwas erhoffen is positive, befürchten is negative, and gespannt sein asks an open question with ob. After all five the verb goes to the end; with Futur, werden comes last.",
+     "body": "Each pattern opens a clause. erwarten and rechnen mit are neutral, sich etwas erhoffen is positive, befürchten is negative, and gespannt sein asks an open question with ob. After dass and ob the verb goes to the end; with Futur, werden comes last.",
      "table": {
       "headers": [
        "Pattern",
@@ -15642,7 +15642,7 @@
     {
      "title": "Die Regel in drei Schritten",
      "lead": "You can hear the difference now. This card turns it into a quick spelling test you can run in your head whenever you write an s-sound.",
-     "body": "Three checks: 1. Is there a diphthong before the s-sound (ei, au, eu)? Then always ß: heißen, draußen, weiß. 2. Is the vowel long? ß. 3. Is it short? ss. In Switzerland there is no ß at all: Swiss German writes Strasse and gross, and that is correct there.",
+     "body": "Three checks: 1. Is there a diphthong before the s-sound (ei, au, eu)? Then always ß: heißen, draußen, weiß. 2. Is the vowel long? ß. 3. Is it short? ss. In Switzerland there is no ß at all: Swiss writing uses Strasse and gross, and that is correct there.",
      "steps": [
       "1 Diphthong (ei, au, eu) before the s-sound → ß: heißen, draußen",
       "2 Long vowel → ß: die Straße, der Gruß",
@@ -15866,8 +15866,8 @@
        ]
       },
       {
-       "de": "Gestern aß Anna zum letzten Mal bei Herrn Ali.",
-       "en": "Yesterday Anna ate at Herr Ali's for the last time.",
+       "de": "Gestern aß Anna wieder bei Herrn Ali.",
+       "en": "Yesterday Anna ate at Herr Ali's again.",
        "parts": [
         [
          "Gestern",
@@ -15882,16 +15882,8 @@
          "subject"
         ],
         [
-         "zum",
-         "preposition"
-        ],
-        [
-         "letzten",
-         "adjective"
-        ],
-        [
-         "Mal",
-         "noun"
+         "wieder",
+         "time"
         ],
         [
          "bei",
@@ -16137,7 +16129,7 @@
       "die Vorfreude"
      ],
      "answer": 2,
-     "hint": "It starts with vor-.",
+     "hint": "Think of the thermometer card: the warmest feeling at the top.",
      "explanation": "die Vorfreude: anticipation.",
      "grammar": false
     },
@@ -16436,9 +16428,9 @@
     "point": "No new grammar. The chunk es kaum erwarten können works with es + zu + infinitive or with a noun in place of es. Talking about a song uses handeln von + dative and a relative clause (die Zeile, in der …).",
     "oneLine": "Ich kann es kaum erwarten, dich zu sehen.",
     "mistake": {
-     "wrong": "Ich kann kaum erwarten, dich zu sehen.",
+     "wrong": "Ich kann es kaum erwarten, dich sehen.",
      "right": "Ich kann es kaum erwarten, dich zu sehen.",
-     "why": "The chunk needs es: it points forward to the zu-part. Without a noun, es must be there."
+     "why": "After the chunk comes zu plus infinitive: dich zu sehen. Without zu the infinitive stands alone and the sentence is wrong."
     },
     "tables": [
      "b1-futur",
@@ -16745,7 +16737,7 @@
     {
      "title": "Wörter für Lieder",
      "lead": "To talk about Anna's song you need a few words for the parts of a song. They work for every song you like, in any language.",
-     "body": "A song has Strophen (verses) and a Refrain (chorus) that comes back. Each Strophe has Zeilen (lines). Two lines often end with a Reim: Wien reimt sich auf hin, los auf groß. The Melodie is the tune, the Rhythmus is the beat. The words of a song are der Liedtext.",
+     "body": "A song has Strophen (verses) and a Refrain (chorus) that comes back. Each Strophe has Zeilen (lines). Two lines often end with a Reim: Tisch reimt sich auf frisch, los auf groß. The Melodie is the tune, the Rhythmus is the beat. The words of a song are der Liedtext.",
      "table": {
       "headers": [
        "Word",
@@ -16861,7 +16853,7 @@
       }
      ],
      "deeper": {
-      "text": "In songs German often drops the final -e of a verb: ich hab', ich geh', fahr' ich. Anna writes im März fahr' ich nach Wien. This is for the rhythm, and it is also normal in everyday speech. In formal writing, such as a letter to an office, you write the full form: ich habe, ich fahre.",
+      "text": "In songs German often drops the final -e of a verb: ich hab', ich geh', fahr' ich. A songwriter might write im März fahr' ich nach Wien. This is for the rhythm, and it is also normal in everyday speech. In formal writing, such as a letter to an office, you write the full form: ich habe, ich fahre.",
       "example": {
        "de": "Im März fahr' ich nach Wien.",
        "en": "In March I'm going to Wien.",
@@ -17020,7 +17012,7 @@
       }
      ],
      "deeper": {
-      "text": "kaum means hardly, almost not: Ich habe kaum geschlafen. So the chunk literally says I can almost not wait, and that is why it means positive impatience. Do not replace kaum with nicht: Ich kann es nicht erwarten is not the normal phrase. The fixed chunk is always with kaum.",
+      "text": "kaum means hardly, almost not: Ich habe kaum geschlafen. So the chunk literally says I can almost not wait, and that is why it means positive impatience. The fixed chunk uses kaum: Ich kann es kaum erwarten. With nicht it sounds like a translation from English.",
       "example": {
        "de": "Ich habe heute kaum geschlafen.",
        "en": "I hardly slept today.",
@@ -17187,7 +17179,7 @@
       }
      ],
      "deeper": {
-      "text": "handeln von means to be about. Without von, handeln means to act or to trade: Wir müssen jetzt handeln (we must act now). On a market you can also handeln about the price. So von changes the meaning completely. For books, films and songs you always say: Es handelt von …",
+      "text": "handeln von means to be about. Without von, handeln means to act or to trade: Wir müssen jetzt handeln (we must act now). On a market handeln can also mean to haggle over the price. So von changes the meaning completely. For books, films and songs you always say: Es handelt von …",
       "example": {
        "de": "Der Film handelt von einer Familie in Wien.",
        "en": "The film is about a family in Wien.",
@@ -17231,8 +17223,8 @@
     },
     {
      "title": "Deutsch lernen mit Musik",
-     "lead": "Songs are not only for parties. This card shows a simple five-step method to learn German with any song, like the Easy German video of this lesson.",
-     "body": "Songs repeat chunks, so you hear them many times without getting bored. The rhythm helps your pronunciation, and the melody helps your memory. Follow five steps with one song per week. The video of this lesson shows the same idea with real songs.",
+     "lead": "Songs are not only for parties. This card shows a simple five-step method to learn German with any song.",
+     "body": "Songs repeat chunks, so you hear them many times without getting bored. The rhythm helps your pronunciation, and the melody helps your memory. Follow five steps with one song per week.",
      "steps": [
       "1 Listen to the song two or three times.",
       "2 Read the Liedtext and look up a few words.",
@@ -17462,7 +17454,7 @@
       }
      ],
      "deeper": {
-      "text": "summen means to hum, singing with your mouth closed. It is a good first step if you are shy: summ the melody first, then add the words of the refrain. Many Germans summen when they do not know the text, so nobody will think it is strange at a party.",
+      "text": "summen means to hum, singing with your mouth closed. It is a good first step if you are shy: hum the melody first, then add the words of the refrain. Many Germans summen when they do not know the text, so nobody will think it is strange at a party.",
       "example": {
        "de": "Wenn ich den Text nicht kenne, summe ich.",
        "en": "When I don't know the lyrics, I hum.",
@@ -17701,7 +17693,7 @@
       "ein Ohrwurm"
      ],
      "answer": 2,
-     "hint": "Ohr + Wurm.",
+     "hint": "A funny compound word with an animal in it.",
      "explanation": "ein Ohrwurm.",
      "grammar": false
     },
@@ -17714,7 +17706,7 @@
       "den Liedtext lesen"
      ],
      "answer": 1,
-     "hint": "After listening and reading the text.",
+     "hint": "Look at the numbered steps on the card.",
      "explanation": "Step 3: mitsingen, sing along.",
      "grammar": false
     }
@@ -18108,7 +18100,7 @@
      "lead": "First the facts. This card shows the way from a measurement to the forecast on your phone, step by step, with the places in Germany where it happens.",
      "body": "Weather satellites, weather stations and weather balloons measure the air every day. Computer models use these data and calculate the weather of the next days. Europe's weather satellites are run by EUMETSAT in Darmstadt. Germany's weather service is the Deutscher Wetterdienst (DWD) in Offenbach am Main.",
      "steps": [
-      "1 Satellites like Meteosat stay about 36.000 Kilometer above the Earth and observe the clouds.",
+      "1 Satellites like Meteosat stay about 36,000 kilometres above the Earth and observe the clouds.",
       "2 Weather stations and balloons measure temperature, wind and rain.",
       "3 Computer models calculate the weather from all these data.",
       "4 Meteorologists check the result and write the forecast.",
@@ -18231,7 +18223,7 @@
       }
      ],
      "deeper": {
-      "text": "der Satellit is an n-noun: den Satelliten, dem Satelliten, des Satelliten. The same is true for der Planet: Wir leben auf dem Planeten Erde. Many science words that end in -it or -et belong to this group, so when you meet a new one, try the -en ending first.",
+      "text": "der Satellit is an n-noun: den Satelliten, dem Satelliten, des Satelliten. The same is true for der Planet: Wir leben auf dem Planeten Erde. Some science words that end in -it or -et belong to this group, such as der Komet, but check each new word.",
       "example": {
        "de": "Wir leben auf dem Planeten Erde.",
        "en": "We live on the planet Earth.",
@@ -18610,7 +18602,7 @@
     {
      "title": "Rückblick: die Zukunft auf Deutsch",
      "lead": "Now the chapter review starts. In lessons 1 and 2 you learned several ways to talk about the future. Here they are side by side, one example each.",
-     "body": "Futur I for promises and predictions. Present + time word for fixed plans. wird wohl + infinitive for a guess about now. vorhaben or sich vornehmen + zu for intentions. In a dass-clause werden goes last. All four forms are correct; the context chooses.",
+     "body": "Futur I for promises and predictions. Present + time word for fixed plans. wird wohl + infinitive for a guess about now. vorhaben or sich vornehmen + zu for intentions. In a dass-clause werden goes last. All these forms are correct; the context chooses.",
      "table": {
       "headers": [
        "Form",
@@ -18974,7 +18966,7 @@
     {
      "title": "Blick nach vorn",
      "lead": "The end of the chapter and of the WG year. Each person in the WG says one sentence about the future, with Futur and a relative clause.",
-     "body": "Read the four sentences. Each one combines what you learned in this chapter: Futur I, a relative clause and often an n-noun. Then write your own sentence in the same way: Ich werde …, in dem / in der …",
+     "body": "Read the four sentences. Each one combines what you learned in this chapter: Futur I and a relative clause, often with a preposition. Then write your own sentence in the same way: Ich werde …, in dem / in der …",
      "steps": [
       "Anna: Ich werde in einer Stadt leben, in der ich niemanden kenne.",
       "Ben: Ich werde Anna jeden Monat besuchen, mit dem Zug, der um sieben fährt.",
@@ -19239,7 +19231,7 @@
       "in Darmstadt"
      ],
      "answer": 0,
-     "hint": "It is a city near Frankfurt, on the river Main.",
+     "hint": "Darmstadt is the home of EUMETSAT, the European satellite agency.",
      "explanation": "Der DWD sitzt in Offenbach am Main.",
      "grammar": false
     },
@@ -19356,13 +19348,13 @@
      "type": "choice",
      "prompt": "About how high above the Earth is Meteosat?",
      "options": [
-      "about 360 Kilometer",
-      "about 36.000 Kilometer",
-      "about 3.600 Kilometer"
+      "about 360 kilometres",
+      "about 36,000 kilometres",
+      "about 3,600 kilometres"
      ],
      "answer": 1,
      "hint": "Look at the fact card.",
-     "explanation": "About 36.000 Kilometer.",
+     "explanation": "About 36,000 kilometres.",
      "grammar": false
     },
     {
@@ -19374,7 +19366,7 @@
       "about one month"
      ],
      "answer": 0,
-     "hint": "After about 7 days it is much less certain.",
+     "hint": "Look at step 5 on the fact card.",
      "explanation": "about 3 days.",
      "grammar": false
     },
@@ -19387,7 +19379,7 @@
       "die Messung"
      ],
      "answer": 2,
-     "hint": "Lesson 10: short vowel → ss.",
+     "hint": "Lesson 10: say the word and listen to the vowel.",
      "explanation": "die Messung: short e, ss.",
      "grammar": false
     }
@@ -19882,7 +19874,7 @@
        "Tuesday"
       ],
       "answer": 0,
-      "hint": "Leon's third line.",
+      "hint": "Leon's second line.",
       "explanation": "Er ist jeden Donnerstag am Abend.",
       "grammar": false
      },
@@ -19895,7 +19887,7 @@
        "a bachelor's degree"
       ],
       "answer": 1,
-      "hint": "Leon's third line, last sentence.",
+      "hint": "Leon's second line, last sentence.",
       "explanation": "Er möchte ein eigenes Restaurant haben.",
       "grammar": false
      },
@@ -19921,7 +19913,7 @@
        "to work on Thursdays"
       ],
       "answer": 1,
-      "hint": "Leon's fourth line.",
+      "hint": "Leon's third line.",
       "explanation": "Ich werde weiter kommen, das verspreche ich.",
       "grammar": true
      },
@@ -20029,7 +20021,7 @@
      },
      {
       "type": "choice",
-      "prompt": "Leon ist spät. Er ___ wohl noch arbeiten.",
+      "prompt": "Leon kommt spät. Er ___ wohl noch arbeiten.",
       "options": [
        "wirst",
        "wird",
@@ -20158,7 +20150,7 @@
    "speaking": {
     "prompts": [
      "Make a promise to a friend who will leave soon. Use Ich werde … and one dass-clause with werden at the end.",
-     "Your friend is late. Guess two reasons with wird wohl, then say that he will come.",
+     "Your friend is late. Guess two reasons with wird wohl, then say that they will come.",
      "A friend starts a new job. Give two pieces of advice and one warning."
     ],
     "examples": [
@@ -20205,7 +20197,7 @@
     "questions": [
      {
       "type": "choice",
-      "prompt": "When did the intern's first day end in the diary?",
+      "prompt": "When did the intern write the diary entry?",
       "options": [
        "at 9 o'clock",
        "at 7 in the evening",
@@ -20418,7 +20410,7 @@
        "He is not sure."
       ],
       "answer": 0,
-      "hint": "Seinen Namen kenne ich nicht.",
+      "hint": "Herr Ali's third answer.",
       "explanation": "Herr Ali kennt den Namen nicht.",
       "grammar": false
      },
@@ -20444,7 +20436,7 @@
        "The customer will come again."
       ],
       "answer": 2,
-      "hint": "Leon's third line.",
+      "hint": "Leon's fourth line.",
       "explanation": "Er wird bestimmt auch nächste Woche wieder kommen.",
       "grammar": true
      },
@@ -20470,7 +20462,7 @@
        "work at Datenhafen"
       ],
       "answer": 0,
-      "hint": "Leon's fourth line.",
+      "hint": "Leon's fifth line.",
       "explanation": "Am Samstag hilft Leon in der Küche und wird den Resteteller kochen.",
       "grammar": true
      },
@@ -20483,7 +20475,7 @@
        "He is angry."
       ],
       "answer": 1,
-      "hint": "Look for nervös.",
+      "hint": "Leon's last line.",
       "explanation": "Ich werde bestimmt nervös sein.",
       "grammar": false
      }
@@ -20635,7 +20627,7 @@
    },
    "speaking": {
     "prompts": [
-     "Introduce a new colleague. Show him the office and say what you explain to him. Use dem Praktikanten and den Chef or den Kollegen.",
+     "Introduce a new colleague. Show them the office and say what you explain to them. Use dem Praktikanten and den Chef or den Kollegen.",
      "Summarise the 2050 article in four sentences. Use Im Artikel geht es um …, Laut Experten … and Überrascht hat mich, dass …",
      "Say one forecast that you believe and one that you do not believe. Use dass-clauses with werden."
     ],
@@ -20653,7 +20645,7 @@
    "day": 3,
    "reading": {
     "title": "Meine Welt in 20 Jahren",
-    "text": "Meine Welt in 20 Jahren\n\nFür unseren WG-Blog hat jeder von uns aufgeschrieben, wie er sich die Zukunft vorstellt. Wir sind sehr verschieden, und deshalb sind unsere Visionen auch sehr verschieden. Hier sind drei davon.\n\nMira: „In 20 Jahren werde ich wohl in Berlin leben und als Entwicklerin arbeiten. Ich stelle mir eine Welt vor, in der Technik allen Menschen hilft und in der niemand allein bleibt. Die Firma, bei der ich dann arbeite, baut Programme, die älteren Menschen im Alltag helfen. Ich hoffe, dass die Menschen, mit denen ich arbeite, auch meine Freunde sein werden. Meine Familie in Wien besuche ich oft. Natürlich mache ich mir auch Sorgen. Ich habe Angst, dass viele Menschen nur noch auf den Bildschirm schauen werden. Aber ich glaube, dass wir das ändern können.“\n\nLeon: „Mein Traum ist ein kleines Restaurant, in dem alle Gäste an einem langen Tisch sitzen. Herr Ali ist der Chef, dem ich sehr viel verdanke. Er hat mir gezeigt, wie man gut kocht. Ich hoffe, dass ich in 20 Jahren selbst jungen Leuten das Kochen zeigen werde. Ich werde Gerichte kochen, für die niemand etwas wegwerfen muss. Das Gemüse, das andere nicht mehr wollen, kommt bei mir auf den Teller. Es wäre schön, wenn viele Restaurants das auch machen würden.“\n\nAnna: „In 20 Jahren werde ich ein Atelier haben, in dem ich male und Kurse gebe. Ich stelle mir ein Grätzl vor, in dem Maler, Kinder und alte Menschen zusammen wohnen. Das Viertel, in dem ich dann lebe, ist ruhig und hat viele Cafés. Frau Weber, der ich meine Pflanzen anvertraut habe, besucht mich im Sommer. Wir sitzen im Garten, und ich zeige ihr meine Bilder. Das ist die Welt, von der ich träume.“\n\nUnd Sie? Wie sieht Ihre Welt in 20 Jahren aus? Schreiben Sie uns eine Mail, und erzählen Sie von Ihrer Vision.",
+    "text": "Meine Welt in 20 Jahren\n\nFür unseren WG-Blog hat jeder von uns aufgeschrieben, wie er sich die Zukunft vorstellt. Wir sind sehr verschieden, und deshalb sind unsere Visionen auch sehr verschieden. Hier sind drei davon.\n\nMira: „In 20 Jahren werde ich wohl in Berlin leben und als Entwicklerin arbeiten. Ich stelle mir eine Welt vor, in der Technik allen Menschen hilft und in der niemand allein bleibt. Die Firma, bei der ich dann arbeite, baut Programme, die älteren Menschen im Alltag helfen. Ich hoffe, dass die Menschen, mit denen ich arbeite, auch meine Freunde sein werden. Meine Familie in Wien besuche ich oft. Natürlich mache ich mir auch Sorgen. Ich habe Angst, dass viele Menschen nur noch auf den Bildschirm schauen werden. Aber ich glaube, dass wir das ändern können.“\n\nLeon: „Mein Traum ist ein kleines Restaurant, in dem alle Gäste an einem langen Tisch sitzen. Herr Ali ist der Chef, dem ich sehr viel verdanke. Er hat mir gezeigt, wie man gut kocht. Ich hoffe, dass ich in 20 Jahren selbst jungen Leuten das Kochen zeigen werde. Ich werde Gerichte kochen, für die niemand etwas wegwerfen muss. Das Gemüse, das andere nicht mehr wollen, kommt bei mir auf den Teller. Es wäre schön, wenn viele Restaurants das auch machen würden.“\n\nAnna: „In 20 Jahren werde ich ein Atelier haben, in dem ich male und Kurse gebe. Ich stelle mir ein Grätzl vor, in dem Maler, Kinder und alte Menschen zusammen wohnen. Das Viertel, in dem ich dann lebe, ist ruhig und hat viele Cafés. Frau Weber, der ich meinen Schlüssel anvertraut habe, besucht mich im Sommer. Wir sitzen im Garten, und ich zeige ihr meine Bilder. Das ist die Welt, von der ich träume.“\n\nUnd Sie? Wie sieht Ihre Welt in 20 Jahren aus? Schreiben Sie uns eine Mail, und erzählen Sie von Ihrer Vision.",
     "glossary": [
      {
       "de": "der Blog",
@@ -20799,12 +20791,12 @@
       ],
       "answer": 2,
       "hint": "Look for besucht.",
-      "explanation": "Frau Weber, der ich meine Pflanzen anvertraut habe, besucht mich im Sommer.",
+      "explanation": "Frau Weber, der ich meinen Schlüssel anvertraut habe, besucht mich im Sommer.",
       "grammar": true
      },
      {
       "type": "choice",
-      "prompt": "Why is it in dem in: ein Restaurant, in dem alle Gäste sitzen?",
+      "prompt": "Why is it „in dem“ in: ein Restaurant, in dem alle Gäste sitzen?",
       "options": [
        "Restaurant is neuter, and in with wo? takes the dative",
        "Restaurant is plural",
@@ -20871,14 +20863,14 @@
      },
      {
       "type": "choice",
-      "prompt": "What does Anna ask first?",
+      "prompt": "What does Anna ask the landlady first?",
       "options": [
        "whether the flat is still free",
        "how much the rent is",
        "how many rooms there are"
       ],
       "answer": 0,
-      "hint": "Anna's second line to the landlady.",
+      "hint": "Anna's first line to the landlady.",
       "explanation": "Ist sie noch frei?",
       "grammar": false
      },
@@ -21228,9 +21220,9 @@
       "type": "choice",
       "prompt": "How high is Meteosat above the Earth?",
       "options": [
-       "about 3.600 Kilometer",
-       "about 36.000 Kilometer",
-       "about 360 Kilometer"
+       "about 3,600 kilometres",
+       "about 36,000 kilometres",
+       "about 360 kilometres"
       ],
       "answer": 1,
       "hint": "Second paragraph.",
@@ -21431,7 +21423,7 @@
       ],
       "answer": 2,
       "hint": "Mira: Aber ich habe …",
-      "explanation": "No, she has not decided yet.",
+      "explanation": "Ich habe noch nicht entschieden.",
       "grammar": false
      },
      {
@@ -21508,7 +21500,7 @@
        "ss"
       ],
       "answer": 0,
-      "hint": "Long a.",
+      "hint": "Say it: is the a long or short?",
       "explanation": "die Straße.",
       "grammar": false
      },
@@ -21598,7 +21590,7 @@
     "free": {
      "prompt": "Write a farewell card (80 to 130 words) to a friend who moves abroad. Say what you expect for them, make a promise, and say what you can hardly wait for. Use Futur twice, one dass-clause with werden at the end, and es kaum erwarten können.",
      "minWords": 80,
-     "model": "Liebe Anna,\n\nbald fährst du nach Wien, und ich werde dich sehr vermissen. Ich erwarte, dass du in Wien viele neue Freunde finden wirst. Bestimmt werden deine Malkurse ein großer Erfolg. Ich bin gespannt, ob du mir viele Fotos schicken wirst. Ich verspreche dir, dass ich dich im Sommer besuchen werde. Dann zeigst du mir die Stadt, in der du wohnst, und das Atelier, in dem du malst. Ich kann es kaum erwarten, mit dir durch die Straßen von Wien zu laufen und einen Kaffee im Café zu trinken. Ruf mich an, wenn du Heimweh hast. Du bist nicht allein, auch wenn wir weit weg sind.\n\nViele liebe Grüße\nMira",
+     "model": "Liebe Anna,\n\nbald fährst du nach Wien, und ich werde dich sehr vermissen. Ich erwarte, dass du in Wien viele neue Freunde finden wirst. Bestimmt werden deine Malkurse ein großer Erfolg sein. Ich bin gespannt, ob du mir viele Fotos schicken wirst. Ich verspreche dir, dass ich dich im Sommer besuchen werde. Dann zeigst du mir die Stadt, in der du wohnst, und das Atelier, in dem du malst. Ich kann es kaum erwarten, mit dir durch die Straßen von Wien zu laufen und einen Kaffee im Café zu trinken. Ruf mich an, wenn du Heimweh hast. Du bist nicht allein, auch wenn wir weit weg sind.\n\nViele liebe Grüße\nMira",
      "checks": [
       {
        "label": "uses Futur twice (werde, wirst, wird, werden, werdet)",
