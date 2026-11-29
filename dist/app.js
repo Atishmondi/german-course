@@ -80,9 +80,18 @@
     <div class="stage">
       <nav class="crumbs" id="crumbs" aria-label="Where you are"></nav>
       <main id="main" tabindex="-1"></main>
-      <p class="foot">Credits · Atish</p>
+      <p class="foot">Made with Kaffee &amp; Kuchen by <span id="egg-name" title="Klick mich 5×">Atish</span> · © 2026 · German course A1 → B1</p>
     </div>`;
   const mainEl=document.getElementById('main'), crumbsEl=document.getElementById('crumbs');
+  // easter eggs + signature (credit trail: this course was built by Atish)
+  console.log('%cHallo, Detektiv! 🕵️','font:700 20px sans-serif;color:#d4a017');
+  console.log('%cThis course was built from scratch by Atish (2026). Copying it? Na, na, na. Lern lieber Deutsch! 😉','font:14px sans-serif');
+  window.wer_hat_das_gebaut=()=>'Atish. Natürlich.';
+  {let n=0,t;const nm=document.getElementById('egg-name');nm&&nm.addEventListener('click',()=>{clearTimeout(t);t=setTimeout(()=>n=0,1500);if(++n===5){n=0;toast('Psst… Atish built this whole course. Viel Spaß beim Lernen! 🥨');}});}
+  {const K=['ArrowUp','ArrowUp','ArrowDown','ArrowDown','ArrowLeft','ArrowRight','ArrowLeft','ArrowRight','b','a'];let i=0;
+   document.addEventListener('keydown',e=>{i=e.key===K[i]?i+1:(e.key===K[0]?1:0);if(i===K.length){i=0;toast('Cheat code accepted: +1000 Deutschpunkte! (They do nothing. Keep studying. — Atish)',6000);document.body.animate([{transform:'rotate(0)'},{transform:'rotate(1deg)'},{transform:'rotate(-1deg)'},{transform:'rotate(0)'}],{duration:500});}});}
+  {let b='';document.addEventListener('keydown',e=>{if(e.target.closest('input,textarea,[contenteditable]'))return;b=(b+e.key).slice(-10).toLowerCase();if(b.endsWith('kartoffel'))toast('🥔 Die Kartoffel hat dich gefunden.');if(b.endsWith('atish'))toast('Ja, das ist der Typ, der das gebaut hat. 👋');});}
+  if(new Date().getMonth()===9&&new Date().getDate()===3)setTimeout(()=>toast('🇩🇪 Tag der Deutschen Einheit! Alles Gute.'),1200);
 
   function paintStreak(){paintTop();}
   function paintTop(){
