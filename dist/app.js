@@ -70,28 +70,29 @@
     words:'<rect x="3" y="6" width="14" height="14" rx="2"/><path d="M7 3h12a2 2 0 0 1 2 2v12"/>',
     progress:'<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>',
     settings:'<circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/>',
-    back:'<path d="M15 18l-6-6 6-6"/>'
+    back:'<path d="M15 18l-6-6 6-6"/>',
+    sound:'<path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11"/>'
   };
   const icon=k=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${I[k]}</svg>`;
   const NAV=[['home','Home'],['chapters','Chapters'],['grammar','Grammar'],['words','Words'],['progress','Progress'],['settings','Settings']];
 
-  appEl.innerHTML=`<aside class="side" aria-label="Sidebar">
-      <a class="brand" href="#/home"><span class="brand-mark" aria-hidden="true">DE</span><span>German<small>one step at a time</small></span></a>
-      <nav class="side-nav" aria-label="Main">${NAV.map(([k,l])=>`<a href="#/${k}" data-nav="${k}">${icon(k)}<span>${l}</span></a>`).join('')}</nav>
-      <div class="side-now" id="sidenow"></div>
-      <p class="side-foot">Credits · Atish</p>
-    </aside>
+  appEl.innerHTML=`<nav class="dock" aria-label="Main">${NAV.map(([k,l])=>`<a href="#/${k}" data-nav="${k}">${icon(k)}<span>${l}</span></a>`).join('')}</nav>
     <div class="stage">
       <nav class="crumbs" id="crumbs" aria-label="Where you are"></nav>
       <main id="main" tabindex="-1"></main>
+      <p class="foot">Credits · Atish</p>
     </div>`;
   const mainEl=document.getElementById('main'), crumbsEl=document.getElementById('crumbs');
 
   function paintStreak(){paintTop();}
   function paintTop(){
     const d=dayAt(state.position.day)||days()[days().length-1];
-    document.getElementById('sidenow').innerHTML=(d?`<span class="badge">${esc(levelTitle(d.level))}</span><span>${esc(d.kind==='learn'?chName(d.level,d.chapter):dayLabel(d))}</span>`:'');
+    const sn=document.getElementById('sidenow');if(sn)sn.innerHTML=(d?`<span class="badge">${esc(levelTitle(d.level))}</span><span>${esc(d.kind==='learn'?chName(d.level,d.chapter):dayLabel(d))}</span>`:'');
   }
+  const phaseByHour=()=>{const h=new Date().getHours();return h>=5&&h<7?'dawn':h>=7&&h<10?'lake':h>=10&&h<14?'day':h>=14&&h<17?'plain':h>=17&&h<19?'alpen':h>=19&&h<21?'dusk':'night';};
+  const FONTS=[["cormorant", "Cormorant Garamond"], ["playfair", "Playfair Display"], ["jersey15", "Jersey 15"], ["dotgothic16", "DotGothic16"], ["handjet", "Handjet"]];
+  function applyFont(){document.documentElement.dataset.font=state.settings.font||'cormorant';}
+  function applyPhase(){const p=state.settings.phase;document.documentElement.dataset.phase=p&&p!=='auto'?p:phaseByHour();}
   function applyReduced(){document.documentElement.classList.toggle('reduced',!!state.settings.reduced);}
 
   // ---------- Shared bits ----------
@@ -230,29 +231,91 @@
       if(!d)return days().length?endOfCourse(v):notice(v,'✍️','Course content is being written','Please check back soon.');
       const lvDays=days().filter(x=>x.level===d.level), lvDone=lvDays.filter(x=>dayDoneAt(x.n)).length;
       const parts=PL.dayParts(plan,state,n), pdone=parts.filter(p=>p.done).length, s=nextStep(d);
-      let chMeter='';
-      if(d.kind==='learn'){const ids=chapterDays(d.level,d.chapter).flatMap(x=>x.lessonIds);
-        chMeter=meter(chName(d.level,d.chapter),ids.filter(id=>state.lessons[id]&&state.lessons[id].completedAt).length,ids.length,'lessons');}
       const where=d.kind==='learn'?`${chName(d.level,d.chapter)} · ${dayLabel(d)}`:dayLabel(d);
       let sec=0;try{const k=new Date();sec=(JSON.parse(localStorage.getItem('german-study-time'))||{})[`${k.getFullYear()}-${String(k.getMonth()+1).padStart(2,'0')}-${String(k.getDate()).padStart(2,'0')}`]||0;}catch{}
-      const m=Math.floor(sec/60), C=2*Math.PI*26, f=Math.min(1,m/120);
-      const ring=`<svg class="h-ring" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="26"/><circle class="on" cx="32" cy="32" r="26" stroke-dasharray="${C}" stroke-dashoffset="${C*(1-f)}"/></svg>`;
-      const stat=(a,b,l)=>`<li><b>${a}</b><span>of ${b} ${l}</span></li>`;
-      let chStat='';
-      if(d.kind==='learn'){const ids=chapterDays(d.level,d.chapter).flatMap(x=>x.lessonIds);chStat=stat(ids.filter(id=>state.lessons[id]&&state.lessons[id].completedAt).length,ids.length,`lessons in Ch ${d.chapter}`);}
-      v.innerHTML=`<section class="h-next">
-          <p class="h-eyebrow"><span class="badge">${esc(levelTitle(d.level))}</span>${esc(where)}${s&&s.pos?` · ${esc(s.pos)}`:''}</p>
-          <h1 class="h-title">${s?esc(s.title||s.label):'Coming soon'}</h1>
-          ${s?`${s.why?`<p class="h-why">${esc(s.why)}</p>`:''}
-            ${s.finish?`<button class="btn primary h-go" type="button" data-finish="${s.finish}">${esc(s.label)} →</button>`:`<a class="btn primary h-go" href="${s.href}">${esc(s.verb||'Go')} →</a>`}`
-            :`<p class="h-why">The lessons for this day are still being written. Your progress is safe.</p><a class="btn" href="#/chapters/${d.level}">Open Chapters →</a>`}
+      const m=Math.floor(sec/60), hr=new Date().getHours();
+      const hello=hr>=5&&hr<11?'Guten Morgen':hr>=11&&hr<18?'Guten Tag':hr>=18&&hr<23?'Guten Abend':'Gute Nacht';
+      const helloEn={'Guten Morgen':'good morning','Guten Tag':'good day','Guten Abend':'good evening','Gute Nacht':'good night'}[hello];
+      // 24 blocks of 5 minutes = the 2-hour day
+      const blocks=Array.from({length:24},(_,i)=>`<i class="${(i+1)*5<=m?'on':''}"></i>`).join('');
+      let chLine='';
+      if(d.kind==='learn'){const ids=chapterDays(d.level,d.chapter).flatMap(x=>x.lessonIds);chLine=` · ${ids.filter(id=>state.lessons[id]&&state.lessons[id].completedAt).length} of ${ids.length} lessons in Ch ${d.chapter}`;}
+      // Word of the day: only words from finished lessons, same word all day
+      const known=[];for(const l of DATA.lessons||[])if(state.lessons[l.id]&&state.lessons[l.id].completedAt)(l.vocabulary||[]).forEach(w=>known.push(w));
+      const today=new Date(),seed=today.getFullYear()*400+today.getMonth()*32+today.getDate(),w=known.length?known[(seed*7919)%known.length]:null;
+      const wDe=w?(w.article?w.article+' ':'')+w.de:'';
+      const word=w?`<p class="hw-de" lang="de">${esc(wDe)}</p><p class="hw-en">${esc(w.en)}${w.plural?` · <span lang="de">${esc(w.plural)}</span>`:''}</p>
+          <button class="hw-say" type="button" data-say="${esc(wDe)}">${icon('sound')}<span>Hear it</span></button>`
+        :`<p class="hw-en">Your first word shows up here once you finish a lesson.</p>`;
+      // This week's six days
+      const wk=days().filter(x=>x.level===d.level&&x.week===d.week);
+      const week=wk.map(x=>{const st=dayDoneAt(x.n)?'done':x.n===n?'now':'later';const lab=x.kind==='learn'?`Day ${x.dayInWeek}`:dayLabel(x);
+        return `<li class="${st}"><span class="hk-sq" aria-hidden="true"></span><b>${esc(lab)}</b><small>${st==='done'?'Done':st==='now'?'Today':'Ahead'}</small></li>`;}).join('');
+      // The whole path: one column per week, one square per day, flags on checkpoint days
+      const LV=LEVELS?LEVELS.levels:[];
+      const path=LV.map(lv=>{const ds=days().filter(x=>x.level===lv.id),wks=[...new Set(ds.map(x=>x.week))];
+        return `<div class="hp-lv${lv.id===d.level?' cur':''}" style="--w:${wks.length}"><p class="hp-name">${esc(levelTitle(lv.id))}<span>${ds.filter(x=>dayDoneAt(x.n)).length}/${ds.length}</span></p><div class="hp-weeks">${wks.map(k=>{const col=ds.filter(x=>x.week===k);
+          return `<div class="hp-wk${col.some(x=>x.checkpointOf&&x.checkpointOf.length)?' flag':''}">${col.map(x=>{const st=dayDoneAt(x.n)?'done':x.n===n?'now':isLocked(x.n)||x.available===false?'lock':'open';
+            const t=`${levelTitle(lv.id)} · Week ${k} · ${dayLabel(x)}`;return st==='lock'?`<span class="hp-d ${st}" title="${esc(t)}"></span>`:`<a class="hp-d ${st}" href="#/day/${x.n}" title="${esc(t)}" aria-label="${esc(t)}"></a>`;}).join('')}</div>`;}).join('')}</div></div>`;}).join('');
+      const PH=document.documentElement.dataset.phase||'night';
+      v.innerHTML=`<section class="hh eh" aria-label="Today's lesson">
+          <div class="eh-stage" aria-hidden="true">
+            <img class="eh-bg" src="img/e-${PH}.jpg" alt="" decoding="async">
+            <img class="eh-ghost" src="img/e-${PH}.jpg" alt="" decoding="async">
+            <div class="eh-mist"></div>
+            <p class="eh-word">${hello}</p>
+            <div class="eh-subject" style="-webkit-mask-image:url(img/e-${PH}-m.png?v=2);mask-image:url(img/e-${PH}-m.png?v=2)"><img src="img/e-${PH}.jpg" alt="" decoding="async"></div>
+          </div>
+          <div class="hh-top"><span class="hh-brand">German</span><span class="hh-clock"><span>Berlin</span> <b id="hclock"></b></span></div>
+          <div class="eh-copy">
+            <p class="eh-hello" lang="de"><span class="sr-only">${hello}, </span><i>${helloEn}</i></p>
+            <p class="hh-where"><span class="badge">${esc(levelTitle(d.level))}</span>${esc(where)}${s&&s.pos?` · ${esc(s.pos)}`:''}</p>
+            <h1 class="hh-title">${s?esc(s.title||s.label):'Coming soon'}</h1>
+            ${s?`${s.why?`<p class="hh-why">${esc(s.why)}</p>`:''}
+              ${s.finish?`<button class="eh-go" type="button" data-finish="${s.finish}"><span>${esc(s.label)}</span><i aria-hidden="true">→</i></button>`:`<a class="eh-go" href="${s.href}"><span>${esc(s.verb||'Go')}</span><i aria-hidden="true">→</i></a>`}`
+              :`<p class="hh-why">The lessons for this day are still being written. Your progress is safe.</p><a class="eh-go ghost" href="#/chapters/${d.level}"><span>Open Chapters</span><i aria-hidden="true">→</i></a>`}
+          </div>
         </section>
-        <section class="h-glance" aria-label="Today at a glance">
-          <div class="h-time">${ring}<p><b>${m} min</b><span>of 120 today${m>=120?' ✓':''}</span></p></div>
-          <ul class="h-stats">${stat(pdone,parts.length,'parts today')}${chStat}${stat(lvDone,lvDays.length,`days in ${esc(levelTitle(d.level))}`)}</ul>
-        </section>
-        ${d.available===false?'':`<section class="h-plan"><h2>Today</h2>${partList(d)}</section>`}`;
+        <div class="hb bento">
+          ${d.available===false?'':`<section class="tile t-today" data-reveal aria-labelledby="ht-h">
+            <div class="ht-head"><h2 id="ht-h">Today</h2><p class="ht-min">${pdone} of ${parts.length} parts done${chLine}</p></div>
+            ${partList(d)}
+          </section>
+          <section class="tile t-time" data-reveal aria-labelledby="htm-h">
+            <h2 id="htm-h">Study time</h2>
+            <p class="t-big"><b>${m}</b><span>/ 120 min</span></p>
+            <div class="ht-blocks" role="progressbar" aria-label="Study time today" aria-valuemin="0" aria-valuemax="120" aria-valuenow="${Math.min(m,120)}">${blocks}</div>
+            ${m>=120?'<p class="ht-sub">Goal reached</p>':''}
+          </section>`}
+          <section class="tile t-word hw" data-reveal aria-labelledby="hw-h"><h2 id="hw-h">Word of the day</h2>${word}</section>
+          <section class="tile t-week hk" data-reveal aria-labelledby="hk-h"><h2 id="hk-h">This week</h2><ol class="hk-days">${week}</ol></section>
+          <section class="tile t-path hp" data-reveal aria-labelledby="hp-h">
+            <div class="ht-head"><h2 id="hp-h">Your path</h2><p class="ht-min">${lvDone} of ${lvDays.length} days in ${esc(levelTitle(d.level))}</p></div>
+            <div class="hp-map">${path}</div>
+            <p class="hp-key"><span><i class="hp-d done"></i>Done</span><span><i class="hp-d now"></i>Today</span><span><i class="hp-d open"></i>Open</span><span><i class="hp-flag"></i>Checkpoint week</span></p>
+          </section>
+        </div>`;
       bindDayActions(v);
+      v.querySelector('[data-say]')?.addEventListener('click',e=>speak(e.currentTarget.dataset.say));
+      const reduce=!!state.settings.reduced||matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if(!reduce){ // photo drifts gently against the pointer: smooth, eased, paused off-screen
+        const st=v.querySelector('.eh-stage'),word=v.querySelector('.eh-word');let mx=0,my=0,x=0,y=0,raf=0;
+        const tick=()=>{x+=(mx-x)*.04;y+=(my-y)*.04;const sy=scrollY;
+          st.style.setProperty('--px',`${x.toFixed(2)}px`);st.style.setProperty('--py',`${(y+sy*.12).toFixed(2)}px`);
+          word.style.transform=`translate3d(${(x*-.5).toFixed(2)}px,${(y*-.35+sy*.12).toFixed(2)}px,0)`;
+          raf=Math.abs(mx-x)+Math.abs(my-y)>.05?requestAnimationFrame(tick):0;};
+        const kick=()=>{if(!raf)raf=requestAnimationFrame(tick);};
+        const mv=e=>{mx=(e.clientX/innerWidth-.5)*-46;my=(e.clientY/innerHeight-.5)*-28;kick();};
+        addEventListener('pointermove',mv,{passive:true});addEventListener('scroll',kick,{passive:true});
+        homeStops.push(()=>{removeEventListener('pointermove',mv);removeEventListener('scroll',kick);cancelAnimationFrame(raf);});
+      }
+      const clock=()=>{const el=document.getElementById('hclock');if(!el)return false;el.textContent=new Date().toLocaleTimeString('de-DE',{timeZone:'Europe/Berlin',hour:'2-digit',minute:'2-digit'});return true;};
+      clock();const ci=setInterval(()=>{if(!clock())clearInterval(ci);},10000);homeStops.push(()=>clearInterval(ci));
+      if(!reduce){
+        const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{threshold:.15});
+        v.querySelectorAll('[data-reveal]').forEach(el=>{if(el.getBoundingClientRect().top<innerHeight)return;el.classList.add('pre');io.observe(el);});homeStops.push(()=>io.disconnect());
+        const fb=setTimeout(()=>v.querySelectorAll('[data-reveal].pre').forEach(el=>el.classList.add('in')),2500);homeStops.push(()=>clearTimeout(fb));
+      }
     },
     day(v,arg){if(!needPlan(v))return;renderDay(v,parseInt(arg,10)||0);},
 
@@ -462,6 +525,10 @@
       const seg=(k,l,vals,fmt)=>`<div class="set"><span class="lbl" id="l-${k}">${l}</span><div class="seg" role="group" aria-labelledby="l-${k}">${vals.map(x=>`<button type="button" data-seg="${k}" data-v="${x}" aria-pressed="${s[k]===x}">${fmt(x)}</button>`).join('')}</div></div>`;
       const canAsk='Notification' in window&&Notification.permission==='default';
       v.innerHTML=`<h1>Settings</h1>
+        <section class="section"><h2>Look</h2><p class="muted">The photo and colours follow the time of day, or pick one to keep.</p>
+          <div class="looks" role="group" aria-label="Look">${[['auto','Auto','Follows your clock'],['dawn','Dawn','Lone pine'],['day','Day','Above the clouds'],['dusk','Dusk','Ember peak'],['night','Night','Star trails'],['lake','Lake','Forest lake'],['plain','Plain','Golden plain'],['alpen','Alpen','Alpenglow']].map(([k,l,sub])=>`<button type="button" class="look" data-phase-pick="${k}" aria-pressed="${(s.phase||'auto')===k}"><span class="look-img${k==='auto'?' auto':''}" ${k==='auto'?'':`style="background-image:url(img/e-${k}.jpg)"`}>${k==='auto'?['dawn','lake','day','plain','alpen','dusk','night'].map(p=>`<i style="background-image:url(img/e-${p}.jpg)"></i>`).join(''):''}</span><b>${l}</b><small>${sub}</small></button>`).join('')}</div></section>
+        <section class="section"><h2>Heading font</h2><p class="muted">The font for titles, step buttons and the dock.</p>
+          <div class="fonts" role="group" aria-label="Heading font">${FONTS.map(([k,n])=>`<button type="button" class="fontpick" data-font-pick="${k}" aria-pressed="${(s.font||'cormorant')===k}"><span style="font-family:'${n}'">Gute Nacht</span><small>${n}</small></button>`).join('')}</div></section>
         <section class="section"><h2>Motivation</h2>
           ${sw('reminders','Gentle reminders','A short encouraging note while you study')}
           ${seg('interval','Reminder every',[3,5,10],x=>x+' min')}
@@ -470,7 +537,6 @@
           ${sw('sound','Sound','A tiny chime with celebrations')}
           ${sw('reduced','Reduce motion','No confetti or moving effects')}</section>
         <section class="section"><h2>Checking</h2>
-          ${(()=>{const TH={"gold": ["Black and gold", "#000000", "#14213d", "#fca311", "#e5e5e5"], "fiery": ["Fiery ocean", "#780000", "#c1121f", "#fdf0d5", "#003049", "#669bbc"], "deepsea": ["Deep sea", "#00171f", "#003459", "#007ea7", "#00a8e8", "#ffffff"], "classic": ["Black and amber", "#000000", "#16161a", "#f2b866", "#eef1f6"], "lapis": ["Lapis and plum", "#0e1222", "#242b46", "#c3a0e0", "#ece6dc"]};return `<div class="set-block"><p class="set-h">Theme</p><div class="theme-picks" role="group" aria-label="Theme">${Object.entries(TH).map(([k,[n,...c]])=>`<button type="button" class="theme-pick" data-theme-pick="${k}" aria-pressed="${(s.theme||'gold')===k}"><span class="sw">${c.map(x=>`<i style="background:${x}"></i>`).join('')}</span>${n}</button>`).join('')}</div></div>`;})()}
           ${sw('openAll','Open every day','For checking new chapters. Your progress stays as it is.')}</section>
         <section class="section"><h2>Listening</h2>
           ${seg('speed','Speech speed',[0.7,0.85,1],x=>x===1?'1×':x+'×')}
@@ -491,7 +557,8 @@
       });
       v.addEventListener('click',e=>{
         const b=e.target.closest('button');if(!b)return;
-        if(b.dataset.themePick){s.theme=b.dataset.themePick;save();document.documentElement.dataset.theme=s.theme;v.querySelectorAll('[data-theme-pick]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));return;}
+        if(b.dataset.fontPick){s.font=b.dataset.fontPick;save();applyFont();v.querySelectorAll('[data-font-pick]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));return;}
+        if(b.dataset.phasePick){s.phase=b.dataset.phasePick;save();applyPhase();v.querySelectorAll('[data-phase-pick]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));return;}
         if(b.dataset.seg){s[b.dataset.seg]=Number(b.dataset.v);save();
           v.querySelectorAll(`[data-seg="${b.dataset.seg}"]`).forEach(x=>x.setAttribute('aria-pressed',String(x===b)));}
         else if('test' in b.dataset)speak('Hallo! Ich heiße Mira. Ich lerne Deutsch.');
@@ -595,15 +662,18 @@
   }
 
   // ---------- Router ----------
+  const homeStops=[];
   function go(hash){if(location.hash===hash)route();else location.hash=hash;}
   function route(){
     if(MOT)MOT.stop();
+    while(homeStops.length)homeStops.pop()();
     if(window.speechSynthesis)speechSynthesis.cancel();
     let [name,...rest]=(location.hash.replace(/^#\/?/,'')||'home').split('/');
     if(name==='today')name='home';if(name==='plan')name='chapters';   // old links keep working
     const arg=decodeURIComponent(rest.join('/'));
     const isPlayer=['lesson','skills','recall','review','mock','checkpoint'].includes(name);
     document.body.classList.toggle('playing',isPlayer);
+    document.body.classList.toggle('at-home',name==='home');
     const navKey=isPlayer||name==='day'?'chapters':name;
     document.querySelectorAll('[data-nav]').forEach(a=>a.dataset.nav===navKey?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
     const v=document.createElement('div');mainEl.replaceChildren(v); // fresh node: players bind delegated events to it
@@ -617,7 +687,7 @@
     window.scrollTo(0,0);mainEl.focus({preventScroll:true});
   }
 
-  applyReduced();
+  applyReduced();applyPhase();applyFont();
   window.addEventListener('hashchange',route);
   route();
   window.GERMAN_APP={getState,save,go,route,toast,speak};
