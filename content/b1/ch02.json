@@ -906,9 +906,9 @@
       "Mira: Wo ist dein Fahrrad?",
       "Leon: Im Laden um die Ecke. Ich lasse die Bremsen reparieren.",
       "Mira: Und den Platten?",
-      "Leon: Den auch. Ich habe kein Werkzeug. Das kostet 45 Euro.",
-      "Mira: Und wann ist es fertig?",
-      "Leon: Morgen. Das ist ja praktisch, oder? – Mira: Ja, das ist ja wirklich praktisch!"
+      "Leon: Den auch. Ich habe kein Werkzeug. Das kostet 45 Euro, und morgen ist alles fertig.",
+      "Mira: Schon morgen? Das ist ja praktisch!",
+      "Leon: Ja, und ich muss nichts selbst machen."
      ]
     }
    ],
@@ -987,7 +987,7 @@
      ],
      "answer": 0,
      "hint": "With lassen + infinitive Anna is the boss.",
-     "explanation": "Anna organises it, a service frames the pictures.",
+     "explanation": "Someone in a shop frames the pictures; she only organises it.",
      "grammar": true
     },
     {
@@ -1764,7 +1764,7 @@
       }
      ],
      "deeper": {
-      "text": "Sometimes only the context decides. Ich lasse das Kind malen can mean I let the child paint (it wants to), or with a little help, I have the child paint (I tell it to). In real life the situation makes it clear. A good tip: if the thing after lassen cannot act, like a bike or a picture, it is always have done.",
+      "text": "Sometimes only the context decides. Ich lasse das Kind malen usually means I let the child paint (it wants to), but it can also mean I have the child paint (I tell it to). In real life the situation makes it clear. A good tip: if the thing after lassen cannot act, like a bike or a picture, it is always have done.",
       "example": {
        "de": "Ich lasse die Kinder im Garten spielen.",
        "en": "I let the children play in the garden.",
@@ -2222,7 +2222,7 @@
        ]
       }
      },
-     "more": "Build it like a train in five cars. Car 1: the conjunction (weil). Car 2: the subject (Herr Ali). Car 3: the middle (ihn). Car 4: the infinitive (kochen). Car 5, always last: lassen (lässt). The main sentence before the comma stays normal. A typical mistake is to keep lässt in position 2 after weil, as in weil Herr Ali lässt ihn kochen. That is how people talk in some regions, but in writing and in the exam, lassen must close the clause.",
+     "more": "Build it like a train in five cars. Car 1: the conjunction (weil). Car 2: the subject (Herr Ali). Car 3: the middle (ihn). Car 4: the infinitive (kochen). Car 5, always last: lassen (lässt). The main sentence before the comma stays normal. A typical mistake is to keep lässt in position 2 after weil, as in weil Herr Ali lässt ihn kochen. You often hear that in casual speech, but in writing and in the exam, lassen must close the clause.",
      "steps": [
       "1 conjunction: weil",
       "2 subject: Herr Ali",
@@ -2572,14 +2572,14 @@
     },
     {
      "type": "choice",
-     "prompt": "Herr Ali ___ Leon, die Suppe zu kochen.",
+     "prompt": "Leon darf heute die Suppe kochen. Herr Ali ___ Leon, die Suppe zu kochen.",
      "options": [
       "erlaubt",
       "verbietet",
       "übernimmt"
      ],
      "answer": 0,
-     "hint": "Leon may cook the soup.",
+     "hint": "Is it a yes or a no for Leon?",
      "explanation": "erlauben = to allow: Herr Ali erlaubt Leon, die Suppe zu kochen.",
      "grammar": false
     },
@@ -2843,13 +2843,13 @@
     },
     {
      "type": "type",
-     "prompt": "Leon hilft gern in der Küche, ___ er Koch werden möchte. (because)",
+     "prompt": "Leon hilft gern in der Küche, ___ er gern kocht. (because)",
      "answers": [
       "weil",
       "da"
      ],
      "hint": "A conjunction with the verb at the end.",
-     "explanation": "Leon hilft gern in der Küche, weil er Koch werden möchte.",
+     "explanation": "Leon hilft gern in der Küche, weil er gern kocht.",
      "grammar": true
     },
     {
@@ -3224,7 +3224,7 @@
       }
      ],
      "deeper": {
-      "text": "Der Kiez is a typical Berlin word for one's own small neighbourhood, with its bakery, little shops and familiar faces. In Hamburg or Munich people say das Viertel instead. Berliners are proud of their Kiez, so the word is warm and personal. Small shop owners are called Händler, and many of them live in the same Kiez as their customers.",
+      "text": "Der Kiez is a typical Berlin word for one's own small neighbourhood, with its bakery, little shops and familiar faces. In most other cities people say das Viertel instead (in Hamburg, der Kiez usually means St. Pauli). Berliners are proud of their Kiez, so the word is warm and personal. Small shop owners are called Händler, and many of them live in the same Kiez as their customers.",
       "example": {
        "de": "In meinem Kiez kenne ich alle Händler.",
        "en": "In my neighbourhood I know all the shopkeepers.",
@@ -3629,8 +3629,8 @@
        ]
       },
       {
-       "de": "Da Ben keine Zeit hat, lässt er das Paket in den Laden liefern.",
-       "en": "Since Ben has no time, he has the parcel delivered to the shop.",
+       "de": "Da Ben keine Zeit hat, lässt er das Paket liefern.",
+       "en": "Since Ben has no time, he has the parcel delivered.",
        "parts": [
         [
          "Da",
@@ -3659,10 +3659,6 @@
         [
          "das Paket",
          "object"
-        ],
-        [
-         "in den Laden",
-         "place"
         ],
         [
          "liefern.",
@@ -3694,7 +3690,7 @@
          "other"
         ],
         [
-         "Weil",
+         "– Weil",
          "conjunction"
         ],
         [
@@ -4167,7 +4163,7 @@
      "en": "delivery time",
      "examples": [
       {
-       "de": "Die Lieferzeit ist drei Tage.",
+       "de": "Die Lieferzeit beträgt drei Tage.",
        "en": "The delivery time is three days."
       },
       {
@@ -4604,7 +4600,7 @@
       }
      ],
      "deeper": {
-      "text": "Saugroboter is a compound noun: saugen (to vacuum, literally to suck) plus Roboter. In a German compound the LAST word decides the gender, so der Roboter gives der Saugroboter. The plural does not change at the end: ein Saugroboter, zwei Saugroboter. Many words in this story work like that: die Lade + die Station gives die Ladestation, where Robbi charges.",
+      "text": "Saugroboter is a compound noun: saugen (to vacuum, literally to suck) plus Roboter. In a German compound the LAST word decides the gender, so der Roboter gives der Saugroboter. The plural does not change at the end: ein Saugroboter, zwei Saugroboter. Many words in this story work like that: laden (to charge) + die Station gives die Ladestation, where Robbi charges.",
       "example": {
        "de": "Robbi fährt zurück zur Ladestation.",
        "en": "Robbi drives back to the charging station.",
@@ -5721,8 +5717,8 @@
        "en": "The device is faulty. Therefore I am sending it back."
       },
       {
-       "de": "Ich habe keine Rechnung. Daher kann ich nicht umtauschen.",
-       "en": "I don't have a bill. Therefore I can't exchange it."
+       "de": "Ich habe keine Rechnung. Daher kann ich es nicht umtauschen.",
+       "en": "I don't have a receipt. Therefore I can't exchange it."
       }
      ]
     },
@@ -5794,7 +5790,7 @@
        "en": "Robbi has a two-year guarantee."
       },
       {
-       "de": "Die Reparatur ist in der Garantie.",
+       "de": "Die Reparatur ist durch die Garantie gedeckt.",
        "en": "The repair is covered by the guarantee."
       }
      ],
@@ -6131,7 +6127,7 @@
      "examples": [
       {
        "de": "Robbi ist laut, sodass niemand schlafen kann.",
-       "en": "Robbi is loud, so that nobody can sleep.",
+       "en": "Robbi is loud, so nobody can sleep.",
        "parts": [
         [
          "Robbi",
@@ -6934,11 +6930,7 @@
          "verb"
         ],
         [
-         "kaputt",
-         "adjective"
-        ],
-        [
-         "gegangen,",
+         "kaputtgegangen,",
          "verb2"
         ],
         [
@@ -7718,7 +7710,7 @@
       "sodass",
       "so dass"
      ],
-     "hint": "It's so + dass in one word.",
+     "hint": "The one-word coupling from today, written together.",
      "explanation": "sodass",
      "grammar": true
     },
@@ -8037,11 +8029,7 @@
          "time"
         ],
         [
-         "kaputt",
-         "adjective"
-        ],
-        [
-         "gegangen.",
+         "kaputtgegangen.",
          "verb2"
         ]
        ]
@@ -8308,7 +8296,7 @@
       "Mitarbeiterin: TechnoMax Kundenservice, guten Tag. Was kann ich für Sie tun?",
       "Ben: Guten Tag, ich möchte mich beschweren, weil der Saugroboter nicht richtig funktioniert.",
       "Mitarbeiterin: Das tut mir leid. Haben Sie die Bestellnummer?",
-      "Ben: Ja, 48213. Robbi ist so laut, dass niemand schlafen kann, und der Akku ist nach zehn Minuten leer.",
+      "Ben: Ja, 48213. Das Gerät ist so laut, dass niemand schlafen kann, und der Akku ist nach zehn Minuten leer.",
       "Mitarbeiterin: Das Gerät hat zwei Jahre Garantie. Deshalb müssen Sie es zurückschicken.",
       "Ben: Und was passiert dann?",
       "Mitarbeiterin: Wir sehen uns das Gerät an. Dann lassen wir es reparieren, oder Sie bekommen ein neues.",
@@ -8456,7 +8444,7 @@
      "steps": [
       "Betreff: Reklamation, Bestellnummer 48213",
       "Sehr geehrte Damen und Herren,",
-      "am 3. November habe ich bei Ihnen den Saugroboter „Robbi“ bestellt. Leider ist das Gerät defekt: Es ist sehr laut und stößt ständig gegen die Wände. Der Akku ist so schwach, dass Robbi nach zehn Minuten stoppt.",
+      "am 3. November habe ich bei Ihnen einen Saugroboter bestellt. Leider ist das Gerät defekt: Es ist sehr laut und stößt ständig gegen die Wände. Der Akku ist so schwach, dass das Gerät nach zehn Minuten stoppt.",
       "Das Gerät hat zwei Jahre Garantie. Daher bitte ich Sie, das Gerät zu reparieren oder umzutauschen. Ich bitte um eine Antwort bis zum 20. November.",
       "Mit freundlichen Grüßen",
       "Ben"
@@ -8709,7 +8697,7 @@
       }
      ],
      "deeper": {
-      "text": "The Umtausch (exchange) has a Frist. Many shops write in their rules that you can send a product back within 14 days without a reason. That is a deadline: after it, you need a real problem, like a defect. So when a shop writes Die Frist ist abgelaufen, it means: the deadline is over. Always check the date on your Kassenbon or order e-mail.",
+      "text": "The Umtausch (exchange) has a Frist. For online orders the law gives you 14 days to send a product back without a reason (das Widerrufsrecht). Many shops in town offer a similar Umtausch, but only as a favour. After the Frist, you need a real problem, like a defect. So when a shop writes Die Frist ist abgelaufen, it means: the deadline is over. Always check the date on your Kassenbon or order e-mail.",
       "example": {
        "de": "Die Frist für den Umtausch beträgt zwei Wochen.",
        "en": "The deadline for an exchange is two weeks.",
@@ -9117,7 +9105,7 @@
      "en": "deadline",
      "examples": [
       {
-       "de": "Die Frist ist zwei Wochen.",
+       "de": "Die Frist beträgt zwei Wochen.",
        "en": "The deadline is two weeks."
       },
       {
@@ -9179,8 +9167,8 @@
        "en": "Do you still have the receipt?"
       },
       {
-       "de": "Der Kassenbon liegt im Paket.",
-       "en": "The receipt is in the parcel."
+       "de": "Der Kassenbon liegt in meiner Tasche.",
+       "en": "The receipt is in my bag."
       }
      ],
      "forms": "die Kassenbons"
@@ -9191,7 +9179,7 @@
      "examples": [
       {
        "de": "Das Kaufdatum steht auf der Rechnung.",
-       "en": "The date of purchase is on the bill."
+       "en": "The date of purchase is on the invoice."
       },
       {
        "de": "Wie ist das Kaufdatum?",
@@ -9533,11 +9521,11 @@
      },
      "examples": [
       {
-       "de": "Die Akkulaufzeit des Akkus ist kurz.",
-       "en": "The battery life of the battery is short.",
+       "de": "Der Preis des Akkus ist hoch.",
+       "en": "The price of the battery is high.",
        "parts": [
         [
-         "Die Akkulaufzeit",
+         "Der Preis",
          "subject"
         ],
         [
@@ -9549,7 +9537,7 @@
          "verb"
         ],
         [
-         "kurz.",
+         "hoch.",
          "adjective"
         ]
        ]
@@ -10229,7 +10217,7 @@
      "type": "choice",
      "prompt": "Which ending fits? der Termin → des ___",
      "options": [
-      "Termines",
+      "Termine",
       "Termin",
       "Termins"
      ],
@@ -10261,7 +10249,7 @@
      ],
      "answer": 0,
      "hint": "Kabel, Hülle, Ladekabel: all of this together.",
-     "explanation": "das Zubehör = accessories (no plural).",
+     "explanation": "das Zubehör = accessories (usually no plural).",
      "grammar": false
     },
     {
@@ -10480,7 +10468,7 @@
      "Say one sentence twice: first spoken with von, then written with the genitive."
     ],
     "examples": [
-     "Der Bildschirm des Laptops ist groß. Die Kamera ist neu. Aber die Akkulaufzeit des Akkus ist leider kurz.",
+     "Der Bildschirm des Laptops ist groß. Die Kamera ist neu. Aber die Akkulaufzeit des Laptops ist leider kurz.",
      "Das ist Bens Lampe. Und das ist der Rucksack der Lehrerin, sie hat ihn hier vergessen.",
      "Der Preis vom Handy ist hoch. In einer E-Mail schreibe ich: Der Preis des Handys ist hoch."
     ]
@@ -10521,7 +10509,7 @@
     },
     {
      "type": "type",
-     "prompt": "What do you write in a complaint e-mail to give your order? (noun with article)",
+     "prompt": "What do you write in a complaint e-mail to identify your order? (noun with article)",
      "hint": "The shop needs it to find your order.",
      "explanation": "die Bestellnummer",
      "grammar": false,
@@ -10732,7 +10720,7 @@
         ],
         [
          "gefunden.",
-         "verbend"
+         "verb2"
         ]
        ]
       }
@@ -11261,7 +11249,7 @@
         ],
         [
          "gedauert.",
-         "verbend"
+         "verb2"
         ]
        ]
       }
@@ -11833,7 +11821,7 @@
     "examples": [
      "Das Auto meines Bruders ist alt. Die Wohnung meiner Eltern ist groß. Und der Hund unserer Nachbarin bellt jeden Morgen.",
      "Entschuldigung, wessen Handy ist das? – Ist das nicht das Handy Ihrer Freundin? – Nein, ihre Hülle ist rot. Vielleicht ist es das Handy des Kellners.",
-     "Ich habe das Fahrrad von meiner Schwester. In der E-Mail schreibe ich: Ich habe das Fahrrad meiner Schwester ausgeliehen."
+     "Ich habe mir das Fahrrad von meiner Schwester ausgeliehen. In der E-Mail schreibe ich: Ich habe mir das Fahrrad meiner Schwester ausgeliehen."
     ]
    },
    "retrieval": [
@@ -12581,7 +12569,7 @@
         ],
         [
          "nähen?",
-         "verbend"
+         "verb2"
         ]
        ]
       }
@@ -12620,7 +12608,7 @@
     {
      "title": "In the Repair-Café: Robbi gets help",
      "lead": "Now you see the Repair-Café in action. Ben finally brings Robbi, his robot vacuum. Frau Weber welcomes him, and Leon, who helps there, opens the casing.",
-     "body": "Frau Weber: Willkommen! Was haben Sie mitgebracht?\nBen: Das ist Robbi, mein Saugroboter. Er fährt nicht mehr.\nLeon: Ich öffne das Gehäuse.\nFrau Weber: Leon hilft hier ehrenamtlich.\nLeon: Hier ist das Problem: Das Kabel des Akkus war locker.\nBen: Kannst du das reparieren?\nLeon: Klar, das reparieren wir gleich.\nFrau Weber: Das kostet nichts. Eine Spende ist willkommen.",
+     "body": "Frau Weber: Hallo Ben! Was hast du mitgebracht?\nBen: Das ist Robbi, mein Saugroboter. Er fährt nicht mehr.\nLeon: Ich öffne das Gehäuse.\nFrau Weber: Leon hilft hier ehrenamtlich.\nLeon: Hier ist das Problem: Das Kabel des Akkus war locker.\nBen: Kannst du das reparieren?\nLeon: Klar, das reparieren wir gleich.\nFrau Weber: Das kostet nichts. Eine Spende ist willkommen.",
      "steps": [
       "1 Ben bringt Robbi ins Repair-Café.",
       "2 Leon öffnet das Gehäuse.",
@@ -13165,7 +13153,7 @@
    "retrieval": [
     {
      "type": "type",
-     "prompt": "Das ist das Fahrrad ___ Schwester.",
+     "prompt": "Das ist das Fahrrad ___ Schwester. (my)",
      "hint": "die Schwester is feminine.",
      "explanation": "das Fahrrad meiner Schwester",
      "grammar": true,
@@ -13185,9 +13173,9 @@
     },
     {
      "type": "type",
-     "prompt": "Ben hat keine Zeit, ___ lässt er Robbi im Repair-Café reparieren.",
+     "prompt": "Ben kann Robbi nicht selbst reparieren, ___ bringt er ihn ins Repair-Café.",
      "hint": "A result word in position 1, then the verb.",
-     "explanation": "Ben hat keine Zeit, darum lässt er Robbi reparieren.",
+     "explanation": "Ben kann Robbi nicht selbst reparieren, darum bringt er ihn ins Repair-Café.",
      "grammar": true,
      "answers": [
       "deshalb",
@@ -13252,9 +13240,9 @@
     {
      "intro": true,
      "title": "Before we start: from 'weil es regnet' to 'wegen des Regens'",
-     "body": "It is Saturday, it is raining, and the new Repair-Café in the Gemeindehaus is half empty. Why? You can already say it with a whole clause: weil es regnet. Today you learn the short way that German uses in news, notices and quick answers: one little word, wegen, plus a noun in the genitive.",
+     "body": "It is Saturday, it is raining, and the Repair-Café in the Gemeindehaus is half empty. Why? You can already say it with a whole clause: weil es regnet. Today you learn the short way that German uses in news, notices and quick answers: one little word, wegen, plus a noun in the genitive.",
      "steps": [
-      "You already know: weil and da with the verb at the end (B1 chapter 1) and the genitive des/der from Miras Handy and der Name des Cafés.",
+      "You already know: weil and da with the verb at the end (B1 chapter 1) and the genitive des/der from der Akku des Handys and das Handy meines Bruders.",
       "New today: wegen + genitive gives the reason as a noun: wegen des Regens, wegen der Kosten.",
       "By the end you can: turn a weil-clause into a wegen-phrase and explain why the Repair-Café is so quiet."
      ],
@@ -13264,7 +13252,15 @@
        "en": "Only a few people are coming because it is raining.",
        "parts": [
         [
-         "Es kommen nur wenige Leute,",
+         "Es",
+         "other"
+        ],
+        [
+         "kommen",
+         "verb"
+        ],
+        [
+         "nur wenige Leute,",
          "subject"
         ],
         [
@@ -13311,7 +13307,7 @@
     {
      "title": "wegen + genitive: the reason as a noun",
      "body": "wegen means 'because of'. It takes the genitive. Masculine and neuter: des, and the noun gets -s or -es (des Regens, des Wetters, des Preises). Feminine and plural: der, no ending (der Hitze, der Kosten). With ein: eines Fehlers, einer Baustelle.",
-     "lead": "You know the genitive from Miras Handy. This card puts it to work: after the little word wegen, the reason noun always stands in the genitive.",
+     "lead": "You know the genitive from der Akku des Handys. This card puts it to work: after the little word wegen, the reason noun always stands in the genitive.",
      "examples": [
       {
        "de": "Wegen des Regens bleiben wir drinnen.",
@@ -14153,11 +14149,11 @@
       "Frau Weber: Wegen des Wetters, glaube ich. Und wegen des Streiks.",
       "Mira: Ach ja, die Busse fahren nicht.",
       "Frau Weber: Genau. Wegen der Kälte bleiben viele Leute lieber zu Hause.",
-      "Mira: Dann haben wir mehr Zeit für Robbi!",
+      "Mira: Dann haben wir mehr Zeit für jedes Gerät!",
       "Frau Weber: Ha, genau! Komm, wir fangen an."
      ],
      "deeper": {
-      "text": "A short wegen-answer is perfect in speech, but in writing it counts as an incomplete sentence. In an email write the whole thing: Es sind nur wenige Leute gekommen, wegen des Wetters. Also notice the little word glaube ich at the end: it softens the answer and shows you are guessing. Germans add it all the time to sound less sure and more polite.",
+      "text": "A short wegen-answer is perfect in speech, but in writing it counts as an incomplete sentence. In an email write the whole sentence: Wegen des Wetters sind nur wenige Leute gekommen. Also notice the little word glaube ich at the end: it softens the answer and shows you are guessing. Germans add it all the time to sound less sure and more polite.",
       "example": {
        "de": "Wegen des Wetters sind nur wenige Leute gekommen.",
        "en": "Because of the weather only a few people came.",
@@ -14467,7 +14463,7 @@
      "en": "strike",
      "examples": [
       {
-       "de": "Heute ist ein Streik bei der Bahn.",
+       "de": "Heute gibt es einen Streik bei der Bahn.",
        "en": "There is a rail strike today."
       },
       {
@@ -14537,7 +14533,7 @@
      "en": "weather forecast",
      "examples": [
       {
-       "de": "Die Wettervorhersage sagt Regen.",
+       "de": "Die Wettervorhersage meldet Regen.",
        "en": "The forecast says rain."
       },
       {
@@ -14721,8 +14717,12 @@
        "en": "It's raining. We're going anyway.",
        "parts": [
         [
-         "Es regnet.",
+         "Es",
          "subject"
+        ],
+        [
+         "regnet.",
+         "verb"
         ],
         [
          "Trotzdem",
@@ -16300,7 +16300,7 @@
      ],
      "steps": [
       "Ben: Ehrlich gesagt kaufe ich lieber neu. Eine Reparatur dauert lange, und oft gibt es keine Ersatzteile. Deshalb kaufe ich meistens ein neues Gerät.",
-      "Frau Weber: Ich repariere fast alles, wegen der Umwelt. Neue Geräte brauchen viele Rohstoffe. Trotz des Aufwands lohnt sich das.",
+      "Frau Weber: Wegen der Umwelt repariere ich fast alles. Neue Geräte brauchen viele Rohstoffe. Trotz des Aufwands lohnt sich das.",
       "Mira: Das hängt vom Preis ab. Wenn die Reparatur billig ist, repariere ich. Wenn sie teuer ist, kaufe ich neu."
      ],
      "deeper": {
@@ -16604,7 +16604,7 @@
     },
     {
      "title": "The sound [ts]: z, tz, ts, ds, tion",
-     "body": "Five spellings, one sound: [ts], like the end of English 'cats'. z: Zeit, zu. tz: jetzt, trotz. ts: nichts, rechts. ds: abends. -tion: Information, Funktion. So trotz and trotzdem both start and end with a sharp ts-sound.",
+     "body": "Five spellings, one sound: [ts], like the end of English 'cats'. z: Zeit, zu. tz: jetzt, trotz. ts: nichts, rechts. ds: abends. -tion: Information, Funktion. So trotz ends with a sharp ts-sound, and trotzdem has it in the middle.",
      "lead": "You can write a comment now. To say it aloud, this card trains the sound that hides in trotz, jetzt and nichts: the sharp [ts].",
      "examples": [
       {
@@ -16839,7 +16839,7 @@
     {
      "title": "Frau Weber's model comment",
      "body": "Read Frau Weber's comment in the forum. Find the four steps: opinion, reason with example, counter-reason, conclusion. Which connectors does she use for each step?",
-     "lead": "You have the four steps and the sounds. Now see a full comment in about ninety words, written by Frau Weber for the Kiez forum.",
+     "lead": "You have the four steps and the sounds. Now see a full comment in about seventy words, written by Frau Weber for the Kiez forum.",
      "examples": [
       {
        "de": "Ich finde, dass man mehr reparieren sollte.",
@@ -16956,7 +16956,7 @@
        ]
       }
      },
-     "more": "Imagine you are the teacher, holding a red and a green pen. Read Frau Weber's comment once for the content. Then underline each step in a different colour: opinion, reason, counter-reason, conclusion. Circle every connector: dass, wegen, zum Beispiel, obwohl, trotzdem, alles in allem. You will see that almost every sentence has one. That is not an accident; it is what makes the comment easy to read. Your own comment on the skill day can follow exactly this plan."
+     "more": "Imagine you are the teacher, holding a red and a green pen. Read Frau Weber's comment once for the content. Then underline each step in a different colour: opinion, reason, counter-reason, conclusion. Circle every connector: dass, wegen, zum Beispiel, trotz, weil, alles in allem. You will see that almost every sentence has one. That is not an accident; it is what makes the comment easy to read. Your own comment on the skill day can follow exactly this plan."
     }
    ],
    "media": {
@@ -17332,7 +17332,7 @@
      "en": "consumer (male)",
      "examples": [
       {
-       "de": "Der Verbraucher will billige Preise.",
+       "de": "Der Verbraucher will niedrige Preise.",
        "en": "The consumer wants low prices."
       },
       {
@@ -17391,7 +17391,7 @@
      "Say the tongue twister three times, then three du-forms with [tst]."
     ],
     "examples": [
-     "Ich finde, dass man mehr reparieren sollte. Wegen der Umwelt ist das wichtig, zum Beispiel habe ich meinen Toaster reparieren lassen. Das stimmt, manchmal ist es teuer. Alles in allem repariere ich lieber.",
+     "Ich finde, dass man mehr reparieren sollte. Wegen der Umwelt ist das wichtig. Zum Beispiel habe ich meinen Toaster reparieren lassen. Das stimmt, manchmal ist es teuer. Alles in allem repariere ich lieber.",
      "Dafür spricht, dass ein neues Handy schnell ist und eine Garantie hat. Dagegen spricht, dass es viel Geld kostet und viele Rohstoffe braucht.",
      "Jetzt putzt du zuletzt und lässt nichts liegen. Du sitzt, du nutzt, du ersetzt."
     ]
@@ -17410,7 +17410,7 @@
     {
      "type": "type",
      "prompt": "Review: Say it in German with trotz: Despite the cold Leon jogs.",
-     "hint": "Noun after the gap word: preposition + genitive.",
+     "hint": "trotz + the genitive of die Kälte.",
      "explanation": "Trotz der Kälte joggt Leon.",
      "grammar": true,
      "answers": [
@@ -17660,7 +17660,7 @@
       }
      ],
      "deeper": {
-      "text": "Careful with die Anzeige: it has two meanings. In an ad context it is an advertisement, but eine Anzeige bei der Polizei is a report to the police, as in the travel chapter. The context always tells you which one. Also: Germans say der Flyer and der Slogan, English loan words, but they write the plural the German way: die Flyer without -s, die Slogans with -s.",
+      "text": "Careful with die Anzeige: it has two meanings. In an ad context it is an advertisement, but eine Anzeige bei der Polizei is a report to the police. The context always tells you which one. Also: Germans say der Flyer and der Slogan, English loan words, but they write the plural the German way: die Flyer without -s, die Slogans with -s.",
       "example": {
        "de": "Ich habe die Anzeige in der Zeitung gesehen.",
        "en": "I saw the ad in the newspaper.",
@@ -17693,7 +17693,7 @@
     {
      "title": "Ad 1: Robbi – Nie wieder putzen!",
      "lead": "Now that you have the words, we read our first real ad. TechnoMax wants to sell Robbi, and the ad makes big promises. Look at what it says and what it does not say.",
-     "body": "The TechnoMax ad is bright orange and very loud. Its slogan is Nie wieder putzen! It promises a lot: Robbi cleans the whole flat, he is so quiet that you hear nothing, and the price is only good this week. Ben knows the truth: Robbi was loud and broke after a month. The ad exaggerates.",
+     "body": "The TechnoMax ad is bright orange and very loud. Its slogan is Nie wieder putzen! It promises a lot: Robbi cleans the whole flat, he is so quiet that you hear nothing, and the price is only good this week. Ben knows the truth: Robbi was loud and had problems after one week. The ad exaggerates.",
      "steps": [
       "Slogan: „Robbi – Nie wieder putzen!“",
       "Promise 1: Robbi saugt Ihre ganze Wohnung.",
@@ -17831,7 +17831,7 @@
     {
      "title": "Ad 2: Anna's poster – Reparieren statt wegwerfen",
      "lead": "After the loud TechnoMax ad we look at a very different one. Anna makes a poster for the Repair-Café, and it sells no product at all. It wants people to change their habits.",
-     "body": "Anna's poster is green and simple. It shows a photo of real helpers in the Gemeindehaus. The slogan is Reparieren statt wegwerfen (statt = instead of; only learn the slogan). The text is short and honest: when, where, and that it costs nothing. Anna's Zielgruppe are the neighbours in the Kiez. It appeals to people who care about the environment.",
+     "body": "Anna's poster is green and simple. It shows a photo of real helpers in the Gemeindehaus. The slogan is Reparieren statt wegwerfen (statt = instead of; only learn the slogan). The text is short and honest: when, where, and that it costs nothing. Anna's Zielgruppe is the neighbours in the Kiez. It appeals to people who care about the environment.",
      "table": {
       "headers": [
        "part",
@@ -17978,7 +17978,7 @@
     {
      "title": "Comparing the two ads",
      "lead": "You have seen both ads. Now we put them side by side with a tool you already know, the comparative with als, and with am besten for the one you like most.",
-     "body": "Compare with adjective + -er + als: Die Anzeige ist bunter als das Plakat. Short adjectives often add an umlaut: laut → lauter, but groß → größer. For the winner use am + -sten: Am besten gefällt mir das Plakat. Useful adjectives for ads: bunt, laut, ehrlich, persönlich, glaubwürdig, auffällig, überzeugend.",
+     "body": "Compare with adjective + -er + als: Die Anzeige ist bunter als das Plakat. Some short adjectives add an umlaut: groß → größer, alt → älter, but laut → lauter. For the winner use am + -sten: Am besten gefällt mir das Plakat. Useful adjectives for ads: bunt, laut, ehrlich, persönlich, glaubwürdig, auffällig, überzeugend.",
      "table": {
       "headers": [
        "",
@@ -18344,7 +18344,7 @@
       },
       {
        "de": "Ich mache die Farbe heller, sodass es mehr auffällt.",
-       "en": "I'll make the colour brighter so that it stands out more.",
+       "en": "I'll make the colour brighter, so it stands out more.",
        "parts": [
         [
          "Ich",
@@ -19573,7 +19573,7 @@
     {
      "title": "Mira's seminar: a short talk on advertising",
      "lead": "Now we test both skills on a real text. Mira gives a short talk in her university seminar. First read it, then compare your notes with Mira's own Stichpunkte below.",
-     "body": "Mira gives a 90-word talk in her seminar. Read it step by step, as if you heard it, and write your own Stichpunkte. Then compare them with Mira's notes in the table: key words, numbers for the points and one line for her tip.",
+     "body": "Mira gives an 80-word talk in her seminar. Read it step by step, as if you heard it, and write your own Stichpunkte. Then compare them with Mira's notes in the table: key words, numbers for the points and one line for her tip.",
      "steps": [
       "„Warum kaufen wir Produkte aus der Werbung? Werbung arbeitet oft mit Gefühlen. Eine glückliche Familie macht uns froh, und wir verbinden dieses Gefühl mit dem Produkt.",
       "Wichtig ist auch die Wiederholung: Wir sehen denselben Slogan zehnmal, deshalb merken wir ihn.",
@@ -19709,7 +19709,7 @@
        ]
       }
      },
-     "more": "Compare the talk and the notes line by line. Ninety words became about twenty. Mira kept the four strategies, one short reason for each and her final tip. She threw away everything you can rebuild later: wir, uns, dieses, besonders. Notice also the order: the notes follow the talk from top to bottom, so you can retell it in the same order. If you can say Mira's talk again from her six lines, your notes are good enough.",
+     "more": "Compare the talk and the notes line by line. About eighty words became about thirty. Mira kept the four strategies, one short reason for each and her final tip. She threw away everything you can rebuild later: wir, uns, dieses, besonders. Notice also the order: the notes follow the talk from top to bottom, so you can retell it in the same order. If you can say Mira's talk again from her six lines, your notes are good enough.",
      "table": {
       "headers": [
        "Mira's Stichpunkte"
@@ -19798,7 +19798,7 @@
       },
       {
        "de": "Die Fotos zeigen Familien, sodass die Kundschaft Lust bekommt.",
-       "en": "The photos show families, so that customers feel like coming.",
+       "en": "The photos show families, so customers feel like coming.",
        "parts": [
         [
          "Die Fotos",
@@ -20057,7 +20057,7 @@
     },
     {
      "type": "choice",
-     "prompt": "Herr Ali erlaubt Leon ein Video. Er …",
+     "prompt": "Herr Ali erlaubt Leon, ein Video zu machen. Er …",
      "options": [
       "lässt Leon ein Video machen.",
       "lässt Leon ein Video zu machen.",
@@ -20123,7 +20123,7 @@
        "en": "The commercial has a lot of humour."
       },
       {
-       "de": "Leon hat einen guten Humor.",
+       "de": "Leon hat viel Humor.",
        "en": "Leon has a good sense of humour."
       }
      ]
@@ -20139,7 +20139,7 @@
       },
       {
        "de": "Die Musik weckt Emotionen.",
-       "en": "The music awakens emotions."
+       "en": "The music stirs up emotions."
       }
      ]
     },
@@ -20273,7 +20273,7 @@
        "en": "An arrow shows the result."
       },
       {
-       "de": "Mira malt einen Pfeil auf das Papier.",
+       "de": "Mira zeichnet einen Pfeil auf das Papier.",
        "en": "Mira draws an arrow on the paper."
       }
      ]
@@ -20303,7 +20303,7 @@
     "examples": [
      "Ich erinnere mich an einen Werbespot für Kaffee. Er zeigt eine Familie am Morgen, also arbeitet er mit Gefühlen. Die Musik ist schön, deshalb merke ich mir das Produkt.",
      "Schreib keine ganzen Sätze. Notiere nur die wichtigen Wörter und benutze Symbole, zum Beispiel einen Pfeil für ein Ergebnis: Humor → Leute teilen Video.",
-     "Wegen der Reichweite würde ich Social Media nehmen. Aber Sie können auch Flyer drucken lassen, denn Ihre Kundschaft im Kiez liest gern Papier. Lassen Sie Leon schöne Fotos machen."
+     "Wegen der Reichweite würde ich Social Media nehmen. Aber Sie können auch Flyer drucken lassen, denn Ihre Kundschaft im Kiez nimmt gern Flyer mit. Lassen Sie Leon schöne Fotos machen."
     ]
    },
    "retrieval": [
@@ -21047,10 +21047,10 @@
       "1. Wegen der Werbung hat Ben Robbi bei TechnoMax bestellt.",
       "2. Die Anzeige hat viel versprochen, deshalb war Ben sehr froh.",
       "3. Aber Robbi war so laut, dass Ben nicht schlafen konnte.",
-      "4. Nach einem Monat war der Akku des Roboters immer schnell leer.",
+      "4. Nach einer Woche war der Akku des Roboters immer schnell leer.",
       "5. Ben hat reklamiert, trotzdem wollte TechnoMax 80 Euro für die Reparatur.",
       "6. Ben hat Robbi im Repair-Café reparieren lassen.",
-      "7. Trotz des Regens sind viele Nachbarn ins Gemeindehaus gekommen.",
+      "7. Trotz des Regens ist Ben ins Gemeindehaus gekommen.",
       "8. Jetzt läuft Robbi wieder, sodass Ben nie wieder putzen muss – fast."
      ],
      "examples": [
@@ -21115,11 +21115,11 @@
        ]
       },
       {
-       "de": "Nach einem Monat war der Akku des Roboters immer schnell leer.",
-       "en": "After a month the robot's battery was always empty quickly.",
+       "de": "Nach einer Woche war der Akku des Roboters immer schnell leer.",
+       "en": "After a week the robot's battery was always empty quickly.",
        "parts": [
         [
-         "Nach einem Monat",
+         "Nach einer Woche",
          "time"
         ],
         [
@@ -21183,7 +21183,7 @@
     {
      "title": "Writing a comment about advertising",
      "lead": "Finally you write. A short comment is a typical B1 task, and you already know its four steps from lesson 12. Now you use them for advertising, with the grammar of the chapter.",
-     "body": "A comment has four steps: your opinion, a reason, a counter-argument and a conclusion. Use deshalb or wegen for the reason, trotzdem or trotz for the counter-argument. Read the model comment (about 90 words), then write your own with at least one wegen or trotz.",
+     "body": "A comment has four steps: your opinion, a reason, a counter-argument and a conclusion. Use deshalb or wegen for the reason, trotzdem or trotz for the counter-argument. Read the model comment (about 70 words), then write your own with at least one wegen or trotz.",
      "steps": [
       "Meinung: Werbung nervt mich oft. Meiner Meinung nach gibt es zu viel davon.",
       "Grund: Wegen der Werbeflut im Internet kann ich mich kaum auf ein Video konzentrieren. Deshalb habe ich einen Werbeblocker.",
@@ -21502,7 +21502,7 @@
       "Sender"
      ],
      "answer": 0,
-     "hint": "der Konsum → the person who consumes.",
+     "hint": "verbrauchen = to use up: the person who does it.",
      "explanation": "der Verbraucher = consumer.",
      "grammar": false
     },
@@ -21748,8 +21748,8 @@
      "forms": "",
      "examples": [
       {
-       "de": "Die Werbung ist gezielt für junge Leute.",
-       "en": "The advertising is targeted at young people."
+       "de": "Die Werbung richtet sich gezielt an junge Leute.",
+       "en": "The advertising is aimed specifically at young people."
       },
       {
        "de": "Social Media macht gezielte Werbung möglich.",
@@ -22317,7 +22317,7 @@
    "day": 2,
    "reading": {
     "title": "Antwort von TechnoMax",
-    "text": "Betreff: Ihre Reklamation, Bestellnummer 48213\n\nGuten Tag,\n\nvielen Dank für Ihre E-Mail vom 10. November. Es tut uns sehr leid, dass Ihr Saugroboter „Robbi“ nicht richtig funktioniert. Wir kümmern uns gern darum.\n\nSie haben zwei Möglichkeiten:\n1. Reparatur: Wir lassen das Gerät in unserer Werkstatt reparieren. Die Reparatur dauert etwa drei Wochen. Danach schicken wir Ihnen Robbi kostenlos zurück.\n2. Umtausch: Sie bekommen einen neuen Saugroboter. Wir schicken ihn aber erst los, wenn das alte Gerät bei uns ist. Daher müssen Sie Robbi zuerst zurückschicken.\n\nFür beide Möglichkeiten gilt: Bitte schicken Sie uns das Gerät mit dem Kassenbon oder der Rechnung bis zum 25. November zurück. Einen Paketaufkleber finden Sie im Anhang, sodass das Paket für Sie nichts kostet. Ohne Rechnung können wir leider nicht prüfen, ob das Gerät noch Garantie hat.\n\nBitte beachten Sie: Wenn der Schaden nicht unter die Garantie fällt, kostet die Reparatur 80 Euro. Das ist zum Beispiel so, wenn Wasser im Gerät war. Ein Umtausch ist dann nicht möglich.\n\nBitte antworten Sie uns bis zum 18. November und schreiben Sie, welche Möglichkeit Sie wählen.\n\nMit freundlichen Grüßen\nIhr Kundenservice von TechnoMax\n\nBen im WG-Chat:\nHallo Leute, TechnoMax hat geantwortet! Ich kann Robbi reparieren lassen oder einen neuen bekommen. Die Reparatur dauert aber drei Wochen, sodass wir so lange wieder selbst saugen müssen. Und sie kostet vielleicht 80 Euro, wenn der Schaden nicht unter die Garantie fällt. Robbi war nie nass, deshalb glaube ich, dass alles okay ist. Die Rechnung habe ich zum Glück noch. Ich nehme lieber den Umtausch, denn dann haben wir schneller einen Saugroboter. Wer hat einen großen Karton für mich? Robbi muss bis zum 25. zurück!\nBen",
+    "text": "Betreff: Ihre Reklamation, Bestellnummer 48213\n\nGuten Tag,\n\nvielen Dank für Ihre E-Mail vom 10. November. Es tut uns sehr leid, dass Ihr Saugroboter nicht richtig funktioniert. Wir kümmern uns gern darum.\n\nSie haben zwei Möglichkeiten:\n1. Reparatur: Wir lassen das Gerät in unserer Werkstatt reparieren. Die Reparatur dauert etwa drei Wochen. Danach schicken wir Ihnen das Gerät kostenlos zurück.\n2. Umtausch: Sie bekommen einen neuen Saugroboter. Wir schicken ihn aber erst los, wenn das alte Gerät bei uns ist. Daher müssen Sie das alte Gerät zuerst zurückschicken.\n\nFür beide Möglichkeiten gilt: Bitte schicken Sie uns das Gerät mit dem Kassenbon oder der Rechnung bis zum 25. November zurück. Einen Paketaufkleber finden Sie im Anhang, sodass das Paket für Sie nichts kostet. Ohne Rechnung können wir leider nicht prüfen, ob das Gerät noch Garantie hat.\n\nBitte beachten Sie: Wenn der Schaden nicht unter die Garantie fällt, kostet die Reparatur 80 Euro. Das ist zum Beispiel so, wenn Wasser im Gerät war. Ein Umtausch ist dann nicht möglich.\n\nBitte antworten Sie uns bis zum 18. November und schreiben Sie, welche Möglichkeit Sie wählen.\n\nMit freundlichen Grüßen\nIhr Kundenservice von TechnoMax\n\nBen im WG-Chat:\nHallo Leute, TechnoMax hat geantwortet! Ich kann Robbi reparieren lassen oder einen neuen bekommen. Die Reparatur dauert aber drei Wochen, sodass wir so lange wieder selbst saugen müssen. Und sie kostet vielleicht 80 Euro, wenn der Schaden nicht unter die Garantie fällt. Robbi war nie nass, deshalb glaube ich, dass alles okay ist. Die Rechnung habe ich zum Glück noch. Ich nehme lieber den Umtausch, denn dann haben wir schneller einen Saugroboter. Wer hat einen großen Karton für mich? Robbi muss bis zum 25. zurück!\nBen",
     "glossary": [
      {
       "de": "die Möglichkeit, die Möglichkeiten",
@@ -22419,7 +22419,7 @@
       "options": [
        "the instructions",
        "the charging station",
-       "the receipt or the bill"
+       "the receipt or the invoice"
       ],
       "answer": 2,
       "hint": "Without it they can't check the Garantie.",
@@ -22566,7 +22566,7 @@
       "type": "choice",
       "prompt": "Why is Ben not so nervous?",
       "options": [
-       "because he still has the bill",
+       "because he still has the invoice",
        "because the repair is free",
        "because Robbi works again"
       ],
@@ -22718,7 +22718,7 @@
        "ist"
       ],
       "hint": "weil sends the verb to the end.",
-      "explanation": "Ben ruft an, weil Robbi defekt ist.",
+      "explanation": "Ben ruft an, weil der Akku nach zehn Minuten leer ist.",
       "grammar": true
      },
      {
@@ -22736,7 +22736,7 @@
     "free": {
      "prompt": "Write a complaint e-mail (80 to 130 words) to an online shop: your new Kaffeemaschine is faulty. Use Sie. Start with Sehr geehrte Damen und Herren, and end with Mit freundlichen Grüßen (no comma). Follow the five steps: what you bought and when, what is wrong, what follows, what you want, a polite question. Use at least two of daher, deshalb and sodass.",
      "minWords": 80,
-     "model": "Sehr geehrte Damen und Herren,\n\nam 5. November habe ich bei Ihnen eine Kaffeemaschine bestellt (Bestellnummer 30571). Leider ist das Gerät defekt. Die Maschine macht sehr laute Geräusche, und der Kaffee ist nur lauwarm. Seit gestern läuft auch Wasser aus der Maschine, sodass meine Küche jeden Morgen nass ist. Deshalb kann ich die Kaffeemaschine nicht mehr benutzen.\n\nDas Gerät hat zwei Jahre Garantie. Daher möchte ich die Maschine umtauschen. Könnten Sie mir bitte eine neue Kaffeemaschine schicken? Wenn das nicht möglich ist, möchte ich mein Geld zurückbekommen. Den Kassenbon habe ich noch. Ich bitte um eine Antwort bis zum 20. November.\n\nMit freundlichen Grüßen\nAnna",
+     "model": "Sehr geehrte Damen und Herren,\n\nam 5. November habe ich bei Ihnen eine Kaffeemaschine bestellt (Bestellnummer 30571). Leider ist das Gerät defekt. Die Maschine macht sehr laute Geräusche, und der Kaffee ist nur lauwarm. Seit gestern läuft auch Wasser aus der Maschine, sodass meine Küche jeden Morgen nass ist. Deshalb kann ich die Kaffeemaschine nicht mehr benutzen.\n\nDas Gerät hat zwei Jahre Garantie. Daher möchte ich die Maschine umtauschen. Könnten Sie mir bitte eine neue Kaffeemaschine schicken? Wenn das nicht möglich ist, möchte ich mein Geld zurückbekommen. Die Rechnung habe ich noch. Ich bitte um eine Antwort bis zum 20. November.\n\nMit freundlichen Grüßen\nAnna",
      "checks": [
       {
        "label": "starts with Sehr geehrte Damen und Herren,",
@@ -22962,7 +22962,7 @@
        "TechnoMax sent money."
       ],
       "answer": 1,
-      "hint": "The title says it.",
+      "hint": "Ben's first sentence.",
       "explanation": "Robbi läuft wieder!",
       "grammar": false
      },
@@ -23240,7 +23240,7 @@
    "day": 4,
    "reading": {
     "title": "Reparieren oder neu kaufen? – Kommentare",
-    "text": "Reparieren oder neu kaufen? – Kommentare\n\nIm Forum unseres Kiezes gibt es diese Woche eine Frage: Reparieren oder neu kaufen? Hier sind vier Kommentare.\n\nLeon Rossi: Ich repariere fast alles selbst. Mein Fahrrad ist zehn Jahre alt, und es fährt immer noch gut. Gestern habe ich zum Beispiel die Bremsen repariert. Das hat nur eine Stunde gedauert. Wegen der Kosten kaufe ich selten neue Sachen, denn als Student habe ich nicht viel Geld. Natürlich dauert eine Reparatur manchmal lange. Trotzdem macht sie mir Spaß, weil ich dabei viel lerne. Deshalb sage ich ganz klar: reparieren!\n\nAnna: Ich bin nicht ganz sicher. Einerseits finde ich Reparieren gut, wegen der Umwelt. Andererseits habe ich wenig Zeit. Letzten Monat ist mein Handy kaputtgegangen. Trotz des Aufwands habe ich es im Repair-Café reparieren lassen, und es funktioniert wieder. Aber bei meinem alten Drucker war das anders: Es gab keine Ersatzteile mehr. Darum habe ich einen neuen gekauft.\n\nHerr Ali: In meinem Restaurant brauche ich zuverlässige Geräte. Wenn die Kaffeemaschine kaputt ist, verliere ich jeden Tag Geld. Deshalb kaufe ich bei großen Problemen lieber sofort ein neues Gerät mit Garantie. Kleine Sachen lasse ich aber reparieren, zum Beispiel den Stecker vom Wasserkocher. Das geht schnell und ist billig. Obwohl ich das Repair-Café toll finde, habe ich im Restaurant leider keine Zeit zum Warten.\n\nEine Leserin: Ich finde, dass wir in einer Wegwerfgesellschaft leben. Viele Geräte haben eine kurze Lebensdauer, und der Elektroschrott wird jedes Jahr mehr. Obwohl neue Geräte oft billig sind, kosten sie die Umwelt viel: Sie brauchen viele Rohstoffe. Trotz des schlechten Wetters war ich am Samstag im Repair-Café. Dort haben Freiwillige meinen Toaster in zwanzig Minuten repariert. Alles in allem bin ich für Reparieren, wenn es möglich ist.\n\nUnd was meint ihr? Schreibt eure Meinung in die Kommentare!",
+    "text": "Reparieren oder neu kaufen? – Kommentare\n\nIm Forum unseres Kiezes gibt es diese Woche eine Frage: Reparieren oder neu kaufen? Hier sind vier Kommentare.\n\nLeon Rossi: Ich repariere fast alles selbst. Mein Fahrrad ist zehn Jahre alt, und es fährt immer noch gut. Gestern habe ich zum Beispiel eine alte Lampe repariert. Das hat nur eine Stunde gedauert. Wegen der Kosten kaufe ich selten neue Sachen, denn als Student habe ich nicht viel Geld. Natürlich dauert eine Reparatur manchmal lange. Trotzdem macht sie mir Spaß, weil ich dabei viel lerne. Deshalb sage ich ganz klar: reparieren!\n\nAnna: Ich bin nicht ganz sicher. Einerseits finde ich Reparieren gut, wegen der Umwelt. Andererseits habe ich wenig Zeit. Letzten Monat ist mein Handy kaputtgegangen. Trotz des Aufwands habe ich es im Repair-Café reparieren lassen, und es funktioniert wieder. Aber bei meinem alten Drucker war das anders: Es gab keine Ersatzteile mehr. Darum habe ich einen neuen gekauft.\n\nHerr Ali: In meinem Restaurant brauche ich zuverlässige Geräte. Wenn die Kaffeemaschine kaputt ist, verliere ich jeden Tag Geld. Deshalb kaufe ich bei großen Problemen lieber sofort ein neues Gerät mit Garantie. Kleine Sachen lasse ich aber reparieren, zum Beispiel den Stecker vom Wasserkocher. Das geht schnell und ist billig. Obwohl ich das Repair-Café toll finde, habe ich im Restaurant leider keine Zeit zum Warten.\n\nEine Leserin: Ich finde, dass wir in einer Wegwerfgesellschaft leben. Viele Geräte haben eine kurze Lebensdauer, und der Elektroschrott wird jedes Jahr mehr. Obwohl neue Geräte oft billig sind, kosten sie die Umwelt viel: Sie brauchen viele Rohstoffe. Trotz des schlechten Wetters war ich am Samstag im Repair-Café. Dort haben Freiwillige meinen Toaster in zwanzig Minuten repariert. Alles in allem bin ich für Reparieren, wenn es möglich ist.\n\nUnd was meint ihr? Schreibt eure Meinung in die Kommentare!",
     "glossary": [
      {
       "de": "der Drucker",
@@ -23402,7 +23402,7 @@
    },
    "listening": {
     "title": "Ein Regentag im Repair-Café",
-    "script": "Leon: So, Frau Weber, es ist sechs Uhr. Machen wir Schluss?\nFrau Weber: Ja, Leon, das war's für heute. Puh, was für ein Tag! Wegen des Regens habe ich am Morgen gedacht, es kommt niemand.\nLeon: Ich auch. Um zehn Uhr waren wir nur zu dritt: Sie, Mira und ich.\nFrau Weber: Genau. Aber trotz des Wetters sind dann am Mittag sehr viele Leute gekommen.\nLeon: Wie viele Reparaturen haben wir heute geschafft?\nFrau Weber: Warte, ich zähle … Sieben Toaster, vier Lampen, drei Fahrräder und zwei Handys. Zusammen sechzehn.\nLeon: Nicht schlecht! Und ein Radio konnten wir nicht reparieren, wegen eines Ersatzteils. Das gibt es nicht mehr.\nFrau Weber: Schade. Trotzdem war der Mann sehr nett. Er kommt nächste Woche mit einem anderen Gerät wieder.\nLeon: Und die Spenden? Wie viel ist in der Kasse?\nFrau Weber: Einen Moment … 85 Euro. Das ist super!\nLeon: Wow. Was machen wir mit dem Geld?\nFrau Weber: Wir kaufen neues Werkzeug. Unser alter Lötkolben funktioniert kaum noch.\nLeon: Gute Idee. Ach, und wegen des Stromausfalls um drei Uhr müssen wir die Kaffeemaschine prüfen.\nFrau Weber: Stimmt. Das machen wir am nächsten Samstag. Jetzt räumen wir auf und gehen nach Hause.\nLeon: Trotz des Regens? Ich habe keinen Regenschirm dabei.\nFrau Weber: Hier, nimm meinen. Ich wohne ja gleich um die Ecke.",
+    "script": "Leon: So, Frau Weber, es ist fünf Uhr. Machen wir Schluss?\nFrau Weber: Ja, Leon, das war's für heute. Puh, was für ein Tag! Wegen des Regens habe ich am Mittag gedacht, es kommt niemand.\nLeon: Ich auch. Um zwei Uhr waren wir nur zu dritt: Sie, Mira und ich.\nFrau Weber: Genau. Aber trotz des Wetters sind dann ab halb drei sehr viele Leute gekommen.\nLeon: Wie viele Reparaturen haben wir heute geschafft?\nFrau Weber: Warte, ich zähle … Sieben Toaster, vier Lampen, drei Fahrräder und zwei Handys. Zusammen sechzehn.\nLeon: Nicht schlecht! Und ein Radio konnten wir nicht reparieren, wegen eines Ersatzteils. Das gibt es nicht mehr.\nFrau Weber: Schade. Trotzdem war der Mann sehr nett. Er kommt nächste Woche mit einem anderen Gerät wieder.\nLeon: Und die Spenden? Wie viel ist in der Kasse?\nFrau Weber: Einen Moment … 85 Euro. Das ist super!\nLeon: Wow. Was machen wir mit dem Geld?\nFrau Weber: Wir kaufen neues Werkzeug. Unser alter Lötkolben funktioniert kaum noch.\nLeon: Gute Idee. Ach, und wegen des Stromausfalls um drei Uhr müssen wir die Kaffeemaschine prüfen.\nFrau Weber: Stimmt. Das machen wir am nächsten Samstag. Jetzt räumen wir auf und gehen nach Hause.\nLeon: Trotz des Regens? Ich habe keinen Regenschirm dabei.\nFrau Weber: Hier, nimm meinen. Ich wohne ja gleich um die Ecke.",
     "glossary": [
      {
       "de": "Schluss machen",
@@ -23434,18 +23434,18 @@
       "type": "choice",
       "prompt": "What time is it at the start?",
       "options": [
-       "five o'clock",
+       "four o'clock",
        "ten o'clock",
-       "six o'clock"
+       "five o'clock"
       ],
       "answer": 2,
       "hint": "Leon's first line.",
-      "explanation": "Es ist sechs Uhr.",
+      "explanation": "Es ist fünf Uhr.",
       "grammar": false
      },
      {
       "type": "choice",
-      "prompt": "What did Frau Weber think in the morning?",
+      "prompt": "What did Frau Weber think at midday?",
       "options": [
        "Nobody will come.",
        "Too many people will come.",
@@ -23453,12 +23453,12 @@
       ],
       "answer": 0,
       "hint": "Look for wegen des Regens.",
-      "explanation": "Wegen des Regens habe ich am Morgen gedacht, es kommt niemand.",
+      "explanation": "Wegen des Regens habe ich am Mittag gedacht, es kommt niemand.",
       "grammar": false
      },
      {
       "type": "choice",
-      "prompt": "How many helpers were there at ten o'clock?",
+      "prompt": "How many helpers were there at two o'clock?",
       "options": [
        "three",
        "two",
@@ -23466,7 +23466,7 @@
       ],
       "answer": 0,
       "hint": "zu dritt.",
-      "explanation": "Um zehn Uhr waren wir nur zu dritt.",
+      "explanation": "Um zwei Uhr waren wir nur zu dritt.",
       "grammar": false
      },
      {
@@ -23475,11 +23475,11 @@
       "options": [
        "in the morning",
        "in the evening",
-       "at midday"
+       "in the afternoon"
       ],
       "answer": 2,
       "hint": "Look after trotz des Wetters.",
-      "explanation": "… am Mittag sehr viele Leute gekommen.",
+      "explanation": "… ab halb drei sehr viele Leute gekommen.",
       "grammar": false
      },
      {
@@ -23566,7 +23566,7 @@
     "items": [
      {
       "type": "type",
-      "prompt": "___ des Regens kommen am Morgen nur wenige Leute. (because of)",
+      "prompt": "___ des Regens kommen am Anfang nur wenige Leute. (because of)",
       "answers": [
        "Wegen"
       ],
@@ -23576,7 +23576,7 @@
      },
      {
       "type": "type",
-      "prompt": "Trotz ___ ___ sind am Mittag viele Leute gekommen. (das Wetter)",
+      "prompt": "Trotz ___ ___ sind am Nachmittag viele Leute gekommen. (das Wetter)",
       "answers": [
        "des Wetters"
       ],
@@ -23713,7 +23713,7 @@
    "day": 5,
    "reading": {
     "title": "Wie viel Werbung brauchen wir?",
-    "text": "Wie viel Werbung brauchen wir?\n\nZusammenfassung des Seminars „Medien und Alltag“, 14. November – geschrieben von Mira\n\nIn der letzten Sitzung haben wir über Werbung gesprochen. Unsere Dozentin hat mit einer einfachen Frage angefangen: „Wie viele Anzeigen haben Sie heute schon gesehen?“ Niemand konnte die Frage genau beantworten. Wir sehen Werbung im Internet, auf Plakaten an der Haltestelle, im Fernsehen und in unserem Briefkasten. Wegen dieser Werbeflut merken wir viele Anzeigen gar nicht mehr.\n\nDann haben wir die wichtigsten Strategien der Werbung gesammelt. Viele Werbespots arbeiten mit Gefühlen: Eine glückliche Familie sitzt am Tisch, und wir verbinden dieses Gefühl mit dem Produkt. Andere Spots sind lustig, deshalb teilen die Leute sie im Internet. Auch die Wiederholung ist wichtig: Ein Slogan kommt so oft, dass wir ihn nicht mehr vergessen. Rabatte machen Druck, denn „Nur heute!“ lässt uns keine Zeit zum Nachdenken.\n\nIm zweiten Teil haben wir Deutschland mit anderen Ländern verglichen. Zwei Dinge haben die Gruppe überrascht. Erstens: Viele Menschen in Deutschland haben einen Aufkleber am Briefkasten, „Bitte keine Werbung“. Dann soll niemand Flyer oder Prospekte einwerfen. Briefe kommen natürlich trotzdem. Zweitens: Die öffentlich-rechtlichen Sender ARD und ZDF zeigen nach 20 Uhr keine Werbung, und an Sonn- und Feiertagen auch nicht. Ein Student aus Spanien hat gesagt, dass er bei den Privatsendern in Spanien viel mehr Werbepausen sieht, auch am Abend. Das war sein persönlicher Eindruck.\n\nAm Ende haben wir diskutiert: Ist Werbung nur schlecht? Die Meinungen waren verschieden. Einige finden, dass Werbung uns manipuliert und den Konsum steigert. Andere sagen, dass Werbung auch informiert. Ich habe ein Beispiel aus meinem Kiez erzählt: Ohne das Plakat meiner Mitbewohnerin Anna hätte ich das Repair-Café nie gefunden. Trotz der vielen Tricks kann Werbung also nützlich sein, wenn sie ehrlich ist.\n\nMeiner Meinung nach ist die beste Strategie für uns Verbraucher eine einfache Frage: Brauche ich das wirklich? Wer diese Frage stellt, ist kritischer und trifft bessere Kaufentscheidungen. Für die nächste Sitzung sollen wir eine Werbung mitbringen und ihre Strategie in Stichpunkten erklären.",
+    "text": "Wie viel Werbung brauchen wir?\n\nZusammenfassung des Seminars „Medien und Alltag“, 14. November – geschrieben von Mira\n\nIn der letzten Sitzung haben wir über Werbung gesprochen. Unsere Dozentin hat mit einer einfachen Frage angefangen: „Wie viele Anzeigen haben Sie heute schon gesehen?“ Niemand konnte die Frage genau beantworten. Wir sehen Werbung im Internet, auf Plakaten an der Haltestelle, im Fernsehen und in unserem Briefkasten. Wegen dieser Werbeflut merken wir viele Anzeigen gar nicht mehr.\n\nDann haben wir die wichtigsten Strategien der Werbung gesammelt. Viele Werbespots arbeiten mit Gefühlen: Eine glückliche Familie sitzt am Tisch, und wir verbinden dieses Gefühl mit dem Produkt. Andere Spots sind lustig, deshalb teilen die Leute sie im Internet. Auch die Wiederholung ist wichtig: Ein Slogan kommt so oft, dass wir ihn nicht mehr vergessen. Rabatte machen Druck, denn „Nur heute!“ lässt uns keine Zeit zum Nachdenken.\n\nIm zweiten Teil haben wir Deutschland mit anderen Ländern verglichen. Zwei Dinge haben die Gruppe überrascht. Erstens: Viele Menschen in Deutschland haben einen Aufkleber am Briefkasten, „Bitte keine Werbung“. Dann soll niemand Flyer oder Prospekte einwerfen. Briefe kommen natürlich trotzdem. Zweitens: Die öffentlich-rechtlichen Sender ARD und ZDF zeigen nach 20 Uhr keine Werbung, und an Sonn- und Feiertagen auch nicht. Ein Student aus Spanien hat gesagt, dass er bei den Privatsendern in Spanien viel mehr Werbepausen sieht, auch am Abend. Das war sein persönlicher Eindruck.\n\nAm Ende haben wir diskutiert: Ist Werbung nur schlecht? Die Meinungen waren verschieden. Einige finden, dass Werbung uns manipuliert und den Konsum steigert. Andere sagen, dass Werbung auch informiert. Ich habe ein Beispiel aus meinem Kiez erzählt: Ohne das Plakat meiner Mitbewohnerin Anna hätten viele Nachbarn das Repair-Café nie gefunden. Trotz der vielen Tricks kann Werbung also nützlich sein, wenn sie ehrlich ist.\n\nMeiner Meinung nach ist die beste Strategie für uns Verbraucher eine einfache Frage: Brauche ich das wirklich? Wer diese Frage stellt, ist kritischer und trifft bessere Kaufentscheidungen. Für die nächste Sitzung sollen wir eine Werbung mitbringen und ihre Strategie in Stichpunkten erklären.",
     "glossary": [
      {
       "de": "die Sitzung",
@@ -23840,13 +23840,13 @@
        "In his impression, private channels in Spain have many more commercial breaks, also in the evening."
       ],
       "answer": 2,
-      "hint": "… bei ihm zu Hause …",
-      "explanation": "Es gibt bei ihm zu Hause viel mehr Werbepausen, auch am Abend.",
+      "hint": "Ein Student aus Spanien hat gesagt, …",
+      "explanation": "Er sieht bei den Privatsendern in Spanien viel mehr Werbepausen, auch am Abend.",
       "grammar": false
      },
      {
       "type": "choice",
-      "prompt": "How did Mira find the Repair-Café?",
+      "prompt": "How did many neighbours find the Repair-Café?",
       "options": [
        "through Anna's poster",
        "through a commercial",
@@ -23854,7 +23854,7 @@
       ],
       "answer": 0,
       "hint": "… das Plakat meiner Mitbewohnerin …",
-      "explanation": "Ohne das Plakat meiner Mitbewohnerin Anna hätte ich das Repair-Café nie gefunden.",
+      "explanation": "Ohne das Plakat meiner Mitbewohnerin Anna hätten viele Nachbarn das Repair-Café nie gefunden.",
       "grammar": false
      },
      {
@@ -24160,7 +24160,7 @@
     "examples": [
      "Die Anzeige für die Limonade ist auffälliger als die Anzeige für die Bank, weil sie sehr bunt ist. Die Bank-Anzeige ist aber glaubwürdiger, deshalb gefällt sie mir besser.",
      "Bei uns gibt es mehr Werbung im Fernsehen, auch am Abend. Aufkleber am Briefkasten sind bei uns selten. Im Internet sehe ich so viel Werbung wie in Deutschland.",
-     "Ich würde beides machen. Lassen Sie Flyer drucken, denn Ihre Kundschaft im Kiez liest gern Papier. Wegen der Reichweite sollte Leon aber auch ein Video für Instagram machen."
+     "Ich würde beides machen. Lassen Sie Flyer drucken, denn Ihre Kundschaft im Kiez nimmt gern Flyer mit. Wegen der Reichweite sollte Leon aber auch ein Video für Instagram machen."
     ]
    }
   }
