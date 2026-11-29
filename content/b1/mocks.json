@@ -215,7 +215,7 @@
    {
     "skill": "reading",
     "instructions": "Part 1. Read the text. Say whether each sentence is right (Richtig) or wrong (Falsch).",
-    "text": "Von: Leon\nAn: Ben\nBetreff: Ostsee im Juli?\n\nHallo Ben,\nhast du Lust, im Juli mit Mira und mir an die Ostsee zu fahren? Ich habe ein günstiges Angebot gefunden: eine Woche auf einem Campingplatz in der Nähe von Rostock, direkt am Strand. Da Mira kein Auto hat, würden wir mit der Bahn fahren. Das dauert länger, aber es ist billiger und besser für die Umwelt.\nMira möchte unbedingt im Zelt schlafen. Ich finde es auch toll, abends am Feuer zu sitzen, obwohl ich ehrlich gesagt lieber in einem richtigen Bett schlafe. Für Regentage könnten wir einen kleinen Wohnwagen mieten. Der kostet aber zwanzig Euro mehr pro Nacht.\nWenn du mitkommst, müssten wir bis Freitag buchen, sonst ist das Angebot weg. Anna kann leider nicht mitkommen, weil sie in Wien arbeitet. Sag mir bitte bald Bescheid!\nViele Grüße\nLeon",
+    "text": "Von: Leon\nAn: Ben\nBetreff: Ostsee im August?\n\nHallo Ben,\nhast du Lust, im August mit Mira und mir an die Ostsee zu fahren? Ich habe ein günstiges Angebot gefunden: eine Woche auf einem Campingplatz in der Nähe von Rostock, direkt am Strand. Da Mira kein Auto hat, würden wir mit der Bahn fahren. Das dauert länger, aber es ist billiger und besser für die Umwelt.\nMira möchte unbedingt im Zelt schlafen. Ich finde es auch toll, abends am Feuer zu sitzen, obwohl ich ehrlich gesagt lieber in einem richtigen Bett schlafe. Für Regentage könnten wir einen kleinen Wohnwagen mieten. Der kostet aber zwanzig Euro mehr pro Nacht.\nWenn du mitkommst, müssten wir bis Freitag buchen, sonst ist das Angebot weg. Anna kann leider nicht mitkommen, weil sie in Wien arbeitet. Sag mir bitte bald Bescheid!\nViele Grüße\nLeon",
     "questions": [
      {
       "type": "choice",
@@ -765,11 +765,11 @@
      },
      {
       "type": "choice",
-      "prompt": "Dialog 3: How often should you practise, says Herr Ali?",
+      "prompt": "Dialog 3: How often do you need to practise, according to Herr Ali?",
       "options": [
        "every day",
        "once a month",
-       "Twice a week is enough."
+       "twice a week"
       ],
       "answer": 2,
       "hint": "Listen for brauchen nicht.",
@@ -1956,7 +1956,7 @@
      },
      {
       "type": "type",
-      "prompt": "Formal request: Ich bitte Sie, mir einen neuen Termin ___ schicken.",
+      "prompt": "Formal request: Ich bitte Sie, mir die Unterlagen ___ schicken.",
       "answers": [
        "zu"
       ],
