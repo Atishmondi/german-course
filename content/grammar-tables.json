@@ -2169,7 +2169,9 @@
    "b1-c09-07",
    "b1-c09-08",
    "b1-c11-05",
-   "b1-c11-07"
+   "b1-c11-07",
+   "b1-c12-04",
+   "b1-c12-05"
   ]
  },
  {
@@ -2278,7 +2280,9 @@
    "b1-c09-07",
    "b1-c09-08",
    "b1-c11-05",
-   "b1-c11-07"
+   "b1-c11-07",
+   "b1-c12-04",
+   "b1-c12-05"
   ]
  },
  {
@@ -2487,7 +2491,8 @@
    "b1-c05-03",
    "b1-c05-09",
    "b1-c05-10",
-   "b1-c05-12"
+   "b1-c05-12",
+   "b1-c12-01"
   ]
  },
  {
@@ -5129,7 +5134,10 @@
    "b1-c10-11",
    "b1-c10-12",
    "b1-c10-13",
-   "b1-c10-15"
+   "b1-c10-15",
+   "b1-c12-04",
+   "b1-c12-08",
+   "b1-c12-09"
   ]
  },
  {
@@ -5449,7 +5457,8 @@
    "b1-c07-02",
    "b1-c07-03",
    "b1-c07-04",
-   "b1-c07-12"
+   "b1-c07-12",
+   "b1-c12-09"
   ]
  },
  {
@@ -5666,6 +5675,11 @@
     "je … desto",
     "the more … the more",
     "Je mehr ich übe, desto besser spreche ich."
+   ],
+   [
+    "je … umso",
+    "the more … the more (= desto)",
+    "Je länger ich spare, umso mehr habe ich."
    ]
   ],
   "notes": [
@@ -5673,7 +5687,8 @@
    "weder … noch is already negative: don't add nicht or kein.",
    "sowohl … als auch with two singular subjects: plural verb: Sowohl Mira als auch Ben lernen.",
    "entweder … oder: each part keeps its normal word order; entweder can also be followed directly by the verb (recognise it).",
-   "Comma before sondern in nicht nur …, sondern auch."
+   "Comma before sondern in nicht nur …, sondern auch.",
+   "zwar can stand in position 1 (then the verb follows) or after the verb: Zwar ist es teuer, aber … / Es ist zwar teuer, aber …"
   ],
   "examples": [
    {
@@ -5695,7 +5710,12 @@
    "b1-c08-08",
    "b1-c08-09",
    "b1-c08-11",
-   "b1-c08-12"
+   "b1-c08-12",
+   "b1-c12-01",
+   "b1-c12-02",
+   "b1-c12-03",
+   "b1-c12-07",
+   "b1-c12-09"
   ]
  },
  {
@@ -6358,12 +6378,31 @@
     "schließen → geschlossen",
     "die geschlossene Tür",
     "the closed door"
+   ],
+   [
+    "Partizip II (sein-verb)",
+    "steigen → gestiegen",
+    "die gestiegenen Preise",
+    "the prices that have risen"
+   ],
+   [
+    "Partizip I",
+    "steigen + d",
+    "die steigenden Preise",
+    "the rising prices"
+   ],
+   [
+    "as adverb",
+    "lachen + d",
+    "Sie kam lachend herein.",
+    "She came in laughing."
    ]
   ],
   "notes": [
    "Partizip I = infinitive + d: something happening right now (English -ing).",
    "Partizip II = something done or finished.",
-   "Before a noun they take normal adjective endings: ein schlafendes Baby."
+   "Before a noun they take normal adjective endings: ein schlafendes Baby.",
+   "Partizip I as adverb has no ending."
   ],
   "examples": [
    {
@@ -6380,7 +6419,11 @@
   ],
   "chapter": "B1 ch 12",
   "lessons": [
-   "b1-c11-05"
+   "b1-c11-05",
+   "b1-c12-04",
+   "b1-c12-05",
+   "b1-c12-06",
+   "b1-c12-08"
   ]
  },
  {
@@ -6502,7 +6545,8 @@
    "b1-c04-02",
    "b1-c04-04",
    "b1-c04-13",
-   "b1-c04-15"
+   "b1-c04-15",
+   "b1-c12-07"
   ]
  },
  {
