@@ -13,7 +13,7 @@ Status key: ☐ to do · ☑ done
 
 ## Grammar reference
 8. ☑ **Core grammar tables** (der/die/das in every case, pronouns, verb endings…): 47 tables, A1–B1, colour-coded by gender.
-9. ☐ (39 tables embedded; 1 still "Video coming soon") **A video on every table**: at least one Anja or Easy German video per table, **embedded** (watch it inside the card), not just a link. Fill the 4 missing ones (stem-changing verbs, adjectives with no article, deshalb/trotzdem, Plusquamperfekt).
+9. ☐ (78 of 80 tables have videos; a2-adj-none and a2-was-fuer still have none) **A video on every table**: at least one Anja or Easy German video per table, **embedded** (watch it inside the card), not just a link. Fill the 4 missing ones (stem-changing verbs, adjectives with no article, deshalb/trotzdem, Plusquamperfekt).
 10. ☑ **Videos everywhere grammar is taught**: every lesson grammar card has its video embedded too (in place already; check that every lesson has one).
 
 ## Design and navigation (redesign with `eli5` + `awwwards` + `impeccable`)
