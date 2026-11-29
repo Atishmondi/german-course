@@ -26,7 +26,7 @@
     "mistake": {
      "wrong": "Das ist ein billiger Becher als der Einwegbecher.",
      "right": "Das ist ein billigerer Becher als der Einwegbecher.",
-     "why": "Comparative -er comes first, then the ending -er. billiger alone means cheap, not cheaper."
+     "why": "Comparative -er comes first, then the ending -er. ein billiger Becher (ending -er only) means a cheap cup, not a cheaper one."
     },
     "tables": [
      "b1-compare-noun",
@@ -107,7 +107,7 @@
        "why": "New today: comparative -er, then the ending -en for the accusative."
       }
      ],
-     "more": "Imagine an adjective as a little train. billig is one carriage. Add -er and the train is longer: billiger, cheaper. After sein the train simply stops there. But when a noun follows, German wants one more coupling: the ending you already know from ein neuer Becher. So the cheaper cup is billig plus er plus en. Two small pieces, one after the other. Nothing else is new, only the order."
+     "more": "Imagine an adjective as a little train. billig is one carriage. Add -er and the train is longer: billiger, cheaper. After sein the train simply stops there. But when a noun follows, German wants one more coupling: the ending you already know from ein neuer Becher. So the cheaper cup is billig plus er plus en. Three small pieces, one after the other. Nothing else is new, only the order."
     },
     {
      "title": "Coffee break at Datenhafen",
@@ -738,7 +738,7 @@
     },
     {
      "title": "Irregular stems before a noun",
-     "body": "Some comparatives change their stem: gut → besser, hoch → höher (the c disappears), nah → näher, groß → größer, alt → älter. They take the usual ending: der höhere Preis. mehr and weniger never take an ending: mehr Müll, weniger Plastik.",
+     "body": "Some comparatives change their stem: gut → besser, hoch → höher (the ch becomes h), nah → näher, groß → größer, alt → älter. They take the usual ending: der höhere Preis. mehr and weniger never take an ending: mehr Müll, weniger Plastik.",
      "lead": "You know the odd comparatives from A2: besser, höher, näher. Now they go in front of nouns and take endings, with one exception: mehr and weniger.",
      "examples": [
       {
@@ -861,7 +861,7 @@
        ]
       }
      },
-     "more": "Think of a few rebels in a class. gut will not say gut-er, it says besser. hoch loses its c and turns into höher, as if it had lost a button. mehr and weniger are the two who never wear a coat: no endings, ever. Everyone else obeys the usual rules. Learn the rebels as small pairs and you are safe: gut-besser, hoch-höher, nah-näher, groß-größer, alt-älter.",
+     "more": "Think of a few rebels in a class. gut will not say gut-er, it says besser. hoch loses its ch and turns into höher, as if it had lost a button. mehr and weniger are the two who never wear a coat: no endings, ever. Everyone else obeys the usual rules. Learn the rebels as small pairs and you are safe: gut-besser, hoch-höher, nah-näher, groß-größer, alt-älter.",
      "table": {
       "headers": [
        "Adjective",
@@ -942,7 +942,7 @@
         ],
         [
          "der Supermarkt.",
-         "subject"
+         "other"
         ]
        ]
       },
@@ -1040,7 +1040,7 @@
        ]
       }
      },
-     "more": "Imagine the article is an invisible friend. When it is missing, the adjective stands in its shoes and borrows its ending. Das Gemüse would be das, so the adjective says es: frischeres Gemüse. Die Städte would be die, so: größere Städte. mit dem Erfolg would be dem, so: mit größerem Erfolg. If you know the article, you know the ending: just take the last letters of the invisible article.",
+     "more": "Imagine the article is an invisible friend. When it is missing, the adjective stands in its shoes and borrows its ending. Das Gemüse would be das, so the adjective says es: frischeres Gemüse. Die Städte would be die, so: größere Städte. mit dem Erfolg would be dem, so: mit größerem Erfolg. If you know the article, you know the ending: das gives -es, die gives -e, dem gives -em, and so on.",
      "parts": [
       [
        "„Gemüsekiste Spree“",
@@ -1068,7 +1068,7 @@
       ],
       [
        "der Supermarkt.",
-       "subject"
+       "other"
       ]
      ]
     }
@@ -1267,7 +1267,7 @@
      "answers": [
       "höherer"
      ],
-     "hint": "Remember: hoch loses its c. After ein with a der-noun: -er.",
+     "hint": "Remember: hoch becomes höher, ch turns into h. After ein with a der-noun: -er.",
      "explanation": "Ein höherer Preis: höher plus -er.",
      "grammar": true
     },
@@ -1749,7 +1749,7 @@
       }
      ],
      "deeper": {
-      "text": "The article in front of a superlative is not optional. Wir nehmen günstigste Angebot is wrong, it must be das günstigste Angebot. Only one thing can be the cheapest, so German points at it with der, die or das. You can swap the article for dieser or jeder, but never leave it out.",
+      "text": "The article in front of a superlative is not optional. Wir nehmen günstigste Angebot is wrong, it must be das günstigste Angebot. Only one thing can be the cheapest, so German points at it with der, die or das. You can use dieser instead, but never leave the article out.",
       "example": {
        "de": "Wir nehmen das günstigste Angebot.",
        "en": "We take the cheapest offer.",
@@ -2064,7 +2064,7 @@
        ]
       }
      },
-     "more": "You have seen this grid before, so only one question is left: which seat is the idea sitting in? The subject sits in the nominative, the thing that is chosen sits in the accusative, and anything after mit sits in the dative. For each seat copy the ending from the grid: -e on the three easy seats, -en on all the rest. The grid for best is the same as the grid for better, minus the -er.",
+     "more": "You have seen this grid before, so only one question is left: which seat is the idea sitting in? The subject sits in the nominative, the thing that is chosen sits in the accusative, and anything after mit sits in the dative. For each seat copy the ending from the grid: -e in the nominative and for die and das in the accusative, -en on all the rest. The grid for best is the same as the grid for better, minus the -er.",
      "table": {
       "headers": [
        "",
@@ -2156,11 +2156,11 @@
          "article"
         ],
         [
-         "interessant",
+         "interessantest",
          "adjective"
         ],
         [
-         "este",
+         "e",
          "ending"
         ],
         [
@@ -2237,7 +2237,7 @@
        ]
       }
      },
-     "more": "Say the words slowly. älteste has three clear syllables: äl-te-ste. If you drop the e you get älteste with a crunchy -tst, which is hard to say. So German adds a small helper e after t, d, s, ß, z or sch: älteste, heißeste. groß is a rebel because ß is followed by t without trouble: größte. Listen for the extra e and you will remember when it is needed.",
+     "more": "Say the words slowly. The stem ältest has a helper e: äl-test. Without it you would get ältst, a cluster that is hard to say. So German adds a small helper e after t, d, s, ß, z or sch: ältest, heißest, kürzest. groß is the rebel: it becomes größt with no helper e. Listen for the extra e and you will remember when it is needed.",
      "table": {
       "headers": [
        "Adjective",
@@ -2300,7 +2300,7 @@
     },
     {
      "title": "am billigsten or der billigste?",
-     "body": "After sein with no noun you have two choices: am billigsten (the cup is most cheap) or der billigste (noun left out). Before a noun there is only one: der billigste Becher. Never write am before a noun.",
+     "body": "After sein with no noun you have two choices: am billigsten (the cup is the cheapest) or der billigste (noun left out). Before a noun there is only one: der billigste Becher. Never write am before a noun.",
      "lead": "Now two ways of saying the same thing meet. This card sorts out when to use am ... -sten and when to use der ... -ste.",
      "examples": [
       {
@@ -2993,7 +2993,7 @@
       },
       {
        "de": "Das ist eine umweltschädliche Verpackung.",
-       "en": "That is a packaging that harms the environment."
+       "en": "That is harmful packaging."
       }
      ]
     },
@@ -3548,7 +3548,7 @@
       }
      ],
      "deeper": {
-      "text": "Ich weiß nicht so recht is the polite German no. It does not say that the idea is bad, it says that you are not convinced yet. Often a reason follows. This is how Germans avoid saying nein directly in a meeting, especially with people they respect.",
+      "text": "Ich weiß nicht so recht is a polite way to hold back. It does not say that the idea is bad, it says that you are not convinced yet. Often a reason follows. This is how Germans avoid saying nein directly in a meeting, especially with people they respect.",
       "example": {
        "de": "Ich weiß nicht so recht, ob das klappt.",
        "en": "I am not so sure whether that will work.",
@@ -3675,7 +3675,7 @@
         ],
         [
          "oft",
-         "time"
+         "other"
         ],
         [
          "die",
@@ -4302,7 +4302,7 @@
        "en": "Trees are good for the climate."
       }
      ],
-     "forms": "die Klimata (rare)"
+     "forms": "die Klimate (rare)"
     },
     {
      "de": "der Klimawandel",
@@ -4963,7 +4963,7 @@
       },
       {
        "de": "Wir gehen auf den Markt, um frisch einzukaufen.",
-       "en": "We go to the market in order to shop fresh.",
+       "en": "We go to the market in order to buy fresh food.",
        "parts": [
         [
          "Wir",
@@ -5035,7 +5035,7 @@
       }
      ],
      "deeper": {
-      "text": "Verbs with an inseparable prefix never split, so zu stays in front: zu vermeiden, zu bekommen, zu entsorgen. The same goes for verbs without a prefix, such as zu sparen, and for verbs ending in -ieren or -eln, such as zu recyceln. A quick test: if the verb splits in a main sentence (Ich werfe es weg), zu goes inside; if it does not, zu goes in front.",
+      "text": "Verbs with an inseparable prefix never split, so zu stays in front: zu vermeiden, zu bekommen, zu entsorgen. The same goes for verbs without a prefix, such as zu sparen, and for verbs ending in -ieren or -eln, such as zu sortieren or zu recyceln. A quick test: if the verb splits in a main sentence (Ich werfe es weg), zu goes inside; if it does not, zu goes in front.",
       "example": {
        "de": "Wir sammeln Papier, um es zu recyceln.",
        "en": "We collect paper in order to recycle it.",
@@ -5669,7 +5669,7 @@
      ],
      "answer": 1,
      "hint": "After um: no subject, zu + infinitive.",
-     "explanation": "The first sentence has no subject after um and uses zu + infinitive.",
+     "explanation": "After um there is no subject and no conjugated verb: ich schütze is wrong, and the third sentence lacks zu. Correct: um die Umwelt zu schützen.",
      "grammar": true
     },
     {
@@ -7422,7 +7422,7 @@
      ],
      "answer": 1,
      "hint": "Look for the comma and the verb at the end.",
-     "explanation": "Only the third sentence has a comma and the verb at the end.",
+     "explanation": "Only the second sentence has a comma and the verb at the end: damit er sauber wird. The third is the da-word damit.",
      "grammar": true
     },
     {
@@ -7799,7 +7799,7 @@
     ],
     "examples": [
      "Ich koche kleine Portionen, um weniger wegzuwerfen. Ich friere den Rest ein, damit er nicht verdirbt.",
-     "Wir brauchen den Resteteller, damit weniger Essen im Müll landet. Und die Gäste zahlen weniger, damit alle satt werden.",
+     "Wir brauchen den Resteteller, damit weniger Essen im Müll landet. Und Herr Ali kocht genug, damit alle satt werden.",
      "Ich lege die Dose in den Kühlschrank, damit du die Suppe findest. Ich schreibe das Datum darauf, damit du es nicht vergisst."
     ]
    },
@@ -10447,7 +10447,7 @@
        ]
       }
      },
-     "more": "Think of a train again, but now each carriage is a whole word. The front carriages describe, and the last carriage is the one the passengers actually use. In der Glascontainer the container is the thing, the glass only says which kind. If someone asks you which article to take, you always look at the last carriage. That one carriage is the boss, and the others obey.",
+     "more": "Think of a train again, but now each carriage is a whole word. The front carriages describe, and the last carriage is the one the passengers actually use. Take der Glascontainer: the container is the thing, the glass only says which kind. If someone asks you which article to take, you always look at the last carriage. That one carriage is the boss, and the others obey.",
      "table": {
       "headers": [
        "First part",
@@ -11260,7 +11260,7 @@
     },
     {
      "title": "The „Viertel hilft“ evening",
-     "body": "Frau Weber leads the evening in the Nachbarschaftshaus. The four flatmates sit in the circle. There are four ideas on the board: a Lastenrad to borrow, a Tauschregal, a Gründach on the Nachbarschaftshaus and a Aufräumaktion. Read the dialogue and notice who is for and who is against what.",
+     "body": "Frau Weber leads the evening in the Nachbarschaftshaus. The four flatmates sit in the circle. There are four ideas on the board: a Lastenrad to borrow, a Tauschregal, a Gründach on the Nachbarschaftshaus and an Aufräumaktion. Read the dialogue and notice who is for and who is against what.",
      "lead": "Before the phrases, the scene. Read the eight lines of the evening once and underline the opinions. The next cards sort the phrases and give you the tools to use them yourself.",
      "examples": [
       {
@@ -13261,7 +13261,7 @@
     {
      "title": "Weather adjectives in pairs",
      "body": "Adjectives describe the air and the sky. Many come in pairs. feucht means damp and its opposite is trocken. mild means not cold, regnerisch means with a lot of rain, and heiter describes a nice sky with only a few clouds. You use all of them with es ist or with the noun.",
-     "lead": "With the verbs you say what falls from the sky. With adjectives you describe what the day is like. The table gives you four pairs and a typical sentence for each, so that you can place them in a weather report.",
+     "lead": "With the verbs you say what falls from the sky. With adjectives you describe what the day is like. The table gives you the pairs and a typical sentence for each, so that you can place them in a weather report.",
      "examples": [
       {
        "de": "Im Herbst ist die Luft in Berlin oft feucht.",
@@ -14243,7 +14243,7 @@
        "en": "After the lightning you hear the thunder."
       }
      ],
-     "forms": "die Donner"
+     "forms": "no plural"
     },
     {
      "de": "regnerisch",
@@ -14822,7 +14822,7 @@
     },
     {
      "title": "Extreme weather",
-     "body": "Some weather is not only pleasant or unpleasant, it is dangerous or unusual. The Hitzewelle is a long hot time, the Dürre a long dry time. Glatteis is a thin, invisible layer of ice on the street. Frost is a temperature below zero. Hochwasser means that a river is too high.",
+     "body": "Some weather is not only pleasant or unpleasant, it is dangerous or unusual. The Hitzewelle is a long hot time, the Dürre a long dry time. Glatteis is a thin, invisible layer of ice on the street. Frost means the temperature is below zero. Hochwasser means that a river is too high.",
      "lead": "Forecasts and news often use stronger words than sonnig or regnerisch. This card gives you five of them, with the typical situation for each one, so that you understand a warning when you hear it.",
      "examples": [
       {
@@ -14923,7 +14923,7 @@
         ],
         [
          "oft",
-         "time"
+         "other"
         ],
         [
          "Hochwasser.",
@@ -15003,7 +15003,7 @@
      "lead": "You compared climates in the last lesson. Now you compare single days, one against another, which is exactly what you do when you plan an action. Watch the ending after the comparative and after the superlative.",
      "examples": [
       {
-       "de": "Samstag wird ein wärmer er Tag als Freitag.",
+       "de": "Samstag wird ein wärmerer Tag als Freitag.",
        "en": "Saturday will be a warmer day than Friday.",
        "parts": [
         [
@@ -15251,7 +15251,7 @@
       }
      ],
      "deeper": {
-      "text": "Small talk about the weather is normal in Germany, Austria and Switzerland, but people often do it less with strangers than in Britain. It is common with neighbours, colleagues and in the lift. Ganz schön plus an adjective means quite a lot: ganz schön kalt. It is a friendly way to complain without a real problem.",
+      "text": "Small talk about the weather is normal in Germany, Austria and Switzerland, but with strangers people often keep it short. It is common with neighbours, colleagues and in the lift. Ganz schön plus an adjective means quite a lot: ganz schön kalt. It is a friendly way to complain without a real problem.",
       "example": {
        "de": "Heute ist es aber eisig, oder?",
        "en": "It is icy today, isn't it?",
@@ -15380,7 +15380,7 @@
         ],
         [
          "oft",
-         "time"
+         "other"
         ],
         [
          "zu",
@@ -15589,7 +15589,7 @@
       }
      ],
      "deeper": {
-      "text": "Note the difference in the sentences: um … zu names a goal of the same person (ich ziehe an, um nicht zu frieren), damit needs a new subject or a new focus (damit du nicht nass wirst). With a weather verb the damit-clause often gets es as its subject: damit es warm ist. In the damit-clause the conjugated verb stands at the end.",
+      "text": "Note the difference in the sentences: um … zu names a goal of the same person (ich ziehe an, um nicht zu frieren), damit needs a new subject or a new focus (damit du nicht nass wirst). With a weather sentence the damit-clause often gets es as its subject: damit es warm ist. In the damit-clause the conjugated verb stands at the end.",
       "example": {
        "de": "Wir bringen Tee mit, damit es allen warm bleibt.",
        "en": "We bring tea so that everybody stays warm.",
@@ -15730,7 +15730,7 @@
       "damit"
      ],
      "answer": 1,
-     "hint": "Two different people, or du in a new clause?",
+     "hint": "A new subject (du) in the clause needs damit.",
      "explanation": "Nimm eine Jacke mit, damit du nicht frierst.",
      "grammar": true
     }
@@ -15905,7 +15905,7 @@
        "en": "There is black ice on the bridge."
       }
      ],
-     "forms": "kein Plural"
+     "forms": "no plural"
     },
     {
      "de": "der Frost",
@@ -16691,7 +16691,7 @@
       }
      ],
      "deeper": {
-      "text": "Sich engagieren is used for commitment without pay, like a volunteer job or a good cause. For a paid job you say arbeiten für: Mira arbeitet für eine kleine Softwarefirma. If you try hard to reach something, the verb is sich bemühen um, which you only need to recognise. To answer Wofür? you can say Dafür, dass …: Ich engagiere mich dafür, dass der Kiez sauber bleibt.",
+      "text": "Sich engagieren is used for commitment without pay, like a volunteer job or a good cause. For a paid job you say arbeiten für: Mira arbeitet für Datenhafen. If you try hard to reach something, the verb is sich bemühen um, which you only need to recognise. To answer Wofür? you can say Dafür, dass …: Ich engagiere mich dafür, dass der Kiez sauber bleibt.",
       "example": {
        "de": "Ich engagiere mich dafür, dass der Kiez sauber bleibt.",
        "en": "I am committed to keeping the neighbourhood clean.",
@@ -16924,7 +16924,7 @@
        ]
       }
      },
-     "more": "Think of two lines on a sign. The first line says what I want: I join in, to do something against waste. The second line says what you get: I pick up bread, so that you can eat it. If I am the only person in the sentence, I use um and zu. If somebody else enters the sentence, I use damit and put the verb at the end. A quick check: can I replace the goal with I want to? Then um … zu works.",
+     "more": "Think of two lines on a sign. The first line says what I want: I join in, to do something against waste. The second line says what you get: I pick up bread, so that others can eat it. If I am the only person in the sentence, I use um and zu. If somebody else enters the sentence, I use damit and put the verb at the end. A quick check: can I replace the goal with I want to? Then um … zu works.",
      "steps": [
       "1 Who wants to reach the goal? Only me: um … zu.",
       "2 Somebody else appears in the goal: damit.",
@@ -17279,7 +17279,7 @@
       "Abfall",
       "zu vermeiden."
      ],
-     "hint": "The verb ab stands before the comma.",
+     "hint": "The separable prefix ab stands before the comma.",
      "explanation": "Ich hole Brot ab, um Abfall zu vermeiden.",
      "grammar": true
     },
@@ -17428,7 +17428,7 @@
       "to Herr Ali"
      ],
      "answer": 1,
-     "hint": "Look at the text in the first card.",
+     "hint": "Look at the text about Leon's Tuesday.",
      "explanation": "Er bringt das Brot zum Nachbarschaftshaus.",
      "grammar": false
     },
@@ -18625,7 +18625,7 @@
      "lead": "Before the end of the chapter, here are all patterns in a single table. Check each row: which words you need, where the ending goes and which goal word fits.",
      "examples": [
       {
-       "de": "Wir brauchen eine größer e Gruppe.",
+       "de": "Wir brauchen eine größere Gruppe.",
        "en": "We need a bigger group.",
        "parts": [
         [
@@ -18817,7 +18817,7 @@
        ],
        [
         "goal clause first",
-        "Um zu säubern, brauchen wir Hilfe."
+        "Um das Ufer zu säubern, brauchen wir Hilfe."
        ]
       ]
      }
@@ -19271,7 +19271,7 @@
        "en": "For participation you only need time."
       }
      ],
-     "forms": "kein Plural"
+     "forms": "no plural"
     },
     {
      "de": "veranstalten",
@@ -19346,7 +19346,7 @@
        "en": "Mira is happy about the feedback."
       }
      ],
-     "forms": "kein Plural"
+     "forms": "no plural"
     },
     {
      "de": "der Sinnabschnitt",
@@ -19443,7 +19443,7 @@
    "day": 1,
    "reading": {
     "title": "Drei Ideen aus Berlin",
-    "text": "Drei Ideen aus Berlin\n\nImmer mehr junge Leute in Berlin gründen Start-ups für eine bessere Umwelt. In unserer Serie stellen wir drei Ideen vor und vergleichen sie. Wir haben mit den Gründern gesprochen und die Produkte getestet.\n\n„Becherwerk“ gibt es seit zwei Jahren. Zwei Studentinnen hatten die Idee in einem Café: Warum kaufen wir jeden Tag einen neuen Einwegbecher? Heute bekommt man bei „Becherwerk“ einen Mehrwegbecher aus Kunststoff. Man zahlt einen Euro Pfand und gibt den Becher in jedem Partnercafé zurück. „Das ist die billigste Lösung für die Cafés“, X\n\n„Gemüsekiste Spree“ bringt frischeres Gemüse als der Supermarkt, denn es kommt von Höfen in der Nähe von Berlin. Ein Gründer liefert die Kisten mit dem Lastenrad zu den Kunden. Jeden Donnerstag kommt die neue Kiste. Es gibt keine Plastikverpackung, nur Papier. Die Kunden finden die Kiste praktisch, aber sie ist teurer als der Einkauf im Supermarkt. Dafür bekommt man das frischeste Gemüse der Region. Bald wollen die Gründer auch Eier und Brot aus der Region anbieten.\n\n„Zweite Runde“ ist eine App für gebrauchte Kleidung. Man kann Hosen, Jacken und Pullover tauschen oder kaufen. Die Auswahl ist größer als in einem kleinen Laden, und man spart Geld. Zwei Freunde haben die App entwickelt, und heute nutzen sie viele Leute in der ganzen Stadt. So bekommen alte Sachen ein zweites Leben.\n\nUnd welche Idee ist die beste? Das kommt darauf an, was man sucht. „Becherwerk“ ist die umweltfreundlichste Lösung für den Alltag, „Gemüsekiste Spree“ hat das frischeste Angebot, und „Zweite Runde“ hat die größte Auswahl. Eine Studentin aus unserer Redaktion wünscht sich trotzdem eine noch bessere Lösung: weniger kaufen und mehr reparieren.\n\nWas meinen Sie? Schreiben Sie uns Ihre beste Idee für eine grünere Stadt.",
+    "text": "Drei Ideen aus Berlin\n\nImmer mehr junge Leute in Berlin gründen Start-ups für eine bessere Umwelt. In unserer Serie stellen wir drei Ideen vor und vergleichen sie. Wir haben mit den Gründern gesprochen und die Produkte getestet.\n\n„Becherwerk“ gibt es seit zwei Jahren. Zwei Studentinnen hatten die Idee in einem Café: Warum kaufen wir jeden Tag einen neuen Einwegbecher? Heute bekommt man bei „Becherwerk“ einen Mehrwegbecher aus Kunststoff. Man zahlt einen Euro Pfand und gibt den Becher in jedem Partnercafé zurück. „Das ist die billigste Lösung für die Cafés“, sagt eine Gründerin.\n\n„Gemüsekiste Spree“ bringt frischeres Gemüse als der Supermarkt, denn es kommt von Höfen in der Nähe von Berlin. Ein Gründer liefert die Kisten mit dem Lastenrad zu den Kunden. Jeden Donnerstag kommt die neue Kiste. Es gibt keine Plastikverpackung, nur Papier. Die Kunden finden die Kiste praktisch, aber sie ist teurer als der Einkauf im Supermarkt. Dafür bekommt man das frischeste Gemüse der Region. Bald wollen die Gründer auch Eier und Brot aus der Region anbieten.\n\n„Zweite Runde“ ist eine App für gebrauchte Kleidung. Man kann Hosen, Jacken und Pullover tauschen oder kaufen. Die Auswahl ist größer als in einem kleinen Laden, und man spart Geld. Zwei Freunde haben die App entwickelt, und heute nutzen sie viele Leute in der ganzen Stadt. So bekommen alte Sachen ein zweites Leben.\n\nUnd welche Idee ist die beste? Das kommt darauf an, was man sucht. „Becherwerk“ ist die umweltfreundlichste Lösung für den Alltag, „Gemüsekiste Spree“ hat das frischeste Angebot, und „Zweite Runde“ hat die größte Auswahl. Eine Studentin aus unserer Redaktion wünscht sich trotzdem eine noch bessere Lösung: weniger kaufen und mehr reparieren.\n\nWas meinen Sie? Schreiben Sie uns Ihre beste Idee für eine grünere Stadt.",
     "glossary": [
      {
       "de": "das Partnercafé",
@@ -19621,7 +19621,7 @@
    },
    "listening": {
     "title": "Welche Idee ist die beste?",
-    "script": "Mira: Ich habe heute einen interessanten Artikel gelesen. Er heißt „Drei Ideen aus Berlin“.\nBen: Worum geht es?\nMira: Um drei Start-ups. Das erste heißt „Becherwerk“. Man zahlt einen Euro Pfand für einen Mehrwegbecher.\nAnna: Das finde ich gut! Ich trinke jeden Morgen einen Kaffee zum Mitnehmen.\nMira: Das zweite heißt „Gemüsekiste Spree“. Das Gemüse kommt von Höfen bei Berlin, und ein Gründer bringt es mit dem Lastenrad.\nLeon: Das frischeste Gemüse für meine Küche! Aber die Kiste ist sicher teurer als der Supermarkt.\nMira: Ja, die Kiste ist teurer. Und das dritte ist „Zweite Runde“, eine App für gebrauchte Kleidung.\nBen: Dort gibt es bestimmt die größte Auswahl. Ich suche schon lange eine gute Jacke.\nAnna: Okay, welche Idee ist die beste? Wir stimmen ab.\nMira: Ich stimme für „Becherwerk“. Das ist die umweltfreundlichste Idee für den Alltag.\nBen: Ich nehme „Zweite Runde“. Gebrauchte Kleidung ist die billigste Lösung.\nAnna: Ich bin für „Becherwerk“, weil ich jeden Tag Kaffee trinke.\nLeon: Und ich bin für „Gemüsekiste Spree“. Für einen Koch ist frisches Gemüse sehr wichtig.\nMira: Dann gewinnt „Becherwerk“ mit zwei Stimmen.\nLeon: Darf ich noch meine Traumidee sagen? Stell dir vor, unsere Straße wäre grüner, mit mehr Bäumen und einer Fahrradstraße.\nAnna: Ich weiß nicht so recht. Wo würden dann die Autos parken?\nLeon: Vielleicht in der Garage am Ende der Straße. Es wäre ein Anfang!\nMira: Gute Idee. Ich schreibe sie auf.",
+    "script": "Mira: Ich habe heute einen interessanten Artikel gelesen. Er heißt „Drei Ideen aus Berlin“.\nBen: Worum geht es?\nMira: Um drei Start-ups. Das erste heißt „Becherwerk“. Man zahlt einen Euro Pfand für einen Mehrwegbecher.\nAnna: Das finde ich gut! Ich trinke jeden Morgen einen Kaffee zum Mitnehmen.\nMira: Das zweite heißt „Gemüsekiste Spree“. Das Gemüse kommt von Höfen bei Berlin, und ein Gründer bringt es mit dem Lastenrad.\nLeon: Das frischeste Gemüse für meine Küche! Aber die Kiste ist sicher teurer als der Supermarkt.\nMira: Ja, die Kiste ist teurer. Und das dritte ist „Zweite Runde“, eine App für gebrauchte Kleidung.\nBen: Dort gibt es bestimmt die größte Auswahl. Ich suche schon lange eine gute Jacke.\nAnna: Okay, welche Idee ist die beste? Wir stimmen ab.\nMira: Ich stimme für „Becherwerk“. Das ist die umweltfreundlichste Idee für den Alltag.\nBen: Ich nehme „Zweite Runde“. Gebrauchte Kleidung ist die billigste Lösung.\nAnna: Ich bin für „Becherwerk“, weil ich jeden Tag Kaffee trinke.\nLeon: Und ich bin für „Gemüsekiste Spree“. Für meine Suppe ist frisches Gemüse sehr wichtig.\nMira: Dann gewinnt „Becherwerk“ mit zwei Stimmen.\nLeon: Darf ich noch meine Traumidee sagen? Stell dir vor, unsere Straße wäre grüner, mit mehr Bäumen und einer Fahrradstraße.\nAnna: Ich weiß nicht so recht. Wo würden dann die Autos parken?\nLeon: Vielleicht in der Garage am Ende der Straße. Es wäre ein Anfang!\nMira: Gute Idee. Ich schreibe sie auf.",
     "glossary": [
      {
       "de": "abstimmen",
@@ -19663,7 +19663,7 @@
        "50 cents"
       ],
       "answer": 1,
-      "hint": "Mira's third line.",
+      "hint": "Look for Pfand.",
       "explanation": "Man zahlt einen Euro Pfand.",
       "grammar": false
      },
@@ -19689,7 +19689,7 @@
        "by Lastenrad"
       ],
       "answer": 2,
-      "hint": "Mira's fourth line.",
+      "hint": "Look for Lastenrad.",
       "explanation": "Ein Gründer bringt es mit dem Lastenrad.",
       "grammar": false
      },
@@ -19702,7 +19702,7 @@
        "It is smaller than the supermarket."
       ],
       "answer": 1,
-      "hint": "Leon's second line.",
+      "hint": "Look for teurer.",
       "explanation": "Die Kiste ist sicher teurer als der Supermarkt.",
       "grammar": true
      },
@@ -19925,7 +19925,7 @@
    "day": 2,
    "reading": {
     "title": "Weniger Müll in der WG – ein Selbstversuch",
-    "text": "Weniger Müll in der WG – ein Selbstversuch\n\nIm Oktober habe ich einen Monat lang versucht, weniger Müll zu produzieren. Ben und ich wohnen mit Mira und Leon in einer WG in Kreuzberg, und unsere graue Tonne war schon nach vier Tagen voll. So konnte es nicht weitergehen.\n\nDie erste Woche war die schwerste. Ich habe Stofftaschen gekauft, um keine Plastiktüten mehr zu brauchen. Am Anfang habe ich sie oft vergessen. Deshalb hängt jetzt eine Tasche an der Wohnungstür, damit wir sie nicht vergessen. Außerdem trinken wir nur noch Leitungswasser. Das Wasser in Berlin ist gut, und wir sparen viel Geld. Ben muss keine schweren Flaschen mehr nach oben tragen. Das findet er sehr gut.\n\nIn der zweiten Woche haben wir die Resteküche entdeckt. Mira plant jeden Sonntag das Essen, um nichts doppelt zu kaufen. Wir frieren Brot ein, damit es nicht verdirbt, und wir kochen kleinere Portionen, um weniger wegzuwerfen. Am Mittwoch gibt es bei uns immer Suppe aus Resten. Leon hat uns gezeigt, wie das geht. Er kocht samstags bei Herrn Ali im „Zum Löwen“ und weiß viel über Reste.\n\nNatürlich gab es auch Probleme. Bei der Mülltrennung haben wir Fehler gemacht: Ben hat einen fettigen Pizzakarton in die gelbe Tonne geworfen. Mira hat ihn gleich wieder herausgeholt. Jetzt hängt ein Zettel über den Tonnen, damit niemand mehr unsicher ist.\n\nAm Ende des Monats hatten wir nur noch eine kleine Tüte Restmüll pro Woche. Das ist die beste Nachricht für mich. Mein Tipp für alle: Fangt klein an! Am besten nehmt ihr zuerst nur eine Sache und macht sie jeden Tag. Wenn das klappt, kommt die nächste Sache dazu. Und vergesst nicht, die Stofftasche mitzunehmen!",
+    "text": "Weniger Müll in der WG – ein Selbstversuch\n\nIm Oktober habe ich einen Monat lang versucht, weniger Müll zu produzieren. Ben und ich wohnen mit Mira und Leon in einer WG in Kreuzberg, und unsere graue Tonne war schon nach vier Tagen voll. So konnte es nicht weitergehen.\n\nDie erste Woche war die schwerste. Ich habe Stofftaschen gekauft, um keine Plastiktüten mehr zu brauchen. Am Anfang habe ich sie oft vergessen. Deshalb hängt jetzt eine Tasche an der Wohnungstür, damit wir sie nicht vergessen. Außerdem trinken wir nur noch Leitungswasser. Das Wasser in Berlin ist gut, und wir sparen viel Geld. Ben muss keine schweren Flaschen mehr nach oben tragen. Das findet er sehr gut.\n\nIn der zweiten Woche haben wir die Resteküche entdeckt. Mira plant jeden Sonntag das Essen, um nichts doppelt zu kaufen. Wir frieren Brot ein, damit es nicht verdirbt, und wir kochen kleinere Portionen, um weniger wegzuwerfen. Am Mittwoch gibt es bei uns immer Suppe aus Resten. Leon hat uns gezeigt, wie das geht. Er hilft samstags bei Herrn Ali im Restaurant „Zum Löwen“ aus und weiß viel über Reste.\n\nNatürlich gab es auch Probleme. Bei der Mülltrennung haben wir Fehler gemacht: Ben hat einen fettigen Pizzakarton in die gelbe Tonne geworfen. Mira hat ihn gleich wieder herausgeholt. Jetzt hängt ein Zettel über den Tonnen, damit niemand mehr unsicher ist.\n\nAm Ende des Monats hatten wir nur noch eine kleine Tüte Restmüll pro Woche. Das ist die beste Nachricht für mich. Mein Tipp für alle: Fangt klein an! Am besten nehmt ihr zuerst nur eine Sache und macht sie jeden Tag. Wenn das klappt, kommt die nächste Sache dazu. Und vergesst nicht, die Stofftasche mitzunehmen!",
     "glossary": [
      {
       "de": "der Selbstversuch",
@@ -20888,7 +20888,7 @@
    "day": 4,
    "reading": {
     "title": "Brot für alle: ein Dienstag mit einem Lebensmittelretter",
-    "text": "Brot für alle: ein Dienstag mit einem Lebensmittelretter\n\nLeon Rossi ist 24 Jahre alt, kommt aus Italien und studiert Informatik in Berlin. Samstags hilft er in Herr Alis Küche im „Zum Löwen“. Aber dienstags hat er eine andere Aufgabe: Er ist Lebensmittelretter bei Foodsharing.\n\nWir haben Leon an einem Dienstag begleitet. Um sieben Uhr stand er schon vor einer kleinen Bäckerei in der Nähe. Die Bäckerin wartete mit zwei großen Tüten. „Das ist das Brot von gestern“, sagte sie. „Es ist noch gut, aber wir können es nicht mehr verkaufen.“ Leon bedankte sich und packte alles in seine Taschen.\n\nDann fuhr er mit dem Fahrrad zum Nachbarschaftshaus. Dort steht ein Fairteiler, ein Regal, aus dem alle kostenlos Lebensmittel mitnehmen dürfen. Leon legte das Brot hinein, damit jeder etwas findet. Schon nach zehn Minuten kam eine ältere Nachbarin und nahm ein großes Brot. „Das ist die beste Idee im ganzen Viertel“, sagte sie lachend.\n\nFoodsharing gibt es in Deutschland seit 2012. Die Freiwilligen bekommen kein Geld, sie arbeiten ehrenamtlich. Leon macht mit, um etwas gegen Verschwendung zu tun. „Früher habe ich viel weggeworfen“, erzählt er. „Jetzt sehe ich, wie viel gutes Essen im Müll landet.“ Er sagt: „Jeder kann mitmachen. Man braucht nur Zeit und Lust.“\n\nWas ist der Unterschied zur Tafel? Die Tafel hilft Menschen mit wenig Geld. Foodsharing rettet Essen für alle. Beide Gruppen arbeiten ehrenamtlich, und manchmal arbeiten sie sogar zusammen.\n\nZu Hause hat Leon früher oft Brot weggeworfen, wenn es hart war. Heute friert er es ein oder bringt es zum Fairteiler. Seine Mitbewohner machen auch mit: Mira kocht aus Resten, und Anna und Ben bringen Obst vorbei. Das Schönste ist für Leon, dass sich die Leute freuen.\n\nAm Samstag macht Leon bei einer anderen Aktion mit: Der Verein „Viertel hilft“ räumt das Spreeufer auf. Danach gibt es eine Gemüsesuppe aus Resten, die Herr Ali kocht. „Wer hilft, hat auch Hunger“, sagt Leon und lacht.",
+    "text": "Brot für alle: ein Dienstag mit einem Lebensmittelretter\n\nLeon Rossi ist 22 Jahre alt, kommt aus Italien und studiert Informatik in Berlin. Samstags hilft er in Herr Alis Küche im Restaurant „Zum Löwen“. Aber dienstags hat er eine andere Aufgabe: Er ist Lebensmittelretter bei Foodsharing.\n\nWir haben Leon an einem Dienstag begleitet. Um sieben Uhr stand er schon vor einer kleinen Bäckerei in der Nähe. Die Bäckerin wartete mit zwei großen Tüten. „Das ist das Brot von gestern“, sagte sie. „Es ist noch gut, aber wir können es nicht mehr verkaufen.“ Leon bedankte sich und packte alles in seine Taschen.\n\nDann fuhr er mit dem Fahrrad zum Nachbarschaftshaus. Dort steht ein Fairteiler, ein Regal, aus dem alle kostenlos Lebensmittel mitnehmen dürfen. Leon legte das Brot hinein, damit jeder etwas findet. Schon nach zehn Minuten kam eine ältere Nachbarin und nahm ein großes Brot. „Das ist die beste Idee im ganzen Viertel“, sagte sie lachend.\n\nFoodsharing gibt es in Deutschland seit 2012. Die Freiwilligen bekommen kein Geld, sie arbeiten ehrenamtlich. Leon macht mit, um etwas gegen Verschwendung zu tun. „Früher habe ich viel weggeworfen“, erzählt er. „Jetzt sehe ich, wie viel gutes Essen im Müll landet.“ Er sagt: „Jeder kann mitmachen. Man braucht nur Zeit und Lust.“\n\nWas ist der Unterschied zur Tafel? Die Tafel hilft Menschen mit wenig Geld. Foodsharing rettet Essen für alle. Beide Gruppen arbeiten ehrenamtlich, und manchmal arbeiten sie sogar zusammen.\n\nZu Hause hat Leon früher oft Brot weggeworfen, wenn es hart war. Heute friert er es ein oder bringt es zum Fairteiler. Seine Mitbewohner machen auch mit: Mira kocht aus Resten, und Anna und Ben bringen Obst vorbei. Das Schönste ist für Leon, dass sich die Leute freuen.\n\nAm Samstag macht Leon bei einer anderen Aktion mit: Der Verein „Viertel hilft“ räumt das Spreeufer auf. Danach gibt es eine Gemüsesuppe aus Resten, die Herr Ali kocht. „Wer hilft, hat auch Hunger“, sagt Leon und lacht.",
     "glossary": [
      {
       "de": "die Aufgabe",
@@ -21222,9 +21222,9 @@
       "type": "choice",
       "prompt": "Das ist die ___ Idee für den Kiez.",
       "options": [
-       "bessere",
+       "bester",
        "beste",
-       "gute"
+       "besten"
       ],
       "answer": 1,
       "hint": "The top of the list.",
