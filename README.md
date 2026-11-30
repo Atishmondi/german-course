@@ -18,8 +18,10 @@
 <br>
 
 <p align="center">
-  <a href="docs/readme/brag.mp4"><img src="docs/readme/brag.gif" alt="Launch video: the home screen goes from Guten Morgen to Guten Abend, then a lesson, the grammar page and the course numbers, ending on Gute Nacht" width="90%"></a>
-  <br><sub><i>One day of German, from „Guten Morgen“ to „Gute Nacht“. The home screen changes with the time of day. <a href="docs/readme/brag.mp4">▶ Watch with sound</a></i></sub>
+  
+ https://github.com/user-attachments/assets/139ef46b-fa85-4e51-aeb3-1866e06ceedd
+ 
+ <br><sub><i>One day of German, from „Guten Morgen“ to „Gute Nacht“. The home screen changes with the time of day. <a href="docs/readme/brag.mp4">▶ Watch with sound</a></i></sub>
 </p>
 
 <br>
