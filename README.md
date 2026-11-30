@@ -18,6 +18,13 @@
 <br>
 
 <p align="center">
+  <a href="docs/readme/brag.mp4"><img src="docs/readme/brag.jpg" alt="Watch the 19-second launch video: one day of German, from Guten Morgen to Gute Nacht" width="90%"></a>
+  <br><sub><i>▶ Watch the 19-second launch video: one day of German, from „Guten Morgen“ to „Gute Nacht“.</i></sub>
+</p>
+
+<br>
+
+<p align="center">
   <img src="docs/readme/home.jpg" alt="Home screen: today's lesson under a night sky over the Alps" width="90%">
   <br><sub><i>The home screen changes with the time of day. This is „Gute Nacht“.</i></sub>
 </p>
