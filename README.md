@@ -21,7 +21,7 @@
   
  https://github.com/user-attachments/assets/139ef46b-fa85-4e51-aeb3-1866e06ceedd
  
- <br><sub><i>One day of German, from „Guten Morgen“ to „Gute Nacht“. The home screen changes with the time of day. <a href="docs/readme/brag.mp4">▶ Watch with sound</a></i></sub>
+ <br><sub><i>One day of German, from „Guten Morgen“ to „Gute Nacht“. The home screen changes with the time of day.</i></sub>
 </p>
 
 <br>
